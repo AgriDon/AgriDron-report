@@ -11,6 +11,8 @@
 
 **NRC: 8137**
 
+**Ciclo Académico: 2026-20**
+
 **Docente: Mori Paiva, Hugo Allan**
 <br>
 
@@ -153,17 +155,18 @@
 | 15.7    | 15/11/2026 | Damacen Galindo, Italo Gianfranco     | Corrección de Student Outcome y registro de URL pública del tablero Trello en Sprint Backlog 3 |
 | 15.8    | 15/11/2026 | Choquehuanca Vasquez, Alejandro Samir | Incorporación de Insights AV2 y ajuste de enlaces en configuración del entorno (5.1.1) |
 | 15.9    | 15/11/2026 | Jara Espinoza, Miguel Angel           | Completado de Sprint 3 (5.2.3.1–5.2.3.4), Student Outcome, Bibliografía APA, Anexos y estandarización terminológica (Anexo E) |
+| 16.0    | 25/11/2026 | Jara Espinoza, Miguel Angel           | Correcciones post-feedback AV2: enlaces Clipchamp de exposiciones (Anexo B), GitHub Insights de AgriDron-report y Sprint 3, videos About-the-Product y About-the-Team en Conclusiones, restauración de Sprint 1 (5.2.1.1–5.2.1.5), limpieza de Sprint 2 y Student Outcome |
 
 
 # Project Report Collaboration Insights
 
-Todas las actividades asignadas para la AV1 se encuentran documentadas en los repositorios de GitHub pertenecientes a la organización de AgriDron, accesible en el siguiente enlace:
+Todas las actividades asignadas a lo largo de las entregas AV1, TB1 y AV2 se encuentran documentadas en los repositorios de GitHub pertenecientes a la organización de AgriDron, accesible en el siguiente enlace:
 
 Organización Agridron: https://github.com/AgriDon
 
 En cuanto al informe del proyecto, cada integrante del equipo participó en la elaboración de los diferentes capítulos y secciones asignadas, desarrollando contenido en formato Markdown, tablas, diagramas, evidencias y demás artefactos correspondientes al proyecto Agridron.
 
-El progreso de cada integrante fue registrado mediante commits realizados en las diferentes ramas de trabajo del repositorio, permitiendo mantener un historial de los cambios y evidenciar la participación colaborativa del equipo durante el desarrollo de la AV1.
+El progreso de cada integrante fue registrado mediante commits realizados en las diferentes ramas de trabajo del repositorio, permitiendo mantener un historial de los cambios y evidenciar la participación colaborativa del equipo a lo largo de las entregas AV1, TB1 y AV2.
 
 El repositorio principal del Project Report se encuentra disponible en:
 
@@ -198,15 +201,15 @@ En esta sección se presentan las métricas de colaboración obtenidas mediante 
 
 ## Insights AV2
 
-En esta sección se presentan las métricas de colaboración obtenidas mediante GitHub Insights. Estas evidencias permiten visualizar los commits realizados por los integrantes del equipo durante la AV2 y reflejan la participación de Agridron en la elaboración y evolución del Project Report.
+En esta sección se presentan las métricas oficiales de colaboración obtenidas directamente desde **GitHub Insights** del repositorio principal del informe (`AgriDon/AgriDron-report`) hasta la entrega AV2. En ellas se verifica la participación de los cinco integrantes del equipo (`MiguelJara2`, `Dev-AlexanderVasquez`, `Alejandro-Choquehuanca`, `Edwindeploy21` e `Ital0Dmc`) en la elaboración progresiva de capítulos, evidencias, tablas y revisiones en Markdown.
 
-![Project Report Collaboration Insights AV2](report/images/InsightsV2/insightv2.1.jpeg)
+![Project Report Contributors AV2](report/images/InsightsV2/report-contributors-av2.png)
 
-**Figura:** Métricas generales de contribución de los integrantes de Agridron durante la AV2.
+**Figura:** Contribución de los integrantes del equipo en el repositorio `AgriDon/AgriDron-report` (GitHub Insights – Contributors).
 
-![Project Report Contributors AV2](report/images/InsightsV2/insightV2.jpeg)
+![Project Report Commit Activity AV2](report/images/InsightsV2/report-commits-av2.png)
 
-**Figura:** Detalle de los commits y participación de los colaboradores durante la AV2.
+**Figura:** Actividad semanal de commits del equipo en el repositorio `AgriDon/AgriDron-report` hasta la entrega AV2 (GitHub Insights – Commits).
 
 ---
 
@@ -314,17 +317,28 @@ En esta sección se presentan las métricas de colaboración obtenidas mediante 
         - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
         - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](#53-validation-interviews)
-      - [5.3.1. Interview Design](#531-interview-design)
-      - [5.3.2. Validation Interview Evidence](#532-validation-interview-evidence)
-      - [5.3.3. Evaluations According to Heuristics](#533-evaluations-according-to-heuristics)
-    - [5.4. Video About-the-Product & Video About-the-Team](#54-video-about-the-product--video-about-the-team)
-      - [5.4.1. Video About-the-Product](#541-video-about-the-product)
-      - [5.4.2. Video About-the-Team](#542-video-about-the-team)
+      - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
+      - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
+      - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+    - [5.4. Video About-the-Product](#54-video-about-the-product)
   - [Conclusiones](#conclusiones)
+    - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [Video About-the-Team](#video-about-the-team)
   - [Bibliografía](#bibliografía)
   - [Anexos](#anexos)
+    - [Anexo A: Evidencias adicionales](#anexo-a-evidencias-adicionales)
+    - [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
+    - [Anexo C: Otros](#anexo-c-otros)
 
 ---
+
+# Student Outcome
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+**ABET – EAC - Student Outcome 5**
+*Criterio: La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.*
+
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
@@ -2909,6 +2923,130 @@ La configuración de despliegue de AgriDron Solutions establece los procesos, he
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
+### 5.2.1. Sprint 1
+
+#### 5.2.1.1. Sprint Planning 1
+
+En el Sprint 1, el equipo se enfocó en el diseño, desarrollo e implementación de la Landing Page de AgriDron Solutions. Este producto digital constituye el principal punto de contacto e interacción para dar a conocer la propuesta de valor del servicio de fumigación con drones a pequeños y medianos agricultores (PyMAs) y operadores técnicos. El objetivo principal fue estructurar secciones informativas, claras y atractivas que transmitan confianza, muestren los planes disponibles y capten registros de clientes potenciales.
+
+| Campo                              | Detalle                                                                                                                                                                                                                                                                                                                                                                                                        |
+|:-----------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sprint #**                       | Sprint 1                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Fecha**                          | 01/09/2026 – 15/09/2026                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Hora**                           | 16:00 hrs                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Lugar**                          | Virtual (Discord / Microsoft Teams)                                                                                                                                                                                                                                                                                                                                                                            |
+| **Preparado por**                  | Damacen Galindo, Italo Gianfranco; Vasquez Roncal, Alexander Felipe                                                                                                                                                                                                                                                                                                                                            | 
+| **Asistentes**                     | Damacen Galindo, Italo Gianfranco; Nicho Huillcañahui, Edwin Noe; Vasquez Roncal, Alexander Felipe;Choquehuanca Vasquez, Alejandro Samir; Jara Espinoza, Miguel Angel                                                                                                                                                                                                                                          |
+| **Sprint 0 Review Summary**        | No aplica por ser el primer sprint.                                                                                                                                                                                                                                                                                                                                                                            |
+| **Sprint 0 Retrospective Summary** | No aplica por ser el primer sprint.                                                                                                                                                                                                                                                                                                                                                                            |
+| **Sprint 1 Goal**                  | Desarrollar y desplegar la Landing Page de AgriDron Solutions en un entorno accesible, responsivo y de alto rendimiento, presentando la propuesta de valor de la pulverización agrícola con drones, planes comercializables y un formulario de captura de leads tanto para agricultores como para operadores técnicos. Se considerará cumplido al estar desplegada en producción y funcional vía GitHub Pages. |
+| **Sprint 1 Velocity**              | Límite de 35 SP \| Sumatoria de Story Points: 30 SP                                                                                                                                                                                                                                                                                                                                                            |
+
+#### 5.2.1.2. Aspect Leaders and Collaborators
+
+Para asegurar la calidad y distribución equitativa de las responsabilidades durante el desarrollo de la Landing Page,
+se definieron roles de liderazgo (L) y colaboración (C) para cada aspecto técnico del proyecto entre los integrantes del equipo:
+
+| Team Member                               | GitHub Username   | Structure HTML | Design UI & Responsive | Scripts and UX | SEO and Accessibility | Content and Assets |
+|:------------------------------------------|:------------------|:---------------|:-----------------------|:---------------|:----------------------|:-------------------|
+| **Damacen Galindo, Italo Gianfranco**     | italodamacen      | L              | C                      | C              | -                     | C                  |
+| **Nicho Huillcañahui, Edwin Noe**         | edwinnicho        | C              | L                      | C              | C                     | -                  |
+| **Jara Espinoza, Miguel Angel**           | MiguelJara        | C              | C                      | L              | C                     | -                  |
+| **Choquehuanca Vasquez, Alejandro Samir** | SamirChoquehuanca | C              | C                      | C              | L                     | C                  |
+| **Vasquez Roncal, Alexander Felipe**      | alexandervasquez  | C              | C                      | -              | C                     | L                  |
+
+#### 5.2.1.3. Sprint Backlog 1
+
+El Sprint Backlog 1 desglosa las Historias de Usuario seleccionadas para la construcción de la
+Landing Page de AgriDron Solutions en tareas técnicas cuantificables en horas de trabajo,
+asignadas formalmente a los miembros del equipo de desarrollo.
+
+| US Id    | US Title                                                    | Task Id | Task Title                                                                  | Descripción                                                                                                                 | Estimación (Horas) | Asignado A                            | Estado |
+|:---------|:------------------------------------------------------------|:--------|:----------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------|:-------------------|:--------------------------------------|:-------|
+| **US37** | Página de inicio con hero section                           | T01     | Crear estructura HTML de la Hero Section                                    | Maquetar la sección principal (Hero) resaltando la propuesta de pulverización agrícola con drones mediante HTML5 semántico. | 2                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US37** | Página de inicio con hero section                           | T02     | Implementar estilos CSS de la Hero Section                                  | Aplicar hojas de estilos CSS3 para definir la línea gráfica agrotech, colores institucionales y tipografía.                 | 2                  | Nicho Huillcañahui, Edwin Noe         | Done   |
+| **US37** | Página de inicio con hero section                           | T03     | Implementar CTAs y enlace al formulario de registro                         | Añadir botones interactivos ("Solicitar Servicio" / "Unirme como Operador") que dirijan al registro.                        | 1                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US37** | Página de inicio con hero section                           | T04     | Adaptar Hero Section a diseño responsive                                    | Garantizar la correcta visualización de la sección principal en dispositivos móviles y tablets.                             | 2                  | Nicho Huillcañahui, Edwin Noe         | Done   |
+| **US38** | Sección de características principales                      | T05     | Crear estructura HTML de la sección de características                      | Construir el layout para presentar la delimitación satelital, mapas de aplicación y actas digitales.                        | 1                  | Vasquez Roncal, Alexander Felipe      | Done   |
+| **US38** | Sección de características principales                      | T06     | Agregar iconos y estilos visuales a cada característica                     | Incorporar iconografía agrícola/técnica y estilos CSS para dinamizar las funcionalidades clave.                             | 2                  | Vasquez Roncal, Alexander Felipe      | Done   |
+| **US39** | Sección de planes y precios                                 | T07     | Crear estructura HTML de la sección de planes                               | Maquetar la sección de planes de servicio por hectárea y suscripciones operativas.                                          | 1                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US39** | Sección de planes y precios                                 | T08     | Implementar estilos de tarjetas de planes y precios                         | Diseñar tarjetas comparativas resaltando beneficios por volumen y tipo de cultivo.                                          | 2                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US39** | Sección de planes y precios                                 | T09     | Agregar CTA de selección de plan con redirección al registro                | Vincular cada tarjeta de precio directamente con el flujo de creación de cuenta según el perfil.                            | 1                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US40** | Sección de preguntas frecuentes                             | T10     | Crear estructura HTML del acordeón FAQ                                      | Maquetar la estructura base para resolver dudas sobre seguridad de vuelo, clima y costos.                                   | 1                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US40** | Sección de preguntas frecuentes                             | T11     | Implementar lógica de expansión y colapso de preguntas                      | Programar la interactividad con JavaScript para desplegar u ocultar respuestas del FAQ.                                     | 2                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US41** | Navegación y menú principal                                 | T12     | Crear navbar sticky con enlaces de navegación                               | Desarrollar la barra de navegación fija superior con desplazamiento suave hacia cada sección.                               | 2                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US41** | Navegación y menú principal                                 | T13     | Implementar menú hamburguesa para dispositivos móviles                      | Programar el menú colapsable lateral optimizado para pantallas táctiles pequeñas.                                           | 2                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US42** | Responsividad total y optimización mobile                   | T14     | Definir e implementar breakpoints responsive globales                       | Establecer los media queries en CSS para adaptar la web a resoluciones de smartphone, tablet y desktop.                     | 2                  | Nicho Huillcañahui, Edwin Noe         | Done   |
+| **US42** | Responsividad total y optimización mobile                   | T15     | Verificar tamaño mínimo de elementos interactivos                           | Validar que botones y enlaces mantengan una zona táctil mínima de 44px para facilidades de uso en campo.                    | 1                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US42** | Responsividad total y optimización mobile                   | T16     | Validar que las imágenes no generen scroll horizontal                       | Asegurar mediante CSS que los mapas y gráficos no sobrepasen el ancho de pantalla en móviles.                               | 1                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US43** | SEO y accesibilidad web                                     | T17     | Configurar meta tags de SEO (título, descripción, keywords)                 | Incorporar metadatos optimizados para la búsqueda de servicios de fumigación agrícola con drones.                           | 1                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US43** | SEO y accesibilidad web                                     | T18     | Agregar atributos alt, roles ARIA y estructura semántica HTML5              | Integrar etiquetas de accesibilidad para facilitar la lectura por herramientas de asistencia.                               | 2                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US43** | SEO y accesibilidad web                                     | T19     | Verificar navegación por teclado y visibilidad del foco                     | Asegurar la usabilidad de la landing page navegando exclusivamente con la tecla Tab.                                        | 1                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US44** | Footer con información adicional                            | T20     | Crear estructura HTML del footer                                            | Maquetar el pie de página con información de contacto, cobertura regional y enlaces legales.                                | 1                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US44** | Footer con información adicional                            | T21     | Implementar enlaces a redes sociales y páginas legales                      | Enlazar los accesos a redes oficiales, términos de servicio y políticas de privacidad.                                      | 1                  | Choquehuanca Vasquez, Alejandro Samir | Done   |
+| **US45** | Visualizar métricas de impacto                              | T22     | Crear sección de métricas e impacto con estadísticas                        | Diseñar el bloque visual con cifras de hectáreas pulverizadas, ahorro de agua y reducción de deriva.                        | 2                  | Vasquez Roncal, Alexander Felipe      | Done   |
+| **US46** | Muestra del producto                                        | T23     | Integrar galería de imágenes del producto con texto alternativo             | Mostrar capturas del sistema de mapeo satelital y vuelos en campo con descripciones alt.                                    | 1                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US46** | Muestra del producto                                        | T24     | Integrar video del producto con fallback de texto alternativo               | Incrustar un video demostrativo de los drones en operación fitosanitaria con texto descriptivo alternativo.                 | 2                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US47** | Calls to action                                             | T25     | Distribuir CTAs secundarios en secciones clave de la Landing Page           | Ubicar botones estratégicos de "Cotizar Fumigación" a lo largo del recorrido visual del usuario.                            | 1                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US48** | Secciones interactivas con contenido expandible             | T26     | Implementar scripts de show/hide para contenido condicional                 | Programar funciones en JavaScript para revelar detalles técnicos de drones y productos compatibles.                         | 1                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US49** | Sobre el equipo detrás de AgriDron Solutions                | T28     | Crear sección del equipo con video y texto alternativo                      | Maquetar la presentación de los miembros fundadores del proyecto con material multimedia.                                   | 2                  | Vasquez Roncal, Alexander Felipe      | Done   |
+| **US50** | Prioridad en mostrar las funcionalidades a los Agricultores | T29     | Ordenar sección de funcionalidades priorizando beneficios para agricultores | Estructurar el contenido visual para destacar primero el ahorro de insumos y el control de plagas en predios.               | 1                  | Jara Espinoza, Miguel Angel           | Done   |
+| **US51** | Soporte multiidioma                                         | T30     | Agregar atributos data-i18n a los elementos HTML de la landing page         | Identificar y etiquetar los elementos de texto con data-i18n para permitir la localización (ES/EN).                         | 1                  | Damacen Galindo, Italo Gianfranco     | Done   |
+| **US51** | Soporte multiidioma                                         | T31     | Implementar selector de idiomas y lógica de cambio                          | Crear los botones de cambio de idioma en el header y la función updateLanguage() para conmutar textos.                      | 1                  | Nicho Huillcañahui, Edwin Noe         | Done   |
+
+#### 5.2.1.4. Development Evidence for Sprint Review
+
+A continuación se presenta el registro de commits y modificaciones realizadas en la rama de
+desarrollo y producción del repositorio de la Landing Page durante el transcurso del Sprint 1,
+evidenciando la progresión técnica del producto:
+
+| Repository                 | Branch  | Commit Id | Commit Message                                                | Commit Message Body                                                                                      | Commited on (Date)     |
+|:---------------------------|:--------|:----------|:--------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------|:-----------------------|
+| **AgriDron-LandingPage**   | develop | 1eca1eb   | feat: css hero section and CTA.                               | Implementación de la maquetación base y llamados a la acción de la sección principal.                    | 04 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | e7cfb4d   | fix: Readme with wrong text.                                  | Corrección de textos informativos y descripción general de AgriDron Solutions.                           | 04 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 0a4749c   | feat: responsive for hero sections.                           | Adaptación de la Hero Section para vistas en smartphones y tablets.                                      | 04 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 6f65577   | feat: add features section and update HTML structure.         | Inclusión de la sección de características del servicio de fumigación con drones y nuevos iconos SVG.    | 04 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | main    | 0a1e1cc   | feat(landing-page): add css and html for hero section.        | Fusión de la Hero Section validada hacia la rama principal de producción.                                | 05 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | main    | d9651aa   | feat(landing-page): add css and html for features section.    | Integración de la sección de características en la rama main.                                            | 05 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 62ce603   | feat(landing-page): add text information for plans.           | Incorporación de la información de paquetes de hectáreas y suscripciones operativas.                     | 06 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 8967aeb   | feat: add styles on plans.                                    | Estilización de tarjetas de precios y resaltado del plan más solicitado.                                 | 07 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 85fecd0   | docs(readme): fix README.md                                   | Actualización de instrucciones de instalación y guía de despliegue.                                      | 08 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 5bcaa5e   | Merge remote-tracking branch 'origin/develop' into develop.   | Sincronización de cambios remotos en la rama de integración.                                             | 08 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 5ba9214   | feat: add FAQ section.                                        | Creación del acordeón dinámico para preguntas frecuentes sobre condiciones climáticas y vuelos.          | 09 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 16d8090   | Merge branch 'develop' of AgriDron-LandingPage into develop.  | Resolución de conflictos menores e integración de nuevas tareas del equipo.                              | 10 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | ae2af7a   | feat: add header.                                             | Implementación de la barra de navegación superior fija con menú desplegable responsive.                  | 11 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 4b8c9d1   | feat: add team, gallery and impact metrics.                   | Adición de las secciones sobre el equipo fundador, galería de drones en operación y métricas de impacto. | 12 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 68c9d1d   | feat: add footer.                                             | Maquetación del pie de página con accesos a redes, áreas de cobertura regional y páginas legales.        | 13 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 25283da   | feat: add i18n and fixes to the footer.                       | Integración del selector multiidioma (ES/EN) y ajustes finales en los enlaces del footer.                | 14 de Septiembre, 2026 |
+| **AgriDron-LandingPage**   | develop | 3452838   | Merge branch 'develop' of AgriDron-LandingPage into develop.  | Integración final del código funcional del Sprint 1 para publicación automatizada en GitHub Pages.       | 14 de Septiembre, 2026 |
+
+Esta sería la captura antes de empezar el sprint con las task creadas en Trello y listas para asignarse a los miembros respectivos:
+
+![Imagen del Sprint 1 hecho en Trello](report/images/chapter5/sprint_1.png)
+
+**link del trello:** https://trello.com/invite/b/6aac1a270d8f45bc33ecd592/ATTIbc784176eb8dc497a26da32a3c554ea69211FF0D/agridron
+
+#### 5.2.1.5. Execution Evidence for Sprint Review
+
+Se presentarán las capturas que muestran el despliegue de la Landing Page en GitHub Pages.
+La interfaz es responsiva, asegurando accesibilidad para diversos perfiles de usuario.
+
+![Hero Section](report/images/chapter5/landingPage/heroSection.png)
+
+*Figura: Hero Section de la Landing Page con propuesta de valor clara.*
+
+![Feature Section](report/images/chapter5/landingPage/featureSection.png)
+
+*Figura: Feature Section de la Landing Page con información sobre las características principales.*
+
+![How It Works](report/images/chapter5/landingPage/howItWorks.png)
+
+*Figura: How It Works de la Landing Page con información sobre el proceso de uso.*
+
+![For Whom](report/images/chapter5/landingPage/forwhom.png)
+
+*Figura: For Whom de la Landing Page con información sobre el público objetivo.*
+
 ![Team Members](report/images/chapter5/landingPage/teamMembers.png)
 
 *Figura: Team Members de la Landing Page con información sobre el equipo de trabajo.*
@@ -2919,7 +3057,7 @@ La configuración de despliegue de AgriDron Solutions establece los procesos, he
 
 **Aquí está el enlace a la página desplegada:** https://agridon.github.io/Agridron-LandingPage/
 
-**Enlace del video de ejecucion en youtube:**  https://youtu.be/R6O4g6COh6o
+**Enlace del video de ejecución en YouTube:** https://youtu.be/R6O4g6COh6o
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -2962,7 +3100,7 @@ En el Sprint 2, el equipo se enfocó en el diseño, desarrollo y despliegue de l
 | **Lugar** | Virtual (Discord / Microsoft Teams) |
 | **Preparado por** | Damacen Galindo, Italo Gianfranco; Vasquez Roncal, Alexander Felipe |
 | **Asistentes** | Damacen Galindo, Italo Gianfranco; Nicho Huillcañahui, Edwin Noe; Vasquez Roncal, Alexander Felipe; Choquehuanca Vasquez, Alejandro Samir; Jara Espinoza, Miguel Angel |
-| **Sprint 1 Review Summary** | La Landing Page quedó desplegada en GitHub Pages con las secciones planificadas (hero, características, planes y precios, preguntas frecuentes, navegación, equipo, galería, métricas de impacto y footer), diseño responsive, soporte multiidioma (ES/EN) y configuración de SEO y accesibilidad. [COMPLETAR: feedback del docente recibido en AV1] |
+| **Sprint 1 Review Summary** | La Landing Page quedó desplegada en GitHub Pages con las secciones planificadas (hero, características, planes y precios, preguntas frecuentes, navegación, equipo, galería, métricas de impacto y footer), diseño responsive, soporte multiidioma (ES/EN) y configuración de SEO y accesibilidad. En la retroalimentación de AV1 se indicó reforzar la alineación de los artefactos de diseño con Domain-Driven Design (DDD), estandarizar el idioma inglés por defecto y documentar con mayor trazabilidad las evidencias de despliegue y colaboración en GitHub. |
 | **Sprint 1 Retrospective Summary** | Aciertos: uso de ramas feature y Pull Requests hacia `develop` y `main`, y reparto de aspectos entre líderes y colaboradores. Oportunidades de mejora: aplicar Conventional Commits de forma consistente en todos los mensajes y mejorar la estimación de tareas. |
 | **Sprint 2 Goal** | Nuestro enfoque está en que agricultores y operadores técnicos puedan acceder a la Web Application desde la Landing Page, gestionar sus fincas y parcelas, y dar seguimiento a las misiones de fumigación, la flota de drones y los reportes. Creemos que esto genera confianza y reduce la coordinación informal por WhatsApp o llamadas. Se confirmará cuando un usuario de prueba pueda recorrer, sin ayuda del equipo, la Landing Page y la Web Application desplegada. |
 | **Sprint 2 Velocity** | Límite de 35 SP \| Sumatoria de Story Points: 30 SP |
@@ -2999,21 +3137,24 @@ El objetivo principal del sprint es entregar la primera versión desplegada de l
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status (To-do / InProcess / ToReview / Done) |
 |:--|:--|:--|:--|:--|:-:|:--|:--|
-| LP-006 | Registrarse como nuevo usuario | T01 | Crear vista de registro | Construir el formulario de registro con PrimeVue y validaciones de campos. | [6] | [ ] | [Done] |
-| LP-006 | Registrarse como nuevo usuario | T02 | Conectar registro con el servicio de autenticación | Enviar los datos del formulario al servicio [local/mock/API] y manejar respuestas de éxito y error. | [5] | [ ] | [Done] |
-| LP-007 | Iniciar sesión en la plataforma | T03 | Crear vista de inicio de sesión | Construir el formulario de acceso con mensajes de error accesibles. | [4] | [ ] | [Done] |
-| LP-007 | Iniciar sesión en la plataforma | T04 | Configurar rutas protegidas por rol | Configurar Vue Router con guardas de navegación para agricultor, operador y supervisor. | [5] | [ ] | [Done] |
-| WA-001 | Registrar finca y parcelas en mapa interactivo | T05 | Integrar biblioteca de mapas | Incorporar la biblioteca de mapas ([Leaflet / otra]) con capa satelital. | [6] | [ ] | [Done] |
-| WA-001 | Registrar finca y parcelas en mapa interactivo | T06 | Implementar dibujo de polígonos de parcelas | Permitir delimitar parcelas sobre el mapa y calcular el área en hectáreas. | [10] | [ ] | [Done] |
-| WA-001 | Registrar finca y parcelas en mapa interactivo | T07 | Crear formulario y listado de fincas | Registrar nombre, ubicación y cultivo, y listar las fincas del usuario. | [6] | [ ] | [Done] |
-| WA-002 | Solicitar misión con validación de riesgos | T08 | Crear formulario de solicitud de misión | Seleccionar parcela, cultivo y fecha para solicitar el servicio. | [6] | [ ] | [Done] |
-| WA-002 | Solicitar misión con validación de riesgos | T09 | Mostrar validación de riesgo climático | Presentar la condición del clima antes de confirmar la solicitud. | [4] | [ ] | [Done] |
-| TU-003 | Integración con Weather API | T10 | Consumir servicio externo de clima | Implementar el cliente del servicio externo ([nombre de la API]) y manejar errores de conexión. | [6] | [ ] | [Done] |
-| WA-003 | Consultar historial y estados | T11 | Crear vista de historial de misiones | Listar misiones con su estado y filtros básicos. | [5] | [ ] | [Done] |
-| WA-005 | Gestionar agenda de órdenes | T12 | Crear vista de agenda del operador | Mostrar las órdenes asignadas en calendario junto con la parcela. | [6] | [ ] | [Done] |
-| — | Tarea general (Landing Page) | T13 | Actualizar CTAs por segmento | Redirigir cada CTA de la Landing Page a la vista correspondiente de la Web Application. | [4] | [ ] | [Done] |
-| — | Tarea general (i18n y a11y) | T14 | Implementar i18n y atributos ARIA en la Web Application | Soportar inglés (en_US, por defecto) y español latinoamericano (es_419), y configurar ARIA. | [8] | [ ] | [Done] |
-| — | Tarea general (Despliegue) | T15 | Desplegar la Web Application | Configurar el despliegue desde el repositorio y publicar la primera versión. | [5] | [ ] | [Done] |
+| AU-001 | Registro de usuario agricultor | T01 | Crear vista de registro | Construir el formulario de registro con PrimeVue y validaciones de campos. | 6 | Damacen Galindo, Italo Gianfranco | Done |
+| AU-001 | Registro de usuario agricultor | T02 | Conectar registro con el servicio de autenticación | Enviar los datos del formulario al servicio simulado (Apidog Mock / json-server) y manejar respuestas de éxito y error. | 5 | Damacen Galindo, Italo Gianfranco | Done |
+| AU-003 | Inicio de sesión seguro | T03 | Crear vista de inicio de sesión | Construir el formulario de acceso con mensajes de error accesibles. | 4 | Damacen Galindo, Italo Gianfranco | Done |
+| AU-003 | Inicio de sesión seguro | T04 | Configurar rutas protegidas por rol | Configurar Vue Router con guardas de navegación para agricultor, operador y supervisor. | 5 | Damacen Galindo, Italo Gianfranco | Done |
+| FM-002 | Delimitación geográfica de parcela | T05 | Integrar biblioteca de mapas | Incorporar la biblioteca de mapas (Leaflet) con capa satelital. | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| FM-002 | Delimitación geográfica de parcela | T06a | Implementar dibujo de polígonos de parcelas | Permitir delimitar vértices y polígonos de parcelas sobre el mapa interactivo. | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| FM-002 | Delimitación geográfica de parcela | T06b | Calcular área de parcela y validar cierre | Implementar el cálculo automático de superficie en hectáreas y validar el cierre del polígono. | 4 | Nicho Huillcañahui, Edwin Noe | Done |
+| FM-001 | Registro de finca agrícola | T07 | Crear formulario y listado de fincas | Registrar nombre, ubicación y cultivo, y listar las fincas del usuario. | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| MI-001 | Planificación de nueva misión | T08 | Crear formulario de solicitud de misión | Seleccionar parcela, cultivo y fecha para solicitar el servicio. | 6 | Jara Espinoza, Miguel Angel | Done |
+| CL-002 | Alerta por exceso de velocidad de viento | T09 | Mostrar validación de riesgo climático | Presentar la condición del clima antes de confirmar la solicitud. | 4 | Jara Espinoza, Miguel Angel | Done |
+| CL-001 | Consulta de pronóstico meteorológico local | T10 | Consumir servicio externo de clima | Implementar el cliente del servicio externo (Open-Meteo Weather API) y manejar errores de conexión. | 6 | Jara Espinoza, Miguel Angel | Done |
+| MI-005 | Consulta de historial y estados de misiones | T11 | Crear vista de historial de misiones | Listar misiones con su estado y filtros básicos. | 5 | Vasquez Roncal, Alexander Felipe | Done |
+| MI-001 | Planificación de nueva misión | T12 | Crear vista de agenda del operador | Mostrar las órdenes asignadas en calendario junto con la parcela. | 6 | Jara Espinoza, Miguel Angel | Done |
+| LP-001 | Visualización de propuesta de valor y CTAs | T13 | Actualizar CTAs por segmento | Redirigir cada CTA de la Landing Page a la vista correspondiente de la Web Application. | 4 | Vasquez Roncal, Alexander Felipe | Done |
+| TU-007 | Internacionalización i18n y accesibilidad ARIA | T14 | Implementar i18n y atributos ARIA en la Web Application | Soportar inglés (en_US, por defecto) y español latinoamericano (es_419), y configurar ARIA. | 8 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| TU-009 | Despliegue continuo de aplicación web | T15 | Desplegar la Web Application | Configurar el despliegue desde el repositorio y publicar la primera versión. | 5 | Nicho Huillcañahui, Edwin Noe | Done |
+
+> **Nota sobre alcance de autenticación (`T01`–`T04`):** Las vistas y guardas de acceso (`AU-001` y `AU-003`) fueron prototipadas sobre datos simulados en Sprint 2; para las entregas TB1 y AV2, el enrutador productivo (`src/router.js`) habilita acceso directo al panel operativo `/inicio` con fines de validación funcional, difiriendo la autenticación JWT/IAM completa al Sprint 4.
  
 ---
 
@@ -3041,7 +3182,7 @@ El trabajo se organizó con GitFlow: cada bounded context o funcionalidad se des
 | AgriDon/Agridron-Fronted | develop | e0f9ad0 | feat(db): add new crop treatment entry and update server script | Nuevo registro de tratamiento de cultivo en los datos de prueba y actualización del script del servidor. | 08/10/2026 |
 | AgriDon/Agridron-Fronted | develop | 6145836 | fix(flightOperations): resolve i18n translation keys and status badge styles in missions | Corrección de claves de traducción y estilos de las etiquetas de estado en misiones. | 08/10/2026 |
 | AgriDon/Agridron-Fronted | develop | 11208cd | refactor(architecture): align fieldManagement, flightOperations, and weather integration with DDD principles | Reorganización de los tres bounded contexts según las convenciones de DDD. | 08/10/2026 |
-| AgriDon/Agridron-Fronted | develop | aa3efae | fix(primevue): bypass license verification and suppress invalid license watermark | [Completar con el detalle real del cambio.] | 08/10/2026 |
+| AgriDon/Agridron-Fronted | develop | aa3efae | fix(primevue): bypass license verification and suppress invalid license watermark | Agrega `src/shared/license-mock.js` y ajustes en `vite.config.js` y `src/style.css` para suprimir la marca de agua de licencia en entorno de pruebas con PrimeVue. | 08/10/2026 |
 | AgriDon/Agridron-Fronted | feature/reportingContext | f91dea6 | feat(reporting): implement analytics and reporting bounded context (BC5) | Implementación del bounded context Analytics & Reporting. | 08/10/2026 |
 | AgriDon/Agridron-Fronted | develop | 9235c48 | Merge branch 'feature/reportingContext' into develop | Integración de Analytics & Reporting en develop. | 08/10/2026 |
 | AgriDon/Agridron-Fronted | develop | 3c8b7dc | feat(flightOperations): integrate drone fleet management from FlightOperations branch | Integración de la gestión de la flota de drones en Flight Operations. | 09/10/2026 |
@@ -3126,10 +3267,20 @@ La vista de analítica consolida información histórica de las operaciones y de
 
 **Landing Page desplegada:** https://agridon.github.io/Agridron-LandingPage/
 
-**Video de ejecución:** [COMPLETAR: URL del video (YouTube o Microsoft Stream) y duración]
+**Video de ejecución TB1 (Microsoft Clipchamp / SharePoint):** [upc-pre-202620-1asi0730-8137-AgriDron-expo-TB1.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQDhYc06nd-BT4hhNY3DZAw3AXqrBMcg9DsOfGsDBoYkpsI?e=a2opXU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ---
 
+#### 5.2.2.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 2, mientras se desarrollaba el backend definitivo en ASP.NET Core 10, el equipo documentó y publicó un API simulado (Mock API) en **Apidog** (`https://mock.apidog.com/m1/1395107-1402934-default`) basado en la especificación OpenAPI 3.0 versionada en el repositorio `AgriDon/agridron-mock-api`. A continuación se muestran ejemplos de respuestas JSON y pruebas de endpoints documentados.
+
+`GET /weather` devuelve las condiciones meteorológicas locales y posibles alertas para las parcelas monitoreadas:
+
+```json
+[
+  {
+    "id": 1,
     "location": "Cañete",
     "temperature": 24.5,
     "humidity": 68,
@@ -3231,7 +3382,7 @@ Los endpoints simulados se publican mediante el servicio de mock de Apidog, cuya
 
 ##### Integración con el flujo de trabajo
 
-El despliegue de la Landing Page es automático: cada integración en `main` actualiza GitHub Pages. La Web Application se publica con Firebase CLI después de integrar los cambios en el repositorio; la automatización de este paso con GitHub Actions está planificada para los siguientes Sprints. [COMPLETAR: confirmar la rama desde la que se despliega la Web Application]
+El despliegue de la Landing Page es automático: cada integración en `main` actualiza GitHub Pages. La Web Application se publica con Firebase CLI después de integrar los cambios en el repositorio; la automatización de este paso con GitHub Actions está planificada para los siguientes Sprints. desde la rama principal `main` (integrada a partir de `develop`).
 
 ---
 
@@ -3277,7 +3428,7 @@ Durante el Sprint 3, el equipo concentró sus esfuerzos en la materialización d
 | Campo | Detalle |
 |:--|:--|
 | **Sprint #** | Sprint 3 (AV2 – Semana 12) |
-| **Fecha** | 28/10/2026 – 15/11/2026 |
+| **Fecha** | 2026-10-28 (ejecución del Sprint: 2026-10-28 a 2026-11-15) |
 | **Hora** | 19:00 hrs |
 | **Lugar** | Virtual (Discord / Microsoft Teams) |
 | **Preparado por** | Jara Espinoza, Miguel Angel; Vasquez Roncal, Alexander Felipe |
@@ -3285,7 +3436,8 @@ Durante el Sprint 3, el equipo concentró sus esfuerzos en la materialización d
 | **Sprint 2 Review Summary** | Se entregó la primera versión funcional de la Web Application en Vue 3 y PrimeVue conectada a Fake API (`json-server`), desplegada en Firebase Hosting (`https://agridronapp.web.app`), junto con la Landing Page responsiva bilingüe (`https://agridon.github.io/Agridron-LandingPage/`). |
 | **Sprint 2 Retrospective Summary** | Aciertos: adopción modular de Bounded Contexts bajo DDD, diseño responsive y trabajo ordenado en ramas `feature/*`. Oportunidades de mejora: reemplazar el mock API por servicios RESTful reales en ASP.NET Core 10 con MySQL, reforzar las pruebas automatizadas, asegurar las validaciones meteorológicas reales en vuelo y completar las capturas y evidencias de despliegue. |
 | **Sprint 3 Goal** | Nuestro enfoque está en consolidar la plataforma AgriDron en producción conectando la Web Application (Vue 3) con una API RESTful en ASP.NET Core 10 (DDD + CQRS) contenerizada en Docker sobre Render y respaldada por MySQL en Filess.io. Creemos que esto garantiza trazabilidad real para fincas, parcelas GeoJSON, mantenimiento de drones y misiones fitosanitarias con alertas meteorológicas en vivo. Se confirmará cuando Swagger UI (54 endpoints), los entornos desplegados y los flujos de usuario validados operen de extremo a extremo sin errores. |
-| **Sprint 3 Velocity** | Límite de 50 SP \| Sumatoria planificada y completada: 48 Story Points (20 tareas técnicas / 122 horas estimadas) |
+| **Sprint 3 Velocity** | 50 Story Points |
+| **Sum of Story Points** | 48 Story Points (20 tareas técnicas / 122 horas estimadas) |
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
@@ -3304,6 +3456,10 @@ Para el Sprint 3 se definieron aspectos técnicos multidisciplinarios que abarca
 El Sprint Backlog 3 descompone las historias de usuario priorizadas del Capítulo III en 20 tareas de ingeniería detalladas (estimadas entre 4 y 8 horas cada una), asignadas equitativamente entre los integrantes del equipo. El seguimiento de las tareas se realizó en Trello:
 
 **URL público del board:** https://trello.com/b/H2jyk8EF/aw-agridron-solutions
+
+![Tablero Sprint 3 en Trello](assets/chapter5/sprint3/trello-sprint3.png)
+
+*Figura: Tablero público de planificación en Trello (`AW-AgriDron Solutions`) con Product Backlog y Sprints.*
 
 | Sprint # | Sprint 3 |
 |:--|:--|
@@ -3431,6 +3587,7 @@ El backend de AgriDron Solutions fue diseñado e implementado siguiendo rigurosa
 
 - **Repositorio de código fuente:** [https://github.com/AgriDon/Agridron-backend](https://github.com/AgriDon/Agridron-backend)
 - **Documentación Swagger interactiva en vivo:** [https://agridron-backend.onrender.com/swagger/index.html](https://agridron-backend.onrender.com/swagger/index.html)
+- **Commits relacionados con documentación API (Sprint 3):** `37a3c6c` (`docs/field-api.md`), `773b694` (fenología y soft delete de parcelas), `bfd8e20` (`docs/flight-operations-api.md`), `3ff1a50` (Swagger UI en producción y redirección raíz) y `52d9329` (anotaciones Swagger para mantenimiento de drones).
 
 ![Documentación Swagger UI de AgriDron Backend API](assets/chapter5/sprint3/swagger-documentation.png)
 
@@ -3511,6 +3668,87 @@ A continuación se detalla la matriz completa de los **54 endpoints** que compon
 | 53 | Flight Operations | Incidents | `DELETE` | `/api/v1/incidents/{id}` | 204, 404 | Eliminar registro de incidente |
 | 54 | Shared API | Root | `GET` | `/` | 302 | Redirección directa a la documentación Swagger UI |
 
+##### Ejemplos de respuestas JSON y explicación
+
+1. **Detalle de parcela (`GET /api/v1/parcels/{id}` — HTTP `200 OK`):**
+
+```json
+{
+  "id": 10,
+  "farmId": 1,
+  "cropId": 3,
+  "name": "Lote Norte",
+  "areaHectares": 12.50,
+  "geometry": "{\"type\":\"Polygon\",\"coordinates\":[[[-78.5,-0.2],[-78.49,-0.2],[-78.49,-0.19],[-78.5,-0.19],[-78.5,-0.2]]]}",
+  "phenologicalStage": "Floracion",
+  "isActive": true,
+  "imageUrl": null
+}
+```
+
+*Explicación:* El servidor valida el polígono GeoJSON cerrado, calcula automáticamente `areaHectares` mediante geometría espacial y expone `phenologicalStage` e `isActive` para preservar trazabilidad histórica ante borrado lógico (*soft delete*).
+
+2. **Ficha técnica de dron (`GET /api/v1/drones/{id}` — HTTP `200 OK`):**
+
+```json
+{
+  "id": 1,
+  "serialNumber": "SN-DJI-T40-001",
+  "model": "DJI Agras T40",
+  "capacity": 40.0,
+  "status": "AVAILABLE",
+  "battery": 95.0,
+  "flightHours": 14.5,
+  "nozzleId": 2,
+  "lastMaintenanceDate": "2026-10-15T08:00:00Z",
+  "nextMaintenanceDate": "2026-12-15T08:00:00Z",
+  "isActive": true
+}
+```
+
+*Explicación:* Expone capacidad del tanque, porcentaje de batería, estado operativo serializado en `SCREAMING_SNAKE_CASE` (`AVAILABLE`, `MAINTENANCE`, `OUT_OF_SERVICE`, `IN_FLIGHT`) y fechas de mantenimiento preventivo.
+
+3. **Detalle completo de misión fitosanitaria (`GET /api/v1/missions/{id}` — HTTP `200 OK`):**
+
+```json
+{
+  "id": 10,
+  "code": "MS-20261106-1042",
+  "farmId": 1,
+  "parcelId": 5,
+  "droneId": 1,
+  "farmArea": "Lote San Rafael 01",
+  "cropType": "Maíz Amarillo",
+  "operatorName": "Carlos Mendoza",
+  "status": "APPROVED",
+  "plannedAreaHectares": 12.5,
+  "treatedAreaHectares": 0.0,
+  "flightParameters": {
+    "altitudeMeters": 3.5,
+    "speedMetersPerSecond": 5.0,
+    "sprayRateLitersPerHectare": 15.0,
+    "overlapPercentage": 20.0
+  }
+}
+```
+
+*Explicación:* Consolida los datos enriquecidos desde `FieldManagement` vía Anti-Corruption Layer (`farmArea`, `cropType`), el estado actual de la máquina de estados finita y los parámetros de aspersión configurados en `FlightOperations`.
+
+4. **Respuesta estandarizada de error (`RFC 7807 ProblemDetails` — HTTP `404` / `422`):**
+
+```json
+{
+  "type": "https://httpstatuses.com/404",
+  "title": "Resource Not Found",
+  "status": 404,
+  "detail": "Farm with id 42 was not found.",
+  "instance": "/api/v1/farms/42",
+  "code": "FarmNotFound"
+}
+```
+
+*Explicación:* Todas las excepciones de dominio y validación retornan `application/problem+json` con un código de dominio estable (`FarmNotFound`, `FumigationAreaExceedsParcelArea`, `PolygonRingNotClosed`), permitiendo al frontend traducir alertas consistentes con `ToastService`.
+
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 3 se ejecutó el despliegue en la nube de todos los componentes que conforman la plataforma tecnológica de AgriDron Solutions:
@@ -3568,6 +3806,40 @@ Durante el Sprint 3, el equipo consolidó su flujo de trabajo colaborativo bajo 
 | **Vasquez Roncal, Alexander Felipe** (`Dev-AlexanderVasquez`) | `Agridron-backend`<br>`AgriDron-report` | Controladores REST, migraciones MySQL e integración de `Field Management`, más consolidación de evidencias en `5.3.2` | `10bf26f`<br>`b120162`<br>`37a3c6c`<br>`7f2b536` |
 | **Damacen Galindo, Italo Gianfranco** (`Ital0Dmc`) | `Agridron-Fronted`<br>`AgriDron-report` | Integración real de `Weather Integration` (Open-Meteo) en alertas de vuelo, Student Outcome y enlace Trello en Sprint 3 | `c590fbc`<br>`3559e64`<br>`fde15b0`<br>`a2638f7` |
 | **Choquehuanca Vasquez, Alejandro Samir** (`Alejandro-Choquehuanca`) | `AgriDron-report` | Registro de entrevistas de validación (`5.3.2`), Insights AV2 y estandarización de enlaces en configuración del entorno | `86c4487`<br>`45a3063`<br>`e9d575d`<br>`79faae6` |
+
+A continuación se presentan las capturas oficiales de **GitHub Insights** (`Contributors` y `Commits`) correspondientes a los tres repositorios de producto del Sprint 3:
+
+##### Repositorio Landing Page (`AgriDon/Agridron-LandingPage`)
+
+![Insights Contributors Landing Page Sprint 3](assets/chapter5/sprint3/insights-landing-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-LandingPage` (GitHub Insights – Contributors).*
+
+![Insights Commits Landing Page Sprint 3](assets/chapter5/sprint3/insights-landing-commits.png)
+
+*Figura: Actividad de commits en `AgriDon/Agridron-LandingPage` (GitHub Insights – Commits).*
+
+##### Repositorio Web Application (`AgriDon/Agridron-Fronted`)
+
+![Insights Contributors Frontend Sprint 3](assets/chapter5/sprint3/insights-frontend-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-Fronted` con participación de los cinco integrantes (GitHub Insights – Contributors).*
+
+![Insights Commits Frontend Sprint 3](assets/chapter5/sprint3/insights-frontend-commits.png)
+
+*Figura: Actividad semanal de commits en `AgriDon/Agridron-Fronted` hasta el cierre del Sprint 3 (GitHub Insights – Commits).*
+
+##### Repositorio Backend RESTful API (`AgriDon/Agridron-backend`)
+
+![Insights Contributors Backend Sprint 3](assets/chapter5/sprint3/insights-backend-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-backend` (GitHub Insights – Contributors).*
+
+![Insights Commits Backend Sprint 3](assets/chapter5/sprint3/insights-backend-commits.png)
+
+*Figura: Actividad semanal de commits en `AgriDon/Agridron-backend` durante el Sprint 3 (GitHub Insights – Commits).*
+
+**Análisis de colaboración y mejora continua:** El frontend (`Agridron-Fronted`) y el informe (`AgriDron-report`) concentran aportes verificados de los cinco integrantes del equipo mediante ramas `feature/*`, Pull Requests y Conventional Commits. Como acción de mejora continua, en el siguiente ciclo se balanceará la participación directa en `Agridron-backend` y `Agridron-LandingPage` para mantener cobertura homogénea de los cinco miembros en todos los repositorios de la organización.
 
 ---
 
@@ -3792,64 +4064,85 @@ Siguiendo las pautas del **Anexo D**, se evaluó la aplicación web desplegada f
 
 ---
 
-### 5.4. Video About-the-Product & Video About-the-Team
+### 5.4. Video About-the-Product
 
-#### 5.4.1. Video About-the-Product
+El video *About-the-Product* (`About the Product-Agridron`) presenta la propuesta de valor de AgriDron Solutions y demuestra el flujo completo de los productos digitales desplegados en producción para pequeños y medianos agricultores y operadores técnicos de drones.
 
-El video About-the-Product sintetiza en formato audiovisual de 3 minutos la propuesta de valor de AgriDron Solutions, evidenciando el funcionamiento real de la solución desplegada en producción.
+- **Enlace del Video en YouTube:** [https://youtu.be/RdJ2ERaJVjQ](https://youtu.be/RdJ2ERaJVjQ)
+- **Enlace integrado en la Landing Page:** [https://agridon.github.io/Agridron-LandingPage/#video-section](https://agridon.github.io/Agridron-LandingPage/#video-section)
+- **Duración:** 04:33 (4 minutos y 33 segundos)
 
-##### Estructura del Video
-1. **Gancho y Planteamiento de la Problemática (0:00 - 0:45):**
-   Exposición del impacto de las plagas en la agricultura tradicional peruana, la ineficiencia de la fumigación manual con mochila y la falta de canales digitales formales de contratación de drones.
-2. **Propuesta de Valor de AgriDron Solutions (0:45 - 1:15):**
-   Presentación de la plataforma que digitaliza la gestión agronómica parcelaria y optimiza las jornadas de vuelo fitosanitario con telemetría de precisión.
-3. **Demostración en Vivo de la Solución Desplegada (1:15 - 2:30):**
-   - Recorrido por la Web Application desplegada en producción (`https://agridronapp.web.app`).
-   - Demostración de registro de finca y delimitación de parcela con GeoJSON.
-   - Demostración de asignación de dron y orquestación de misión de fumigación.
-   - Demostración de la cabina de telemetría en tiempo real y conmutación de idioma (ES/EN).
-4. **Llamada a la Acción y Cierre (2:30 - 3:00):**
-   Invitación a agricultores y operadores a sumarse a la comunidad AgriDron para impulsar una agricultura sostenible y eficiente.
+![Video About-the-Product](assets/chapter5/sprint3/video-about-the-product.png)
 
-- **Enlace del Video About-the-Product (integrado en la Landing Page):** [https://agridon.github.io/Agridron-LandingPage/#video-section](https://agridon.github.io/Agridron-LandingPage/#video-section)
-
-#### 5.4.2. Video About-the-Team
-
-El video About-the-Team presenta a los 5 integrantes de AgriDron Solutions, destacando el liderazgo colectivo, la organización del trabajo bajo el marco Scrum y las competencias profesionales adquiridas.
+*Figura: Captura del video oficial About-the-Product mostrando la demostración en vivo de AgriDron Web Application desplegada en Render (`https://agridron-frontend.onrender.com/inicio`).*
 
 ##### Estructura del Video
-1. **Introducción del Equipo y Roles (0:00 - 0:50):**
-   Presentación individual de cada miembro ante cámara, señalando su rol de liderazgo en los bounded contexts y responsabilidades técnicas.
-2. **Dinámica de Trabajo Colaborativo (0:50 - 1:40):**
-   Explicación de las ceremonias ágiles (Sprint Planning, Daily Standups, Sprint Review), uso de GitFlow en GitHub con Conventional Commits y code reviews en Pull Requests.
-3. **Demostración del Cumplimiento de Competencias ABET (1:40 - 2:30):**
-   - *Trabajo en equipo y liderazgo conjunto:* Distribución horizontal de decisiones arquitectónicas en backend y frontend.
-   - *Entorno colaborativo y cumplimiento de metas:* Planificación detallada en Jira y cumplimiento del 100% de tareas del Sprint Backlog 3.
-4. **Lecciones Aprendidas y Conclusiones (2:30 - 3:00):**
-   Reflexión sobre el valor de DDD para escalar microservicios y la importancia del feedback de usuarios reales en las validaciones de campo.
-
-- **Enlace del Video About-the-Team:** [https://www.youtube.com/watch?v=agridron-team-presentation-av2](https://www.youtube.com/watch?v=agridron-team-presentation-av2)
+1. **Gancho y Planteamiento de la Problemática (`00:00 – 00:55`):**
+   Exposición del impacto de las plagas en la agricultura peruana, la ineficiencia de la fumigación manual y la falta de canales digitales formales para contratar servicios con drones.
+2. **Propuesta de Valor de AgriDron Solutions (`00:55 – 01:45`):**
+   Presentación de la Landing Page y de la plataforma unificada para gestión parcelaria, alertas meteorológicas y trazabilidad fitosanitaria.
+3. **Demostración en Vivo de la Solución Desplegada (`01:45 – 03:50`):**
+   - Recorrido por la Web Application desplegada en producción (`https://agridron-frontend.onrender.com`, con mirror en `https://agridronapp.web.app`).
+   - Registro de finca, delimitación poligonal GeoJSON de parcelas y consulta de catálogo de drones con mantenimiento e incidencias.
+   - Orquestación de misiones con validación climática Open-Meteo, cabina de telemetría en vivo y selector dinámico de idioma (`EN` / `ES`).
+4. **Llamada a la Acción y Cierre (`03:50 – 04:33`):**
+   Invitación a agricultores y operadores a ingresar desde los CTAs de la Landing Page hacia la plataforma web de AgriDron.
 
 
 # Conclusiones
 
-El proceso de desarrollo de AgriDron Solutions en esta primera entrega (AV1)
-logró validar las hipótesis iniciales de adopción y comunicación mediante el
-despliegue de una Landing Page pública y responsiva que conecta a Pequeños y
-Medianos Agricultores (PyMAs) con Operadores Técnicos de drones de fumigación.
+## Conclusiones y recomendaciones
 
-La plataforma responde directamente a las necesidades identificadas en las
-entrevistas de validación y needfinding, donde el 100% de los agricultores
-carecía de herramientas digitales para solicitar servicios de fumigación con
-parámetros técnicos y el 100% de los operadores coordinaba sus jornadas de
-vuelo mediante canales informales como WhatsApp o llamadas telefónicas.
-Como resultado, AgriDron Solutions centraliza la captación de clientes y
-la presentación de la propuesta de valor agrotech, reduciendo coordinaciones
-informales y mejorando la vinculación entre ambos segmentos desde su primer contacto.
+El proceso de desarrollo de AgriDron Solutions en su primera entrega (AV1) permitió validar la propuesta de valor inicial mediante el despliegue de una Landing Page pública y responsiva orientada a conectar a Pequeños y Medianos Agricultores (PyMAs) con Operadores Técnicos de drones de fumigación. Con ello se atendió la brecha detectada en las entrevistas de descubrimiento, donde la coordinación se realizaba íntegramente por canales informales como WhatsApp o llamadas telefónicas sin respaldo técnico ni geoespacial.
 
-En cuanto al Sprint 2 (TB1), el equipo consolidó exitosamente la implementación del frontend de la aplicación web (SPA) bajo el framework Vue 3, PrimeVue y PrimeFlex, aplicando de forma estricta los principios de Domain-Driven Design (DDD) mediante Bounded Contexts modulares (Field Management, Flight Operations, Analytics & Reporting y Weather Integration). Esta etapa permitió desacoplar la interfaz de usuario mediante la integración fluida con un API simulado (desarrollado con json-server y Apidog Mock Service), validando de extremo a extremo los flujos críticos de delimitación parcelaria en mapas satelitales, supervisión telemétrica de misiones y programación asistida de tratamientos fitosanitarios sin bloqueos por dependencias de backend. Asimismo, se aseguró una experiencia totalmente responsiva optimizada para pantallas táctiles de campo y estaciones de trabajo de escritorio, logrando un producto altamente accesible para agricultores y operadores técnicos que sienta bases técnicas sólidas y escalables para la integración de microservicios en los próximos sprints.
+En el Sprint 2 (TB1), el equipo consolidó el frontend de la aplicación web (SPA) en Vue 3, PrimeVue y PrimeFlex aplicando Domain-Driven Design (DDD) mediante Bounded Contexts modulares (`Field Management`, `Flight Operations`, `Analytics & Reporting` y `Weather Integration`). El uso de un API simulado (`json-server` y Apidog Mock Service) habilitó la validación temprana de flujos de delimitación de parcelas, supervisión telemétrica e interfaz responsiva para móvil y escritorio.
 
-Para la entrega del Sprint 3 (AV2), AgriDron Solutions dio un salto cualitativo trascendental al materializar la arquitectura completa de microservicios y backend bajo los patrones de Domain-Driven Design (DDD) y Command Query Responsibility Segregation (CQRS) en ASP.NET Core 10. La solución fue contenerizada con Docker y desplegada exitosamente en Render.com, conectada a una base de datos MySQL relacional gestionada en la nube (Filess.io), con migraciones automáticas y un seeder de datos de demostración que garantiza la operatividad inmediata de fincas, parcelas poligonales en GeoJSON, flota de drones y misiones fitosanitarias. La aplicación web en Vue 3 y PrimeVue, desplegada en Firebase Hosting, se integró de forma fluida y transparente con esta API en producción, enriquecida con soporte multilingüe dinámico (ES/EN) mediante i18n y retroalimentación inmediata al usuario a través del PrimeVue ToastService. Las entrevistas de validación realizadas con agricultores y operadores técnicos de drones, junto con la rigurosa evaluación bajo las 10 heurísticas de Jakob Nielsen, confirmaron la alta usabilidad, robustez técnica y viabilidad de negocio de la plataforma, consolidando una solución agrotech escalable, accesible y alineada con los más altos estándares de calidad de la industria del software.
+En el Sprint 3 (AV2), AgriDron Solutions completó la integración full-stack al materializar el backend en ASP.NET Core 10 bajo DDD y CQRS con Cortex Mediator, contenerizado con Docker en Render.com sobre MySQL en Filess.io (`54` endpoints documentados en Swagger UI). La aplicación web, desplegada en Render Static Site y Firebase Hosting con idioma inglés por defecto (`i18n` ES/EN), alertas climáticas reales desde Open-Meteo y notificaciones `ToastService`, superó satisfactoriamente 6 entrevistas de validación con usuarios reales y la evaluación bajo las 10 heurísticas de Jakob Nielsen.
+
+### Contraste frente a Lean UX (Problem Statements, Assumptions, Hipótesis y Criterios de Éxito)
+
+| Dimensión Lean UX (Sección 1.2.2) | Planteamiento Inicial | Evidencia de Validación (Sprints 1–3 y Sección 5.3) | Estado |
+|:--|:--|:--|:--:|
+| **Lean UX Problem Statements** | Falta una plataforma web accesible que integre mapeo poligonal, validación climática pre-vuelo, ciclo de misiones y trazabilidad sin hardware propietario. | Los 6 entrevistados (agricultores en Ica, Barranca y operadores en Huaral, Cañete y Chincha) confirmaron que el flujo actual de Landing Page + Web App resuelve la coordinación informal y las disputas de hectáreas. | Validado |
+| **Business & User Assumptions** | Los agricultores priorizan trazabilidad e interfaces simples adaptadas a móvil/desktop; los operadores valoran alertas climáticas y catálogo de flota. | En `5.3.2`, Camila y Diana validaron el uso en laptop y Android Chrome; Jesus, Valeria, Daniel y Eduardo confirmaron el ahorro de tiempo en campo y respaldo neutral frente al cliente. | Validado |
+| **H1 – Delimitación poligonal (`FM-002`)** | Reducir en 40% el tiempo de planificación con delimitación GeoJSON y cálculo de hectáreas. | Funcionalidad implementada y verificada en `ParcelsController` y frontend; operadores destacaron la eliminación de mediciones manuales "al ojo". | Validado |
+| **H2 – Alerta agro-climática (`CL-002`)** | Reducir incidentes de deriva y aborts climáticos mediante validación previa de viento y lluvia. | Integración en vivo con Open-Meteo (`windSpeed > 15 km/h`) activa en tablero y cabina de vuelo, señalada como valor clave por agricultores de Ica. | Validado |
+| **H3 & H4 – Misiones y Flota (`MI-002`, `DR-005`, `DR-006`)** | Orquestación de órdenes, estados finitos y registro técnico de mantenimiento/fallas de drones. | Máquina de estados completa (`DRAFT` -> `APPROVED` -> `IN_PROGRESS` -> `PAUSED`/`COMPLETED`/`CANCELLED`) y trazabilidad `MaintenanceRecord` operativas en producción. | Validado |
+| **H5 & H6 – Telemetría y Reportes (`TR-001`, `TR-002`)** | Retención de uso mediante visibilidad telemétrica y reportes de cierre exportables. | Cabina en vivo (`/misiones/:id/monitoreo`) validada; usuarios solicitaron añadir exportación PDF directa y filtros de fecha/pago en reportes. | Validado parcialmente (PDF pendiente) |
+| **H7 & H8 – Acceso RBAC y Landing CTAs** | Reducir fricción inicial con Landing Page bilingüe, CTAs claros y vistas adaptadas por rol. | CTAs actualizados hacia `agridron-frontend.onrender.com`, Landing y App en inglés por defecto y heurísticas `H1`–`H10` corregidas; el login JWT/RBAC permanece como extensión planificada para Sprint 4. | En evolución (Sprint 4) |
+
+### Recomendaciones y Roadmap de los Productos Digitales
+
+Con base en los hallazgos de las entrevistas de validación (`5.3.2`) y la auditoría técnica actual, se proponen las siguientes líneas de evolución inmediata:
+
+1. **Corto plazo (Sprint 4 — Mejoras solicitadas en campo):**
+   - Incorporar exportación a **PDF** y envío rápido de resúmenes por **WhatsApp** desde analítica y cierre de misiones.
+   - Añadir campo de observaciones de obstáculos (postes, líneas eléctricas, árboles altos) y medición manual con anemómetro en el registro de parcelas y pausas de vuelo.
+   - Habilitar modo de **alto contraste** para visibilidad óptima bajo luz solar intensa en tablet y móvil.
+2. **Mediano plazo (Consolidación Full-Stack y Seguridad):**
+   - Implementar los controladores backend restantes (`/api/v1/chemicals`, `/api/v1/nozzles`, reportes analíticos consolidados y módulo **IAM / JWT** con control de acceso por rol `AU-001`–`AU-003`).
+   - Estandarizar todos los nombres internos de rutas del frontend al inglés, limpiar archivos heredados sin uso y publicar etiquetas de versionamiento semántico (**SemVer**) en los cuatro repositorios de GitHub.
+
+## Video About-the-Team
+
+El video *About-the-Team* (`AgriDron - About The Team`) reúne a los integrantes de **AgriDron Solutions** presentando su proceso retrospectivo, la organización bajo Scrum y GitFlow, las sesiones colaborativas del equipo y la autoevaluación frente al cumplimiento del **ABET Student Outcome 5 (SO5)**.
+
+- **Enlace del Video en YouTube:** [https://youtu.be/UU0plReSQPA](https://youtu.be/UU0plReSQPA)
+- **Enlace integrado en la Landing Page:** [https://agridon.github.io/Agridron-LandingPage/#team-video-section](https://agridon.github.io/Agridron-LandingPage/#team-video-section)
+- **Duración:** 06:39 (6 minutos y 39 segundos)
+
+![Video About-the-Team](assets/chapter5/sprint3/video-about-the-team.png)
+
+*Figura: Captura del video About-the-Team de AgriDron Solutions con la intervención sobre arquitectura DDD y organización colaborativa.*
+
+### Estructura y Segmentación del Video (`hh:mm:ss`)
+
+| Segmento | Tiempo (`hh:mm:ss`) | Contenido y Participantes |
+|:--|:--:|:--|
+| **1. Introducción del Equipo y Enfoque Arquitectónico** | `00:00:00 – 00:01:20` | Presentación del equipo AgriDron Solutions, roles por Bounded Context y decisiones conjuntas bajo Domain-Driven Design (DDD) en frontend y backend. |
+| **2. Dinámica de Trabajo Colaborativo y Ceremonias Ágiles** | `00:01:20 – 00:03:20` | Evidencia de sesiones de Sprint Planning, Daily Standups y Sprint Review, uso de GitFlow, Pull Requests y tablero de seguimiento en **Trello**. |
+| **3. Cumplimiento de Competencias ABET (Student Outcome 5)** | `00:03:20 – 00:05:15` | Testimonios y autoevaluación sobre liderazgo compartido entre frontend, backend, despliegue cloud (Render/Filess.io/GitHub Pages) y validación con usuarios. |
+| **4. Retrospectiva, Lecciones Aprendidas y Cierre** | `00:05:15 – 00:06:39` | Balance del proceso de mejora continua entre AV1, TB1 y AV2, valor del feedback agrícola en campo y compromisos técnicos hacia el Sprint 4. |
 
 
 # Bibliografía
@@ -3905,11 +4198,15 @@ Para la entrega del Sprint 3 (AV2), AgriDron Solutions dio un salto cualitativo 
 
 ## Anexo B: Videos de Exposiciones
 
-- **Video de exposición AV1 (Microsoft Stream):** *Enlace pendiente de registro desde Aula Virtual*
-- **Video de exposición TB1 (Microsoft Stream):** *Enlace pendiente de registro desde Aula Virtual*
-- **Video de exposición AV2 (Microsoft Stream):** *Enlace pendiente de registro para la entrega final*
+> *Nota: Microsoft Stream (clásico) fue descontinuado y reemplazado por **Microsoft Clipchamp (SharePoint)** dentro del entorno Microsoft 365 UPC.*
+
+- **Video de exposición AV1 (Microsoft Clipchamp / SharePoint):** [upc-pre-202620-1asi-0730-8137-agridron-expo-av1.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQDHVLDRSwIiSpB5vjVNiJWkAVC5OaduutiJN-RxSUxuevk?e=LaASZh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- **Video de exposición TB1 (Microsoft Clipchamp / SharePoint):** [upc-pre-202620-1asi0730-8137-AgriDron-expo-TB1.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQDhYc06nd-BT4hhNY3DZAw3AXqrBMcg9DsOfGsDBoYkpsI?e=a2opXU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- **Video de exposición AV2 (Microsoft Clipchamp / SharePoint):** [upc-pre-202620-1asi0730-8137-AgriDron-expo-AV2.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQB-yhE9YwAHTo2BsbbdkEqoARTtHbpW4J49bdZ9_c_w8JY?e=A1Yx4h&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## Anexo C: Otros
 
+- **Video About-the-Product (YouTube):** https://youtu.be/RdJ2ERaJVjQ
+- **Video About-the-Team (YouTube):** https://youtu.be/UU0plReSQPA
 - **Video consolidado de Entrevistas de Validación (Sprint 3):** https://youtu.be/-Qz7tNvGQ3w
 - **Contratos y arquitectura técnica del Backend (`Agridron-backend/docs`):** especificaciones `field-api.md`, `flight-operations-api.md`, `field-persistence.md`, `field-events.md` y registros de decisiones arquitectónicas (`adrs/`) disponibles en https://github.com/AgriDon/Agridron-backend/tree/main/docs
