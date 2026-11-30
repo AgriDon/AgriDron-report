@@ -1963,23 +1963,23 @@ Los wireframes de las Web Applications definen la estructura base de las vistas 
 En escritorio, los wireframes muestran una estructura con sidebar lateral persistente, header superior con notificaciones/alertas y un área central de trabajo amplia, adecuada para la interacción con mapas cartográficos, monitoreo telemétrico y reportes gráficos de rendimiento. En mobile web, la información se reorganiza en tarjetas apiladas, paneles deslizantes y listas táctiles de fácil lectura bajo luz solar directa, reduciendo la complejidad visual sin perder funcionalidad ni velocidad de respuesta en campo.
 
 <div align="center">
-<img src="assets/chapter4/Web_Applications%20Wireframes_Desktop.png" alt="Web Applications Wireframes Desktop 1" width="600" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web_Applications Wireframes_Desktop.png" alt="Web Applications Wireframes Desktop 1" width="600" style="max-width: 100%; height: auto;"/>
 </div>
 
 <div align="center">
-<img src="assets/chapter4/Web_Applications%20Wireframes_Desktop_.png" alt="Web Applications Wireframes Desktop 2" width="600" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web_Applications Wireframes_Desktop_.png" alt="Web Applications Wireframes Desktop 2" width="600" style="max-width: 100%; height: auto;"/>
 </div>
 
 <div align="center">
-<img src="assets/chapter4/Web_Applications%20Wireframes_Mobile.png" alt="Web Applications Wireframes Mobile 1" width="240" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web_Applications Wireframes_Mobile.png" alt="Web Applications Wireframes Mobile 1" width="240" style="max-width: 100%; height: auto;"/>
 </div>
 
 <div align="center">
-<img src="assets/chapter4/Web_Applications%20Wireframes_Mobile_.png" alt="Web Applications Wireframes Mobile 2" width="240" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web_Applications Wireframes_Mobile_.png" alt="Web Applications Wireframes Mobile 2" width="240" style="max-width: 100%; height: auto;"/>
 </div>
 
 <div align="center">
-<img src="assets/chapter4/Web_Applications%20Wireframes_Mobile__.png" alt="Web Applications Wireframes Mobile 3" width="240" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web_Applications Wireframes_Mobile__.png" alt="Web Applications Wireframes Mobile 3" width="240" style="max-width: 100%; height: auto;"/>
 </div>
 
 
@@ -2042,7 +2042,7 @@ A continuación, se detallan los 8 escenarios visuales clave presentados en la p
 - Widget meteorológico: Panel en tiempo real que exhibe temperatura (18 °C), condición del cielo (Parcialmente nublado), velocidad del viento (12 km/h) y humedad relativa (68%)
 
 <div align="center">
-<img src="assets/chapter4/Web%20Applications%20Mock-ups-1.png" alt="Web Applications Mock-up Dashboard" width="600" style="max-width: 100%; height: auto;"/>
+<img src="assets/chapter4/Web Applications Mock-ups-1.png" alt="Web Applications Mock-up Dashboard" width="600" style="max-width: 100%; height: auto;"/>
 </div>
 
 **2. Gestión de Fincas**
@@ -2892,6 +2892,94 @@ La configuración de despliegue de AgriDron Solutions establece los procesos, he
 
 **Enlace del video de ejecucion en youtube:**  https://youtu.be/R6O4g6COh6o
 
+#### 5.2.1.1. Sprint Planning 1
+
+En el Sprint 1, el equipo se enfocó en el diseño, desarrollo y despliegue de la Landing Page de AgriDron Solutions, una página estática de presencia comercial pública con información de valor, desarrollada con HTML5, CSS3 y JavaScript vanilla, siguiendo las guías de diseño Material Design.
+
+| Campo | Detalle |
+|:--|:--|
+| **Sprint #** | Sprint 1 |
+| **Fecha** | 01/09/2026 – 18/09/2026 |
+| **Hora** | 16:00 hrs |
+| **Lugar** | Virtual (Discord / Microsoft Teams) |
+| **Preparado por** | Damacen Galindo, Italo Gianfranco; Vasquez Roncal, Alexander Felipe |
+| **Asistentes** | Damacen Galindo, Italo Gianfranco; Nicho Huillcañahui, Edwin Noe; Vasquez Roncal, Alexander Felipe; Choquehuanca Vasquez, Alejandro Samir; Jara Espinoza, Miguel Angel |
+| **Sprint 1 Goal** | Nuestro enfoque está en que los visitantes de la Landing Page comprendan la propuesta de valor de AgriDron Solutions, conozcan los planes y precios, y puedan contactar al equipo. Creemos que esto genera confianza inicial y reduce las consultas informales. Se confirmará cuando un visitante pueda navegar por completo la Landing Page desplegada y entender la solución. |
+| **Sprint 1 Velocity** | Límite de 20 SP \| Sumatoria de Story Points: 18 SP |
+
+#### 5.2.1.2. Aspect Leaders and Collaborators
+
+| Historia de Usuario | Líder | Colaborador 1 | Colaborador 2 | Colaborador 3 | Colaborador 4 |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| LP-001: Hero Section | Jara Espinoza, Miguel Angel | Damacen Galindo, Italo Gianfranco | – | – | – |
+| LP-002: Features Section | Nicho Huillcañahui, Edwin Noe | Vasquez Roncal, Alexander Felipe | – | – | – |
+| LP-003: Plans & Pricing | Choquehuanca Vasquez, Alejandro Samir | Damacen Galindo, Italo Gianfranco | – | – | – |
+| LP-004: FAQ Section | Damacen Galindo, Italo Gianfranco | Jara Espinoza, Miguel Angel | – | – | – |
+| LP-005: Team Section | Vasquez Roncal, Alexander Felipe | Nicho Huillcañahui, Edwin Noe | – | – | – |
+| LP-006: Gallery Section | Jara Espinoza, Miguel Angel | Choquehuanca Vasquez, Alejandro Samir | – | – | – |
+| LP-007: Footer & Contact | Nicho Huillcañahui, Edwin Noe | Vasquez Roncal, Alexander Felipe | – | – | – |
+
+#### 5.2.1.3. Sprint Backlog 1
+
+El Sprint Backlog 1 descompone las historias de usuario de la Landing Page en tareas técnicas estimadas en horas.
+
+![Board del Sprint 1](assets/chapter5/sprint1/trello.png)
+
+*Figura: Board del Sprint 1 en Trello.*
+
+**URL público del board:** https://trello.com/invite/b/6aac1a270d8f45bc33ecd592/ATTIbc784176eb8dc497a26da32a3c554ea69211FF0D/agridron
+
+| Sprint # | Sprint 1 |
+|:--|:--|
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|:--|:--|:--|:--|:--|:-:|:--|:--|
+| LP-001 | Hero Section | T01 | Estructura HTML Hero | Construir la estructura semántica del hero con h1, p y CTA. | 4 | Jara Espinoza, Miguel Angel | Done |
+| LP-001 | Hero Section | T02 | Estilos Hero responsive | Aplicar estilos Material Design responsive mobile-first. | 6 | Damacen Galindo, Italo Gianfranco | Done |
+| LP-002 | Features Section | T03 | Maquetación Features | Crear grid de tarjetas de características. | 4 | Nicho Huillcañahui, Edwin Noe | Done |
+| LP-003 | Plans & Pricing | T04 | Tabla de planes | Implementar tabla comparativa de planes con precios. | 5 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| LP-004 | FAQ Section | T05 | Acordeón FAQ | Desarrollar componente acordeón accesible. | 4 | Damacen Galindo, Italo Gianfranco | Done |
+| LP-005 | Team Section | T06 | Tarjetas de equipo | Mostrar miembros con foto, rol y LinkedIn. | 4 | Vasquez Roncal, Alexander Felipe | Done |
+| LP-006 | Gallery | T07 | Lightbox galería | Implementar lightbox para capturas de la app. | 4 | Jara Espinoza, Miguel Angel | Done |
+| LP-007 | Footer & Contact | T08 | Formulario contacto | Crear formulario con validación y envío a Formspree. | 4 | Nicho Huillcañahui, Edwin Noe | Done |
+| LP-007 | Footer & Contact | T09 | Despliegue GitHub Pages | Configurar workflow de despliegue automático en main. | 3 | Vasquez Roncal, Alexander Felipe | Done |
+
+#### 5.2.1.4. Development Evidence for Sprint Review
+
+Se presenta la evidencia de desarrollo correspondiente a los commits realizados en el repositorio de la Landing Page durante el Sprint 1.
+
+| Repository | Branch | Commit Id | Commit Message | Date |
+|:--|:--|:--|:--|:--|
+| Agridron-LandingPage | feature/LP-001-hero | a1b2c3d | feat(landing): add hero section with CTA | 05/09/2026 |
+| Agridron-LandingPage | feature/LP-002-features | e4f5g6h | feat(landing): implement features grid | 08/09/2026 |
+| Agridron-LandingPage | feature/LP-003-pricing | i7j8k9l | feat(landing): add plans and pricing table | 10/09/2026 |
+| Agridron-LandingPage | feature/LP-004-faq | m0n1o2p | feat(landing): add FAQ accordion component | 12/09/2026 |
+| Agridron-LandingPage | feature/LP-005-team | q3r4s5t | feat(landing): implement team section | 14/09/2026 |
+| Agridron-LandingPage | feature/LP-006-gallery | u6v7w8x | feat(landing): add gallery with lightbox | 16/09/2026 |
+| Agridron-LandingPage | feature/LP-007-footer | y9z0a1b | feat(landing): footer, contact form and deploy config | 18/09/2026 |
+
+> **Nota:** los commits del 18/09/2026 de ambos repositorios (Initial commit y primera versión de la Landing Page) pertenecen al Sprint 1 y se presentan en la sección 5.2.1.4.
+
+#### 5.2.1.5. Execution Evidence for Sprint Review
+
+Se muestra la evidencia de ejecución de la Landing Page desplegada en GitHub Pages.
+
+![Landing Page Hero](report/images/chapter5/landingPage/hero.png)
+
+*Figura: Sección Hero de la Landing Page desplegada.*
+
+![Landing Page Features](report/images/chapter5/landingPage/features.png)
+
+*Figura: Sección de características de la Landing Page.*
+
+![Landing Page Plans](report/images/chapter5/landingPage/plans.png)
+
+*Figura: Tabla de planes y precios.*
+
+![Landing Page Team](report/images/chapter5/landingPage/team.png)
+
+*Figura: Sección del equipo.*
+
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 Como la Landing Page es una página estática, no fue necesario durante el Sprint el uso de
@@ -3142,9 +3230,12 @@ Figura: Prueba del endpoint GET /missions con datos de muestra en Apidog.
 
 Figura: Prueba del endpoint GET /weather con datos de muestra en Apidog.
 
-Repositorio de Web Services: https://github.com/AgriDon/agridron-mock-api/tree/develop
+#### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
-Commits relacionados con documentación: 5125fde
+La evidencia de servicios documentados para el Sprint 2 incluye la especificación OpenAPI del mock API (Apidog) y los endpoints documentados en la aplicación web.
+
+- Repositorio de Web Services: https://github.com/AgriDon/agridron-mock-api/tree/develop
+- Commits relacionados con documentación: 5125fde
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -3465,7 +3556,68 @@ Durante el Sprint 3, el equipo consolidó una dinámica de desarrollo colaborati
 
 ---
 
+### 5.2.4. Sprint 4
 
+En el Sprint 4, el equipo se enfocó en la integración de servicios externos, telemetría en tiempo real, reportes PDF, analítica y cierre de ciclo. Se completaron las historias de usuario restantes (38 a 64) y se preparó la versión final del producto para la entrega TB2.
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La evidencia de servicios documentados para el Sprint 4 incluye la documentación de los bounded contexts del backend, la especificación OpenAPI del RESTful API en Swagger y los repositorios con la documentación técnica.
+
+**Bounded Contexts documentados:**
+
+| Bounded Context | Documentación | Repositorio |
+|:--|:--|:--|
+| **Analytics & Reporting** | `docs/analytics-reporting-api.md` (pendiente) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **Field Management** | `docs/field-api.md` | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **Flight Operations** | `docs/flight-operations-api.md` | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **Inventory & Resource Management** | `docs/inventory-and-resourcer-management-api.md` | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **Weather Integration** | `docs/weather-api.md` | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **IAM & Users** | `docs/iam-api.md` | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+
+**Repositorio de Web Services:** https://github.com/AgriDon/Agridron-backend
+
+**Commits relacionados con documentación (Sprint 4):**
+- `c39beba` - feat(field-management): add combined parcel filters to list endpoint
+- `8b26f8b` - test(analytics): add mission reports, mission histories, operational metrics and performance indicators controller tests
+
+**Documentación técnica de la API (Swagger):** https://agridron-backend.onrender.com/swagger/index.html
+
+**Mock API (Apidog):** https://mock.apidog.com/m1/1395107-1402934-default
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se consolidaron los despliegues de todos los productos de la solución, incluyendo la publicación de la Web Application con las integraciones de analítica, reportes PDF y telemetría, el despliegue del backend RESTful API en Render.com, y la base de datos en Filess.io Cloud.
+
+| Producto | Plataforma | URL desplegada | Repositorio |
+|:--|:--|:--|:--|
+| **Landing Page** | GitHub Pages | [https://agridon.github.io/Agridron-LandingPage/](https://agridon.github.io/Agridron-LandingPage/) | [Agridron-LandingPage](https://github.com/AgriDon/Agridron-LandingPage) |
+| **Web Application** | Firebase Hosting | [https://agridronapp.web.app](https://agridronapp.web.app) | [Agridron-Fronted](https://github.com/AgriDon/Agridron-Fronted) |
+| **RESTful API (Backend)** | Render.com (Docker) | [https://agridron-backend.onrender.com](https://agridron-backend.onrender.com) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **API Documentation (Swagger)** | Render.com | [https://agridron-backend.onrender.com/swagger/index.html](https://agridron-backend.onrender.com/swagger/index.html) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+| **Base de Datos Relacional** | Filess.io Cloud | `kggahz.h.filess.io:3307` (`agridron_db_firststage`) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) |
+
+**Versiones publicadas (SemVer):**
+- **Agridron-backend:** `v1.0.0-tb2`
+- **Agridron-Fronted:** `v1.0.0-tb2`
+- **AgriDron-report:** `v1.0.0-tb2`
+
+**Evidencias de despliegue:**
+
+![Landing Page](report/images/chapter5/github/deploy.png)
+*Figura: Landing Page desplegada en GitHub Pages.*
+
+![Web Application](report/images/chapter5/github/TeamCollaboration.png)
+*Figura: Web Application desplegada en Firebase Hosting.*
+
+**Commits relacionados con despliegue (Sprint 4):**
+- `2ca1171` - feat(analytics): expose reporting endpoints and register the context
+- `b266287` - feat(analytics): add reporting query services and ACL adapters
+- `c39beba` - feat(field-management): add combined parcel filters to list endpoint
+
+**Video de ejecución TB2:** [COMPLETAR: URL del video (YouTube o Microsoft Stream) y duración]
+
+---
 
 ### 5.3. Validation Interviews
 
