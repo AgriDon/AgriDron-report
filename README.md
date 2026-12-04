@@ -158,7 +158,7 @@
 | 16.0    | 25/11/2026 | Jara Espinoza, Miguel Angel           | Correcciones post-feedback AV2: enlaces Clipchamp de exposiciones (Anexo B), GitHub Insights de AgriDron-report y Sprint 3, videos About-the-Product y About-the-Team en Conclusiones, restauración de Sprint 1 (5.2.1.1–5.2.1.5), limpieza de Sprint 2 y Student Outcome |
 | 16.1    | 03/12/2026 | Choquehuanca Vasquez, Alejandro Samir | Redacción de Sprint 4 (5.2.4.2), actualización de Conclusiones y bloque TB2 (Sprint 4) en Student Outcome |
 | 16.2    | 04/12/2026 | Damacen Galindo, Italo Gianfranco     | Evaluación según heurísticas (5.3.3) con el formato del Anexo D y bloque TB2 (Sprint 4) en Student Outcome |
-
+| 16.3    | 04/12/2026 | Nicho Huillcañahui, Edwin Noe         | Base de la sección Sprint 4 (5.2.4), Development Evidence (5.2.4.4), Execution Evidence (5.2.4.5) y bloque TB2 (Sprint 4) en Student Outcome |
 
 # Project Report Collaboration Insights
 
@@ -344,8 +344,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Jara Espinoza, Miguel Angel**<br>***AV1***<br>Lideré la coordinación general del equipo y la elaboración del Lean UX Canvas en el Capítulo I y II. Organicé las sesiones grupales de ideación y estructuración de hipótesis, y participé en la exposición oral explicando los supuestos clave de negocio.<br>***TB1 (Sprint 2)***<br>Lideré las reuniones de planificación y seguimiento ágil (Sprint Planning 2 y Daily Standups), guiando la adopción de Vue 3, PrimeVue y la arquitectura Domain-Driven Design (DDD). Asigné responsabilidades equitativas y aseguré la integración continua del equipo para cumplir con el Sprint Goal.<br>***AV2 (Sprint 3)***<br>Lideré el diseño arquitectónico del backend en ASP.NET Core 10 siguiendo Domain-Driven Design (DDD) y CQRS con Cortex Mediator. Guié las decisiones técnicas de integración de servicios RESTful, coordiné la contenerización en Docker y el despliegue en Render, asegurando que todos los controladores y recursos expusieran una interfaz consistente para el consumo del frontend.<br><br>**Nicho Huillcañahui Edwin Noe**<br>***AV1***<br>Participé en el video de exposición explicando ante cámara los hallazgos del Capítulo II. Prioricé un lenguaje sencillo al presentar los perfiles de usuario (User Personas) y sus necesidades a una audiencia no técnica, apoyándome en las capturas de UXPressia para ilustrar el discurso en lugar de leer texto. Durante las entrevistas de Needfinding, apliqué escucha activa, dejando hablar al entrevistado antes de repreguntar, y en la sustentación grupal recibí y respondí preguntas del docente sobre el criterio usado para identificar patrones entre segmentos.<br>***TB1 (Sprint 2)***<br>Lideré el diseño e implementación del Bounded Context Field Management (gestión de fincas, parcelas y cultivos en Vue 3). Establecí la arquitectura de componentes y coordiné con mis compañeros para estandarizar los formularios reactivos y la manipulación de datos geoespaciales.<br>***AV2 (Sprint 3)***<br>Lideré el Bounded Context Field Management, coordinando con el equipo el modelado de coordenadas poligonales GeoJSON y la validación espacial de linderos. Guié la refactorización de los formularios reactivos de parcelas en Vue 3 y colaboré activamente en la formulación del diseño y registro de entrevistas de validación con agricultores.<br><br>**Choquehuanca Vasquez, Alejandro Samir**<br>***AV1***<br>Participé en el análisis de competidores y en la definición de la User Task Matrix y Ubiquitous Language, exponiendo en el video la matriz de tareas para ambos segmentos de usuario.<br>***TB1 (Sprint 2)***<br>Lideré la configuración de la infraestructura de persistencia mock utilizando json-server (Fake API) y desarrollé el Bounded Context de Reporting, permitiendo al equipo consumir endpoints RESTful de manera independiente y facilitando el liderazgo técnico compartido.<br>***AV2 (Sprint 3)***<br>Lideré la implementación de la internacionalización integral (i18n) en la aplicación web mediante el componente LanguageSwitcher (ES/EN) y la integración del PrimeVue ToastService. Coordiné con los desarrolladores de frontend la unificación de mensajes y etiquetas de acción, garantizando una experiencia de usuario accesible y estandarizada.<br>***TB2 (Sprint 4)***<br>Lideré el diseño, implementación y validación integral del Bounded Context IAM en backend (.NET 10, C# 14, MySQL, BCrypt, autenticación JWT, verificación de correo electrónico por token transaccional, documentación arquitectónica ADR-0004 y pruebas unitarias) y frontend (Vue 3, Vite, Pinia y Axios), asegurando el control de acceso diferenciado por rol (Farmer/Operator) y consolidando la síntesis del Lean UX Analytics Canvas (LACX) del Sprint 4 y las conclusiones del proyecto.<br><br>**Vasquez Roncal, Alexander Felipe**<br>***AV1***<br>Implementación del capítulo 3 y 4, además de creación de mockups de landing page y Web Application.<br>***TB1 (Sprint 2)***<br>Lideré el desarrollo del Bounded Context Flight Operations (catálogo de drones y wizard de programación de misiones). Apoyé activamente a mis compañeros en la resolución de incidencias de maquetación y aseguré la fidelidad visual frente a los prototipos de Figma.<br>***AV2 (Sprint 3)***<br>Lideré la persistencia en la nube mediante el aprovisionamiento de MySQL en Filess.io y la construcción del DatabaseSeeder para inicializar datos de prueba representativos. Dirigí la ejecución de pruebas unitarias y de integración de repositorios, asegurando la confiabilidad del modelo de dominio antes de la entrega final.<br><br>**Damacen Galindo, Italo Gianfranco**<br>***AV1***<br>Participé en la elaboración y presentación del Capítulo I de AgriDron Solutions, comunicando de manera clara y ordenada el perfil de la startup, la descripción de la solución, los antecedentes y la problemática identificada. Durante la presentación, expliqué el proceso Lean UX y las decisiones tomadas para orientar la propuesta de solución, utilizando diapositivas y recursos visuales para facilitar la comprensión de los contenidos según el objetivo de cada sección.<br>***TB1 (Sprint 2)***<br>Lideré el desarrollo del Bounded Context Weather Integration en Vue 3, organizándolo en las mismas capas DDD que el resto de bounded contexts para mantener una arquitectura consistente en toda la aplicación.<br>***AV2 (Sprint 3)***<br>Lideré el Bounded Context Weather Integration, integrando la API externa Open-Meteo para mostrar el clima real de la ubicación del usuario y calcular las alertas meteorológicas para la fumigación. Integré estas alertas en el flujo de misiones de Flight Operations y conduje la entrevista de validación con Daniel Arias Dextre.<br>***TB2 (Sprint 4)***<br>Lideré la extensión del Bounded Context Weather Integration hacia el backend, con el registro del clima con el que inicia cada misión, y su consulta en la vista Historial climático del frontend. Coordiné con el responsable de Flight Operations el punto de integración al iniciar una misión e integré estos cambios con el módulo IAM. | Como equipo, durante el AV1 desarrollamos nuestra capacidad de comunicación oral mediante la presentación de los diferentes componentes de AgriDron Solutions. Cada integrante comunicó los resultados y decisiones correspondientes a su parte del proyecto, empleando recursos audiovisuales como diapositivas, diagramas, mockups y demostraciones para facilitar la comprensión de la información. Esto permitió presentar de manera organizada la propuesta, el diseño y la arquitectura de la solución, adaptando la explicación al objetivo de cada sección.<br><br>***TB1 (Sprint 2)***<br>Durante el Sprint 2, el equipo consolidó su liderazgo colectivo y trabajo conjunto mediante ceremonias ágiles periódicas. La distribución clara de roles sobre los Bounded Contexts y la comunicación continua permitieron resolver dependencias técnicas de forma oportuna, entregando una aplicación web modular, responsiva y funcional alineada con los requisitos.<br><br>***AV2 (Sprint 3)***<br>Durante el Sprint 3, el equipo demostró un liderazgo técnico conjunto y altamente coordinado para articular el desarrollo full-stack de la plataforma. La toma de decisiones compartida en torno a la arquitectura DDD, CQRS, la contenerización con Docker y el despliegue en la nube permitió superar desafíos complejos de integración entre backend y frontend, entregando un producto funcional, documentado y validado con usuarios reales. |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Jara Espinoza, Miguel Angel**<br>***AV1***<br>Gestioné el repositorio principal en GitHub y la estructura base de los capítulos en Markdown, asegurando un entorno colaborativo ordenado y el cumplimiento de las fechas de entrega.<br>***TB1 (Sprint 2)***<br>Configuré el tablero Jira del Sprint 2, establecí el Sprint Backlog y descompuse las Historias de Usuario en Engineering Tasks con estimaciones de 4 a 8 horas. Supervisé el flujo de trabajo en GitFlow y verifiqué el cumplimiento de los criterios de aceptación.<br>***AV2 (Sprint 3)***<br>Configuré y gestioné el pipeline de despliegue continuo en Render.com conectado a GitHub, estableciendo revisiones rigurosas en Pull Requests y supervisando el avance de las tareas técnicas del backend para asegurar el cumplimiento del Sprint Goal en la fecha fijada.<br><br>**Nicho Huillcañahui Edwin Noe**<br>***AV1***<br>Redacté en el Informe de Proyecto (Markdown) las secciones de Análisis Competitivo, Diseño y Registro de Entrevistas, y Needfinding, transcribiendo de forma descriptiva las respuestas de los entrevistados y sustentando con porcentajes las características comunes de cada segmento. Cuidé la ortografía y gramática, seguí la estructura de tablas exigida (Competitive Analysis Landscape, User Task Matrix) y usé el idioma inglés para el Ubiquitous Language según lo indicado en el enunciado.<br>***TB1 (Sprint 2)***<br>Planifiqué y ejecuté las tareas técnicas de las vistas de fincas, parcelas y cultivos dentro de los plazos establecidos. Aporté componentes modulares de PrimeVue y documenté la capa de aplicación y modelos de dominio en la arquitectura DDD.<br>***AV2 (Sprint 3)***<br>Planifiqué y ejecuté las tareas de desarrollo de Field Management en GitFlow, respetando las estimaciones horarias y participando en las sesiones de validación con usuarios agrícolas para levantar hallazgos de usabilidad y traducirlos en mejoras del backlog.<br><br>**Choquehuanca Vasquez, Alejandro Samir**<br>***AV1***<br>Redacté las secciones de arquitectura de información y estructuré el glosario de términos del dominio en inglés, cumpliendo los objetivos fijados para la primera entrega.<br>***TB1 (Sprint 2)***<br>Diseñé los esquemas de datos mock (db.json) y configuré el Fake API para simular las respuestas RESTful de misiones, telemetría y reportes fitosanitarios. Cumplí con los plazos previstos facilitando un entorno inclusivo donde todos pudieron probar sus vistas de forma independiente.<br>***AV2 (Sprint 3)***<br>Cumplí oportunamente con las tareas asignadas para la limpieza de código obsoleto, sincronización de catálogos multilingües y configuración de notificaciones flotantes, facilitando un entorno de trabajo claro y colaborativo que optimizó el desempeño del frontend.<br>***TB2 (Sprint 4)***<br>Planifiqué y ejecuté dentro de los plazos del Sprint 4 las tareas técnicas del módulo IAM de extremo a extremo —incluyendo registro de decisiones en ADR-0004, pruebas unitarias en .NET 10, verificación de correo por token e integración de Pinia y Axios en Vue 3— y documenté la síntesis del LACX Sprint 4 (5.2.4.2) junto con las conclusiones y hoja de ruta del producto, manteniendo un entorno colaborativo ordenado y trazable.<br><br>**Vasquez Roncal, Alexander Felipe**<br>***AV1***<br>Me encargué de crear la organización en GitHub para poder trabajar de manera colaborativa.<br>***TB1 (Sprint 2)***<br>Desarrollé los componentes del wizard de planificación de misiones y la gestión de drones respetando la estimación temporal asignada. Cumplí con las metas de diseño responsivo (mobile y desktop) y colaboré estrechamente con el equipo para garantizar un despliegue exitoso en GitHub Pages/Firebase.<br>***AV2 (Sprint 3)***<br>Elaboré el plan de pruebas automatizadas y la matriz de evaluación heurística de Nielsen (Anexo D), organizando las evidencias de ejecución y asegurando que las metas de calidad y despliegue del software se cumplieran en su totalidad.<br><br>**Damacen Galindo, Italo Gianfranco**<br>***AV1***<br>Elaboré y estructuré el Capítulo I del informe de AgriDron Solutions, desarrollando el Startup Profile (1.1), el Solution Profile (1.2), los antecedentes, la problemática identificada y los componentes del proceso Lean UX. Organicé la información de manera clara y sintetizada, empleando un lenguaje técnico acorde con el contexto del proyecto para comunicar de forma ordenada el propósito, contexto, problemática y propuesta de valor de la solución.<br>***TB1 (Sprint 2)***<br>Planifiqué y ejecuté la implementación de Weather Integration dentro de los plazos del Sprint, respetando las convenciones de arquitectura acordadas por el equipo para facilitar su integración con los demás bounded contexts.<br>***AV2 (Sprint 3)***<br>Desarrollé la integración con Open-Meteo en la rama feature/weatherIntegration, dejé las alertas listas para que Flight Operations las consumiera y documenté en el informe la entrevista de validación con Daniel Arias Dextre.<br>***TB2 (Sprint 4)***<br>Planifiqué y cumplí dentro del Sprint 4 las tareas del historial climático de misiones en backend (ASP.NET Core) y frontend (Vue 3), y actualicé en el informe el Student Outcome y la evaluación según heurísticas (5.3.3) con el formato del Anexo D. | Como equipo, durante el AV1 elaboramos y consolidamos la documentación de AgriDron Solutions, distribuyendo la redacción de los diferentes capítulos y componentes del proyecto. Se empleó un lenguaje técnico y estructurado para documentar tanto la propuesta de solución como aspectos de diseño, arquitectura, implementación y gestión del desarrollo. La integración de los aportes de los integrantes permitió mantener una estructura coherente en el informe y comunicar de forma clara las decisiones y resultados obtenidos durante este avance.<br><br>***TB1 (Sprint 2)***<br>Durante el Sprint 2, el equipo estableció metas claras en el Sprint Backlog mediante Jira, descomponiendo historias de usuario en tareas de ingeniería estimadas entre 4 y 8 horas. Se mantuvo un entorno de trabajo colaborativo e inclusivo con ramas de Git organizadas, logrando cumplir satisfactoriamente el 100% de los objetivos planteados para el frontend del proyecto.<br><br>***AV2 (Sprint 3)***<br>El equipo mantuvo un ambiente inclusivo y altamente colaborativo, empleando Trello, GitHub y Conventional Commits para planificar 20 tareas de ingeniería sobre 8 historias de usuario (48 Story Points). El cumplimiento riguroso de las ceremonias ágiles y la cooperación mutua permitieron alcanzar el 100% de los objetivos planteados para la entrega del Sprint 3 (AV2). |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Jara Espinoza, Miguel Angel**<br>***AV1***<br>Lideré la coordinación general del equipo y la elaboración del Lean UX Canvas en el Capítulo I y II. Organicé las sesiones grupales de ideación y estructuración de hipótesis, y participé en la exposición oral explicando los supuestos clave de negocio.<br>***TB1 (Sprint 2)***<br>Lideré las reuniones de planificación y seguimiento ágil (Sprint Planning 2 y Daily Standups), guiando la adopción de Vue 3, PrimeVue y la arquitectura Domain-Driven Design (DDD). Asigné responsabilidades equitativas y aseguré la integración continua del equipo para cumplir con el Sprint Goal.<br>***AV2 (Sprint 3)***<br>Lideré el diseño arquitectónico del backend en ASP.NET Core 10 siguiendo Domain-Driven Design (DDD) y CQRS con Cortex Mediator. Guié las decisiones técnicas de integración de servicios RESTful, coordiné la contenerización en Docker y el despliegue en Render, asegurando que todos los controladores y recursos expusieran una interfaz consistente para el consumo del frontend.<br><br>**Nicho Huillcañahui Edwin Noe**<br>***AV1***<br>Participé en el video de exposición explicando ante cámara los hallazgos del Capítulo II. Prioricé un lenguaje sencillo al presentar los perfiles de usuario (User Personas) y sus necesidades a una audiencia no técnica, apoyándome en las capturas de UXPressia para ilustrar el discurso en lugar de leer texto. Durante las entrevistas de Needfinding, apliqué escucha activa, dejando hablar al entrevistado antes de repreguntar, y en la sustentación grupal recibí y respondí preguntas del docente sobre el criterio usado para identificar patrones entre segmentos.<br>***TB1 (Sprint 2)***<br>Lideré el diseño e implementación del Bounded Context Field Management (gestión de fincas, parcelas y cultivos en Vue 3). Establecí la arquitectura de componentes y coordiné con mis compañeros para estandarizar los formularios reactivos y la manipulación de datos geoespaciales.<br>***AV2 (Sprint 3)***<br>Lideré el Bounded Context Field Management, coordinando con el equipo el modelado de coordenadas poligonales GeoJSON y la validación espacial de linderos. Guié la refactorización de los formularios reactivos de parcelas en Vue 3 y colaboré activamente en la formulación del diseño y registro de entrevistas de validación con agricultores.<br>***TB2 (Sprint 4)***<br>Colaboré con el Bounded Context Flight Operations en la reprogramación de misiones de fumigación, definiendo junto al equipo las reglas de negocio del agregado Mission (reprogramación válida, bloqueo de drones retirados y reinicio de horas de vuelo al completar un mantenimiento). Además, desarrollé la capa backend del Bounded Context Inventory & Resource Management (agregados Chemical y Nozzle, persistencia, migraciones y documentación de la API) y coordiné su integración con el frontend en Vue 3, reemplazando el uso por completo de la fake api por los endpoints reales del back.<br><br>**Choquehuanca Vasquez, Alejandro Samir**<br>***AV1***<br>Participé en el análisis de competidores y en la definición de la User Task Matrix y Ubiquitous Language, exponiendo en el video la matriz de tareas para ambos segmentos de usuario.<br>***TB1 (Sprint 2)***<br>Lideré la configuración de la infraestructura de persistencia mock utilizando json-server (Fake API) y desarrollé el Bounded Context de Reporting, permitiendo al equipo consumir endpoints RESTful de manera independiente y facilitando el liderazgo técnico compartido.<br>***AV2 (Sprint 3)***<br>Lideré la implementación de la internacionalización integral (i18n) en la aplicación web mediante el componente LanguageSwitcher (ES/EN) y la integración del PrimeVue ToastService. Coordiné con los desarrolladores de frontend la unificación de mensajes y etiquetas de acción, garantizando una experiencia de usuario accesible y estandarizada.<br>***TB2 (Sprint 4)***<br>Lideré el diseño, implementación y validación integral del Bounded Context IAM en backend (.NET 10, C# 14, MySQL, BCrypt, autenticación JWT, verificación de correo electrónico por token transaccional, documentación arquitectónica ADR-0004 y pruebas unitarias) y frontend (Vue 3, Vite, Pinia y Axios), asegurando el control de acceso diferenciado por rol (Farmer/Operator) y consolidando la síntesis del Lean UX Analytics Canvas (LACX) del Sprint 4 y las conclusiones del proyecto.<br><br>**Vasquez Roncal, Alexander Felipe**<br>***AV1***<br>Implementación del capítulo 3 y 4, además de creación de mockups de landing page y Web Application.<br>***TB1 (Sprint 2)***<br>Lideré el desarrollo del Bounded Context Flight Operations (catálogo de drones y wizard de programación de misiones). Apoyé activamente a mis compañeros en la resolución de incidencias de maquetación y aseguré la fidelidad visual frente a los prototipos de Figma.<br>***AV2 (Sprint 3)***<br>Lideré la persistencia en la nube mediante el aprovisionamiento de MySQL en Filess.io y la construcción del DatabaseSeeder para inicializar datos de prueba representativos. Dirigí la ejecución de pruebas unitarias y de integración de repositorios, asegurando la confiabilidad del modelo de dominio antes de la entrega final.<br><br>**Damacen Galindo, Italo Gianfranco**<br>***AV1***<br>Participé en la elaboración y presentación del Capítulo I de AgriDron Solutions, comunicando de manera clara y ordenada el perfil de la startup, la descripción de la solución, los antecedentes y la problemática identificada. Durante la presentación, expliqué el proceso Lean UX y las decisiones tomadas para orientar la propuesta de solución, utilizando diapositivas y recursos visuales para facilitar la comprensión de los contenidos según el objetivo de cada sección.<br>***TB1 (Sprint 2)***<br>Lideré el desarrollo del Bounded Context Weather Integration en Vue 3, organizándolo en las mismas capas DDD que el resto de bounded contexts para mantener una arquitectura consistente en toda la aplicación.<br>***AV2 (Sprint 3)***<br>Lideré el Bounded Context Weather Integration, integrando la API externa Open-Meteo para mostrar el clima real de la ubicación del usuario y calcular las alertas meteorológicas para la fumigación. Integré estas alertas en el flujo de misiones de Flight Operations y conduje la entrevista de validación con Daniel Arias Dextre.<br>***TB2 (Sprint 4)***<br>Lideré la extensión del Bounded Context Weather Integration hacia el backend, con el registro del clima con el que inicia cada misión, y su consulta en la vista Historial climático del frontend. Coordiné con el responsable de Flight Operations el punto de integración al iniciar una misión e integré estos cambios con el módulo IAM. | Como equipo, durante el AV1 desarrollamos nuestra capacidad de comunicación oral mediante la presentación de los diferentes componentes de AgriDron Solutions. Cada integrante comunicó los resultados y decisiones correspondientes a su parte del proyecto, empleando recursos audiovisuales como diapositivas, diagramas, mockups y demostraciones para facilitar la comprensión de la información. Esto permitió presentar de manera organizada la propuesta, el diseño y la arquitectura de la solución, adaptando la explicación al objetivo de cada sección.<br><br>***TB1 (Sprint 2)***<br>Durante el Sprint 2, el equipo consolidó su liderazgo colectivo y trabajo conjunto mediante ceremonias ágiles periódicas. La distribución clara de roles sobre los Bounded Contexts y la comunicación continua permitieron resolver dependencias técnicas de forma oportuna, entregando una aplicación web modular, responsiva y funcional alineada con los requisitos.<br><br>***AV2 (Sprint 3)***<br>Durante el Sprint 3, el equipo demostró un liderazgo técnico conjunto y altamente coordinado para articular el desarrollo full-stack de la plataforma. La toma de decisiones compartida en torno a la arquitectura DDD, CQRS, la contenerización con Docker y el despliegue en la nube permitió superar desafíos complejos de integración entre backend y frontend, entregando un producto funcional, documentado y validado con usuarios reales.<br><br>***TB2 (Sprint 4)***<br>Durante el Sprint 4, el equipo ejerció un liderazgo distribuido en el que cada integrante asumió un Bounded Context de extremo a extremo, desde el modelo de dominio en ASP.NET Core 10 hasta su consumo en Vue 3, según la matriz de líderes y colaboradores definida para la iteración. Las decisiones, como la autenticación con JWT, el formato común de errores con ProblemDetails y las fachadas ACL entre contextos, se tomaron en conjunto. Esto permitió integrar IAM, Inventory & Resource Management, Flight Operations, Weather Integration y Analytics & Reporting en una sola versión del producto, coherente y lista para la entrega TB2. El equipo establecio fechas para lograr cumplir con cada parte del trabajo asignado. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Jara Espinoza, Miguel Angel**<br>***AV1***<br>Gestioné el repositorio principal en GitHub y la estructura base de los capítulos en Markdown, asegurando un entorno colaborativo ordenado y el cumplimiento de las fechas de entrega.<br>***TB1 (Sprint 2)***<br>Configuré el tablero Jira del Sprint 2, establecí el Sprint Backlog y descompuse las Historias de Usuario en Engineering Tasks con estimaciones de 4 a 8 horas. Supervisé el flujo de trabajo en GitFlow y verifiqué el cumplimiento de los criterios de aceptación.<br>***AV2 (Sprint 3)***<br>Configuré y gestioné el pipeline de despliegue continuo en Render.com conectado a GitHub, estableciendo revisiones rigurosas en Pull Requests y supervisando el avance de las tareas técnicas del backend para asegurar el cumplimiento del Sprint Goal en la fecha fijada.<br><br>**Nicho Huillcañahui Edwin Noe**<br>***AV1***<br>Redacté en el Informe de Proyecto (Markdown) las secciones de Análisis Competitivo, Diseño y Registro de Entrevistas, y Needfinding, transcribiendo de forma descriptiva las respuestas de los entrevistados y sustentando con porcentajes las características comunes de cada segmento. Cuidé la ortografía y gramática, seguí la estructura de tablas exigida (Competitive Analysis Landscape, User Task Matrix) y usé el idioma inglés para el Ubiquitous Language según lo indicado en el enunciado.<br>***TB1 (Sprint 2)***<br>Planifiqué y ejecuté las tareas técnicas de las vistas de fincas, parcelas y cultivos dentro de los plazos establecidos. Aporté componentes modulares de PrimeVue y documenté la capa de aplicación y modelos de dominio en la arquitectura DDD.<br>***AV2 (Sprint 3)***<br>Planifiqué y ejecuté las tareas de desarrollo de Field Management en GitFlow, respetando las estimaciones horarias y participando en las sesiones de validación con usuarios agrícolas para levantar hallazgos de usabilidad y traducirlos en mejoras del backlog.<br>***TB2 (Sprint 4)***<br>Planifiqué y ejecuté dentro de los plazos del Sprint 4 las tareas técnicas de Inventory & Resource Management y de reprogramación de misiones, tambien realize pruebas unitarias a cada endoint del BC correspondiente. Hice seguimiento de la conexión de ambas capas al rastrear la información desde el ingreso mediante la web, hazta comprobar el registro en tablas. En el informe documenté la evidencia de desarrollo (5.2.4.4) y de ejecución (5.2.4.5) del Sprint 4, manteniendo un registro claro y trazable del trabajo del equipo.***<br><br>**Choquehuanca Vasquez, Alejandro Samir**<br>***AV1***<br>Redacté las secciones de arquitectura de información y estructuré el glosario de términos del dominio en inglés, cumpliendo los objetivos fijados para la primera entrega.<br>***TB1 (Sprint 2)***<br>Diseñé los esquemas de datos mock (db.json) y configuré el Fake API para simular las respuestas RESTful de misiones, telemetría y reportes fitosanitarios. Cumplí con los plazos previstos facilitando un entorno inclusivo donde todos pudieron probar sus vistas de forma independiente.<br>***AV2 (Sprint 3)***<br>Cumplí oportunamente con las tareas asignadas para la limpieza de código obsoleto, sincronización de catálogos multilingües y configuración de notificaciones flotantes, facilitando un entorno de trabajo claro y colaborativo que optimizó el desempeño del frontend.<br>***TB2 (Sprint 4)***<br>Planifiqué y ejecuté dentro de los plazos del Sprint 4 las tareas técnicas del módulo IAM de extremo a extremo —incluyendo registro de decisiones en ADR-0004, pruebas unitarias en .NET 10, verificación de correo por token e integración de Pinia y Axios en Vue 3— y documenté la síntesis del LACX Sprint 4 (5.2.4.2) junto con las conclusiones y hoja de ruta del producto, manteniendo un entorno colaborativo ordenado y trazable.<br><br>**Vasquez Roncal, Alexander Felipe**<br>***AV1***<br>Me encargué de crear la organización en GitHub para poder trabajar de manera colaborativa.<br>***TB1 (Sprint 2)***<br>Desarrollé los componentes del wizard de planificación de misiones y la gestión de drones respetando la estimación temporal asignada. Cumplí con las metas de diseño responsivo (mobile y desktop) y colaboré estrechamente con el equipo para garantizar un despliegue exitoso en GitHub Pages/Firebase.<br>***AV2 (Sprint 3)***<br>Elaboré el plan de pruebas automatizadas y la matriz de evaluación heurística de Nielsen (Anexo D), organizando las evidencias de ejecución y asegurando que las metas de calidad y despliegue del software se cumplieran en su totalidad.<br><br>**Damacen Galindo, Italo Gianfranco**<br>***AV1***<br>Elaboré y estructuré el Capítulo I del informe de AgriDron Solutions, desarrollando el Startup Profile (1.1), el Solution Profile (1.2), los antecedentes, la problemática identificada y los componentes del proceso Lean UX. Organicé la información de manera clara y sintetizada, empleando un lenguaje técnico acorde con el contexto del proyecto para comunicar de forma ordenada el propósito, contexto, problemática y propuesta de valor de la solución.<br>***TB1 (Sprint 2)***<br>Planifiqué y ejecuté la implementación de Weather Integration dentro de los plazos del Sprint, respetando las convenciones de arquitectura acordadas por el equipo para facilitar su integración con los demás bounded contexts.<br>***AV2 (Sprint 3)***<br>Desarrollé la integración con Open-Meteo en la rama feature/weatherIntegration, dejé las alertas listas para que Flight Operations las consumiera y documenté en el informe la entrevista de validación con Daniel Arias Dextre.<br>***TB2 (Sprint 4)***<br>Planifiqué y cumplí dentro del Sprint 4 las tareas del historial climático de misiones en backend (ASP.NET Core) y frontend (Vue 3), y actualicé en el informe el Student Outcome y la evaluación según heurísticas (5.3.3) con el formato del Anexo D. | Como equipo, durante el AV1 elaboramos y consolidamos la documentación de AgriDron Solutions, distribuyendo la redacción de los diferentes capítulos y componentes del proyecto. Se empleó un lenguaje técnico y estructurado para documentar tanto la propuesta de solución como aspectos de diseño, arquitectura, implementación y gestión del desarrollo. La integración de los aportes de los integrantes permitió mantener una estructura coherente en el informe y comunicar de forma clara las decisiones y resultados obtenidos durante este avance.<br><br>***TB1 (Sprint 2)***<br>Durante el Sprint 2, el equipo estableció metas claras en el Sprint Backlog mediante Jira, descomponiendo historias de usuario en tareas de ingeniería estimadas entre 4 y 8 horas. Se mantuvo un entorno de trabajo colaborativo e inclusivo con ramas de Git organizadas, logrando cumplir satisfactoriamente el 100% de los objetivos planteados para el frontend del proyecto.<br><br>***AV2 (Sprint 3)***<br>El equipo mantuvo un ambiente inclusivo y altamente colaborativo, empleando Trello, GitHub y Conventional Commits para planificar 20 tareas de ingeniería sobre 8 historias de usuario (48 Story Points). El cumplimiento riguroso de las ceremonias ágiles y la cooperación mutua permitieron alcanzar el 100% de los objetivos planteados para la entrega del Sprint 3 (AV2). <br><br>***TB2 (Sprint 4)***<br>En el Sprint 4, el equipo mantuvo un entorno colaborativo  apoyado en GitFlow, ramas feature por Bounded Context, Pull Requests revisados y Conventional Commits, con más de 170 commits registrados entre los repositorios de backend, frontend, Landing Page e informe. La incorporación de pruebas unitarias y de un flujo de integración permitió que cada integrante integrara su trabajo y el equipo tenga tiempo de resolver los problemas de integración antes de desplegar. Así se cumplió el objetivo del ultimo sprint: entregar una plataforma desplegada, autenticada y documentada para la TB2.|
 
 ## 1.2. Solution Profile
 
@@ -3843,6 +3843,19 @@ A continuación se presentan las capturas oficiales de **GitHub Insights** (`Con
 
 **Análisis de colaboración y mejora continua:** El frontend (`Agridron-Fronted`) y el informe (`AgriDron-report`) concentran aportes verificados de los cinco integrantes del equipo mediante ramas `feature/*`, Pull Requests y Conventional Commits. Como acción de mejora continua, en el siguiente ciclo se balanceará la participación directa en `Agridron-backend` y `Agridron-LandingPage` para mantener cobertura homogénea de los cinco miembros en todos los repositorios de la organización.
 
+### 5.2.4. Sprint 4
+
+En el Sprint 4, el equipo consolidó la integración completa entre la Web Application (Vue 3) y el Web Service RESTful (ASP.NET Core 10) de **AgriDron Solutions**. Las principales funcionalidades incorporadas fueron el Bounded Context **Identity & Access Management** (registro por rol, verificación de correo y autenticación JWT), el Bounded Context **Inventory & Resource Management** en backend (agroquímicos y boquillas), la reprogramación de misiones en **Flight Operations**, el historial climático de misiones en **Weather Integration**, el módulo **Analytics & Reporting** con exportación PDF y el mapa interactivo de parcelas con Leaflet en **Field Management**.
+
+#### 5.2.4.1. Sprint Planning 4
+
+////Completar
+
+
+
+
+
+
 #### 5.2.4.2. Aspect Leaders and Collaborators.
 
 En esta sección se presenta la matriz de liderazgo y colaboración correspondiente al Sprint 4. Dado que el objetivo principal de esta iteración fue consolidar la integración de extremo a extremo entre el Web Service (.NET 10) y la Web Application (Vue 3) de **AgriDron Solutions**, además de estabilizar la autenticación, verificación por correo, gestión de fundos, misiones e inventario, los aspectos considerados abarcan tanto capacidades backend como flujos de consumo desde el frontend. Para cada aspecto se asigna un líder responsable (`L`) de coordinar el desarrollo y uno o más colaboradores (`C`) encargados de apoyar en la implementación, integración, validación y pruebas de los módulos asociados.
@@ -3865,6 +3878,327 @@ En esta sección se presenta la matriz de liderazgo y colaboración correspondie
 | **Choquehuanca Vasquez, Alejandro Samir** | Alejandro-Choquehuanca | L | C | - | C | C | C |
 
 ---
+
+
+#### 5.2.4.3. Sprint Backlog 4
+
+///por completar
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+A continuación se presentan los commits que realizo el equipo durante el desarrollo del  Sprint 4 (del 16/11/2026 al 04/12/2026) en los repositorios de la organización `AgriDon` en GitHub, organizados con GitFlow y verificados directamente en el historial de cada repositorio:
+
+##### Repositorio Backend (`AgriDon/Agridron-backend`)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|:--|:--|:--|:--|:--|:-:|
+| AgriDon/Agridron-backend | main | `2863e70` | Merge pull request #16 from AgriDon/develop | Autor: Miguel Angel Jara Espinoza. Publica en `main` la protección con `[Authorize]` de los controladores y la documentación de la API de analítica. | 03/12/2026 |
+| AgriDon/Agridron-backend | develop | `fc1cbd1` | feat(analytics,field): require Authorize on controllers and document analytics API | Autor: Miguel Angel Jara Espinoza. Exige token JWT en los controladores de `Analytics` y `Field Management` y documenta los endpoints de analítica. | 03/12/2026 |
+| AgriDon/Agridron-backend | develop | `7e0bb9f` | feat(backend): add Inventory unit tests, [Authorize] on Flight/Inventory controllers, CI workflow, and fix doc filename | Autor: Miguel Angel Jara Espinoza. Agrega pruebas unitarias de `Inventory`, protege los controladores de `Flight Operations` e `Inventory` y configura un workflow de integración continua. | 03/12/2026 |
+| AgriDon/Agridron-backend | develop | `98c373c` | feat(weather): add weather records for started missions | Autor: Italo Damacen. Registra las condiciones climáticas con las que inicia cada misión en el Bounded Context `Weather Integration`. | 02/12/2026 |
+| AgriDon/Agridron-backend | feature/analytics-reporting-rp-001 | `2ca1171` | feat(analytics): expose reporting endpoints and register the context | Autor: Dev-AlexanderVasquez. Expone los endpoints de reportes de misiones, métricas operativas e indicadores de desempeño. | 28/11/2026 |
+| AgriDon/Agridron-backend | feature/analytics-reporting-rp-001 | `c39beba` | feat(field-management): add combined parcel filters to list endpoint | Autor: Dev-AlexanderVasquez. Permite combinar filtros en el listado de parcelas. | 28/11/2026 |
+| AgriDon/Agridron-backend | feature/iam | `9f814ae` | feat(iam): expose authentication, email verification, and user profile endpoints with assemblers and di | Autor: Alejandro-Choquehuanca. Expone los endpoints de autenticación, verificación de correo y perfil de usuario. | 27/11/2026 |
+| AgriDon/Agridron-backend | feature/iam | `cba2cba` | feat(shared): configure jwt authentication, bearer swagger, and 401/403 problem details | Autor: Alejandro-Choquehuanca. Configura la autenticación JWT, el esquema Bearer en Swagger y las respuestas `401`/`403` con `ProblemDetails`. | 27/11/2026 |
+| AgriDon/Agridron-backend | develop | `c95d7fb` | Merge pull request #7 from AgriDon/feature/mission-reschedule | Autor: Edwin Nicho. Integra en `develop` la reprogramación de misiones y las reglas de asignación de drones. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/mission-reschedule | `c8e0dee` | feat(flight-operations): expose mission re schedule endpoint | Autor: Edwin Nicho. Expone el endpoint para reprogramar la fecha de una misión de fumigación. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/mission-reschedule | `d2146fb` | feat(flight-operations): enforce reschedule rules in mission aggregate | Autor: Edwin Nicho. Valida en el agregado `Mission` las reglas de negocio para reprogramar una misión. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/mission-reschedule | `1a7d565` | feat(flight-operations): prevent assigning a retired drone at aggregate level | Autor: Edwin Nicho. Impide asignar a una misión un dron retirado de servicio. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/mission-reschedule | `73c1216` | docs(inventory): document inventory api contract | Autor: Edwin Nicho. Documenta el contrato de la API del Bounded Context `Inventory & Resource Management`. | 25/11/2026 |
+| AgriDon/Agridron-backend | main | `41efd83` | Merge pull request #6 from AgriDon/feature/inventory-resource-management | Autor: Edwin Nicho. Publica en `main` el Bounded Context `Inventory & Resource Management` (agroquímicos y boquillas). | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/inventory-resource-management | `9c00f44` | feat(inventory): add nozzle persistence and migration | Autor: Edwin Nicho. Agrega el mapeo de persistencia, el repositorio y la migración de la tabla de boquillas. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/inventory-resource-management | `260e52c` | chemical endpoint expose and working | Autor: Edwin Nicho. Expone y prueba los endpoints REST de agroquímicos. | 25/11/2026 |
+| AgriDon/Agridron-backend | feature/inventory-resource-management | `7b1f8b2` | feat(inventory): add chemical aggregate with stock and restock rules | Autor: Edwin Nicho. Implementa el agregado `Chemical` con reglas de stock y reabastecimiento. | 25/11/2026 |
+
+##### Repositorio Frontend (`AgriDon/Agridron-Fronted`)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|:--|:--|:--|:--|:--|:-:|
+| AgriDon/Agridron-Fronted | develop | `b85c9ff` | feat(reporting): connect reporting module to AnalyticsReporting backend and add PDF export | Autor: Miguel Angel Jara Espinoza. Conecta el módulo de reportes con el backend de analítica y agrega exportación a PDF. | 03/12/2026 |
+| AgriDon/Agridron-Fronted | develop | `6633606` | feat(frontend): standardize English routes/titles and wire settings security & live integration checks | Autor: Miguel Angel Jara Espinoza. Estandariza rutas y títulos en inglés y agrega verificación en vivo de integraciones en Configuración. | 03/12/2026 |
+| AgriDon/Agridron-Fronted | develop | `fd56e4f` | feat(weather): record mission weather and add weather history view | Autor: Italo Damacen. Registra el clima de cada misión y agrega la vista de historial climático. | 02/12/2026 |
+| AgriDon/Agridron-Fronted | feature/iam | `6241e45` | feat(iam): add real-time password strength checklist to sign-up view | Autor: Alejandro-Choquehuanca. Muestra en el registro la lista de requisitos de contraseña en tiempo real. | 28/11/2026 |
+| AgriDon/Agridron-Fronted | feature/iam | `a9bd70c` | feat(iam): configure auth routes, navigation guards, and header sign-out action | Autor: Alejandro-Choquehuanca. Configura las rutas de autenticación, los guards de navegación y el cierre de sesión. | 27/11/2026 |
+| AgriDon/Agridron-Fronted | feature/iam | `ea679f1` | feat(iam): implement iam session store with localstorage persistence | Autor: Alejandro-Choquehuanca. Implementa el store de sesión con persistencia en `localStorage`. | 27/11/2026 |
+| AgriDon/Agridron-Fronted | develop | `c610089` | Merge pull request #10 from AgriDon/Inventory&ResourceManagement | Autor: Edwin Nicho. Integra en `develop` el selector real de boquillas y el diálogo de reprogramación de misiones. | 25/11/2026 |
+| AgriDon/Agridron-Fronted | Inventory&ResourceManagement | `38daa43` | feat(missions): add reschedule mission dialog | Autor: Edwin Nicho. Agrega el diálogo para reprogramar misiones conectado al nuevo endpoint del backend. | 25/11/2026 |
+| AgriDon/Agridron-Fronted | Inventory&ResourceManagement | `77fa827` | feat(inventory): replace drone nozzle id input with real nozzle selector | Autor: Edwin Nicho. Reemplaza el campo manual de ID de boquilla por un selector con las boquillas reales del inventario. | 25/11/2026 |
+| AgriDon/Agridron-Fronted | main | `8043087` | Merge pull request #9 from AgriDon/Inventory&ResourceManagement | Autor: Edwin Nicho. Publica en `main` la integración del inventario con los endpoints reales del backend. | 25/11/2026 |
+| AgriDon/Agridron-Fronted | Inventory&ResourceManagement | `7390882` | refactor(inventory front end): use backend restock and toggle-status endpoints from backend | Autor: Edwin Nicho. Usa los endpoints de reabastecimiento y cambio de estado del backend en lugar de la lógica local. | 25/11/2026 |
+| AgriDon/Agridron-Fronted | develop | `f768063` | feat(field-management): add geodesic polygon service and interactive leaflet parcel editor | Autor: Miguel Angel Jara Espinoza. Agrega el editor interactivo de parcelas sobre mapas Leaflet con cálculo geodésico de área. | 25/11/2026 |
+
+##### Repositorio Landing Page (`AgriDon/Agridron-LandingPage`) y Documentación (`AgriDon/AgriDron-report`)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|:--|:--|:--|:--|:--|:-:|
+| AgriDon/Agridron-LandingPage | main | `08034c4` | fix(ui): add favicon link and handle contact form submission without insecure mailto action | Autor: Alejandro-Choquehuanca. Agrega el favicon y maneja el formulario de contacto sin la acción `mailto`. | 03/12/2026 |
+| AgriDon/Agridron-LandingPage | main | `6307913` | feat(i18n): add english and spanish localization support to terminos.html | Autor: Alejandro-Choquehuanca. Traduce la página de términos y condiciones a inglés y español. | 03/12/2026 |
+| AgriDon/Agridron-LandingPage | main | `aa89335` | chore(cta): point web application CTAs to Render production URL | Autor: Miguel Angel Jara Espinoza. Apunta los botones de acción a la Web Application desplegada en Render. | 18/11/2026 |
+| AgriDon/Agridron-LandingPage | main | `bf82f50` | feat(videos): embed YouTube About-the-Product and About-the-Team videos | Autor: Miguel Angel Jara Espinoza. Inserta los videos About-the-Product y About-the-Team. | 18/11/2026 |
+| AgriDon/AgriDron-report | main | `2864097` | docs(report): migrate heuristic evaluation to annex d format | Autor: Italo Damacen. Migra la evaluación heurística (`5.3.3`) al formato del Anexo D. | 04/12/2026 |
+| AgriDon/AgriDron-report | main | `b9c4db8` | docs(report): add tb2 sprint 4 student outcome and version history entry | Autor: Alejandro-Choquehuanca. Agrega su bloque TB2 (Sprint 4) en Student Outcome y su entrada en el Registro de Versiones. | 03/12/2026 |
+| AgriDon/AgriDron-report | main | `0bce8bc` | docs(sprint4): add full-page web app execution and mobile screenshots | Autor: Miguel Angel Jara Espinoza. Sube las capturas de ejecución de la Web Application y su vista móvil del Sprint 4. | 03/12/2026 |
+| AgriDon/AgriDron-report | main | `9d981de` | docs(sprint4): add github insights contributors and commits captures for all 4 repos | Autor: Miguel Angel Jara Espinoza. Sube las capturas de GitHub Insights de los cuatro repositorios. | 03/12/2026 |
+| AgriDon/AgriDron-report | avasquez | `35edec5` | docs(reports): add sprint 4 evidence sections and keynote assets | Autor: Dev-AlexanderVasquez. Redacta evidencias del Sprint 4 y agrega los archivos de la presentación. | 30/11/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+During Sprint 4, the team delivered the release candidate of the AgriDron Web Application, connected end to end with the ASP.NET Core 10 RESTful API deployed in the cloud. Every private view now requires an authenticated session, and the main features working in production are the following:
+
+1. **Identity & Access Management (Sign-in and Sign-up):**
+   Users create an account by choosing their role (`Farmer` or `Operator`). The sign-up form checks the password policy in real time (at least 8 characters, one uppercase letter, one lowercase letter, one number and one special character). Accounts must verify their email address before signing in, and the session is handled with JWT tokens.
+2. **Operational Dashboard:**
+   After signing in, the user sees a personal greeting, the totals of registered farms, parcels and missions, and the list of recent missions with their status and progress.
+3. **Farm and Parcel Management with Interactive Maps (Field Management):**
+   Farmers register farms and parcels and draw the parcel boundaries on an interactive Leaflet map with satellite, topographic and hybrid layers. Parcels can store obstacle notes, and they can be deactivated and reactivated with an active/inactive filter.
+4. **Drone Fleet and Maintenance (Flight Operations):**
+   The fleet view lists each drone with its serial number, tank capacity, flight hours, battery level and operational status. The drone detail view lets the operator send the drone to maintenance, report a failure and review its maintenance history. Flight hours are reset when a maintenance is completed.
+5. **Fumigation Mission Planning and Rescheduling:**
+   A step-by-step wizard creates a new fumigation mission (parcel, date and time, supplies and summary). Planned missions can now be rescheduled to a new date, and the API rejects any attempt to assign a retired drone.
+6. **Inventory & Resource Management:**
+   The inventory module manages agrochemical supplies and spray nozzles connected to the backend. It shows active products, low stock alerts and total stock, and it supports restocking and enabling or disabling items. Drone configuration now selects a real nozzle from the inventory instead of typing its ID.
+7. **Reports and History (Analytics & Reporting):**
+   The reports module shows the mission history filtered by date, supply usage, and savings compared with traditional spraying (water saved, optimized chemical, estimated savings and average time per hectare). Each mission has a technical report that can be exported as PDF.
+8. **Settings, Language Switcher and Responsive Design:**
+   The Settings view checks the live status of the external integrations (Open-Meteo weather service and AgriDron Backend API). The interface can switch between English and Spanish and adapts to mobile devices (`390×844`).
+
+**Product navigation video (Sprint 4):** [productnavigation-sprint-4.mp4](PEGAR_AQUI_EL_ENLACE_DE_STREAM_O_CLIPCHAMP)
+
+![Sign-in view](assets/chapter5/sprint4/exec-iam-sign-in.png)
+
+*Figure: Sign-in view of the Identity & Access Management bounded context.*
+
+![Sign-up view](assets/chapter5/sprint4/exec-iam-sign-up.png)
+
+*Figure: Sign-up view with role selection and the real-time password policy checklist.*
+
+![Operational dashboard](assets/chapter5/sprint4/exec-dashboard-en.png)
+
+*Figure: Operational dashboard in English with farm, parcel and mission totals and the recent missions table.*
+
+![Farm management](assets/chapter5/sprint4/exec-farms.png)
+
+*Figure: Farm management view with the registered farms and their parcels.*
+
+![Parcel management](assets/chapter5/sprint4/exec-parcels.png)
+
+*Figure: Parcel management view with the active/inactive filter and the deactivation action.*
+
+![Parcel detail with Leaflet map](assets/chapter5/sprint4/exec-parcel-detail-map.png)
+
+*Figure: Parcel detail with the boundary drawn on the interactive Leaflet map and its fumigation areas.*
+
+![Drone fleet](assets/chapter5/sprint4/exec-drones-fleet.png)
+
+*Figure: Drone fleet view filtered by operational status and synchronized with the production API.*
+
+![Drone detail and maintenance](assets/chapter5/sprint4/exec-drone-maintenance.png)
+
+*Figure: Drone detail view with the failure report action and the maintenance history.*
+
+![Fumigation missions](assets/chapter5/sprint4/exec-missions.png)
+
+*Figure: New fumigation mission wizard and the mission board grouped by status.*
+
+![Inventory - agrochemical supplies](assets/chapter5/sprint4/exec-inventory-chemicals.png)
+
+*Figure: Inventory & Resource Management view, Agrochemicals & Supplies tab.*
+
+![Inventory - nozzles and spare parts](assets/chapter5/sprint4/exec-inventory-nozzles.png)
+
+*Figure: Inventory & Resource Management view, Nozzles & Spare Parts tab.*
+
+![Reports - missions](assets/chapter5/sprint4/exec-reports-missions.png)
+
+*Figure: Reports and History view with the mission history filtered by date.*
+
+![Reports - technical report](assets/chapter5/sprint4/exec-reports-modal.png)
+
+*Figure: Technical report of a mission ready to be exported as PDF.*
+
+![Reports - savings](assets/chapter5/sprint4/exec-reports-savings.png)
+
+*Figure: Savings tab comparing AgriDron spraying with traditional methods.*
+
+![Settings - integrations](assets/chapter5/sprint4/exec-settings-integrations.png)
+
+*Figure: Settings view showing the live status of the Open-Meteo service and the AgriDron Backend API.*
+
+![Mobile responsive view](assets/chapter5/sprint4/exec-mobile-responsive.png)
+
+*Figure: Responsive layout on a mobile viewport (`390×844`).*
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4, el backend de AgriDron Solutions incorporó cuatro nuevas funcionalidades siguiendo los principios de **Domain-Driven Design (DDD)** y **CQRS**: el Bounded Context **Identity & Access Management** (registro, verificación de correo y autenticación JWT), **Inventory & Resource Management** (agroquímicos y boquillas), el registro climático de misiones en **Weather Integration** y el módulo de **Analytics & Reporting**. Además, se agregó la reprogramación de misiones en **Flight Operations** y la reactivación de parcelas en **Field Management**. Todos los controladores privados ahora exigen un token JWT (`[Authorize]`), y la API expone en total **81 operaciones** documentadas con OpenAPI Specification y se pueden visualizar en Swagger.
+
+- **Repositorio de código fuente:** [https://github.com/AgriDon/Agridron-backend](https://github.com/AgriDon/Agridron-backend)
+- **Documentación Swagger interactiva en vivo:** [https://agridron-backend.onrender.com/swagger/index.html](https://agridron-backend.onrender.com/swagger/index.html)
+- **Documentación técnica por Bounded Context (`docs/`):** `iam-api.md`, `inventory-and-resource-management-api.md`, `analytics-reporting-api.md`, `flight-operations-api.md`, `field-api.md` y ADR-0004 (`adrs/0004-jwt-bcrypt-and-brevo-for-iam.md`).
+- **Commits relacionados con documentación API (Sprint 4):** `f14efd2` (`docs/iam-api.md`), `73c1216` (`docs/inventory-and-resource-management-api.md`), `fc1cbd1` (documentación de la API de analítica), `a8caebe` (filtros combinados en `docs/field-api.md`) y `b554186` (ADR-0004).
+
+![Vista general de Swagger UI de AgriDron Backend API](assets/chapter5/sprint4/swagger-overview.png)
+
+*Figura: Interfaz de Swagger UI desplegada en Render mostrando los grupos de endpoints de todos los Bounded Contexts y el botón `Authorize` para el token JWT.*
+
+![Endpoints incorporados en el Sprint 4](assets/chapter5/sprint4/swagger-sprint4-endpoints.png)
+
+*Figura: Endpoints incorporados en el Sprint 4 en Swagger UI.*
+
+![Endpoints de Authentication en Swagger UI](assets/chapter5/sprint4/swagger-iam-endpoints.png)
+
+*Figura: Endpoints del controlador `Authentication` (`sign-up`, `verify-email`, `sign-in`, `sign-out`) en Swagger UI.*
+
+
+![Prueba Try it out de POST /api/v1/authentication/sign-in](assets/chapter5/sprint4/swagger-try-it-out-sign-in.png)
+
+*Figura: Ejecución en vivo de `POST /api/v1/authentication/sign-in` retornando HTTP `200 OK` con el token JWT del usuario autenticado.*
+
+![Endpoints de Chemicals y Nozzles en Swagger UI](assets/chapter5/sprint4/swagger-inventory-endpoints.png)
+
+*Figura: Endpoints de los controladores `Chemicals` y `Nozzles` del Bounded Context Inventory & Resource Management, incluyendo `restock` y `toggle-status`.*
+
+![Prueba Try it out de GET /api/v1/chemicals](assets/chapter5/sprint4/swagger-try-it-out-chemicals.png)
+
+*Figura: Ejecución en vivo de `GET /api/v1/chemicals` (con token JWT) retornando HTTP `200 OK` con el inventario de agroquímicos.*
+
+![Prueba Try it out de GET /api/v1/mission-reports](assets/chapter5/sprint4/swagger-try-it-out-mission-reports.png)
+
+*Figura: Ejecución en vivo de `GET /api/v1/mission-reports` retornando HTTP `200 OK` con el historial de reportes de misiones.*
+
+![Prueba Try it out de GET /api/v1/performance-indicators](assets/chapter5/sprint4/swagger-try-it-out-performance-indicators.png)
+
+*Figura: Ejecución en vivo de `GET /api/v1/performance-indicators` retornando HTTP `200 OK` con los indicadores de desempeño del servicio.*
+
+
+A continuación se detallan los **28 endpoints** incorporados durante el Sprint 4, que se suman a los 54 documentados en el Sprint 3:
+
+| # | Bounded Context | Controlador | Método | Ruta del Endpoint | Propósito Funcional |
+|:--:|:--|:--|:--:|:--|:--|
+| 1 | IAM | Authentication | `POST` | `/api/v1/authentication/sign-up` | Registra un usuario con rol `Farmer` u `Operator` y envía el correo de verificación. |
+| 2 | IAM | Authentication | `GET` | `/api/v1/authentication/verify-email` | Verifica el correo del usuario mediante el token recibido. |
+| 3 | IAM | Authentication | `POST` | `/api/v1/authentication/sign-in` | Autentica al usuario y devuelve el token JWT. |
+| 4 | IAM | Authentication | `POST` | `/api/v1/authentication/sign-out` | Cierra la sesión del usuario. |
+| 5 | IAM | Users | `GET` | `/api/v1/users/{id}` | Obtiene el perfil de un usuario. |
+| 6 | IAM | Users | `PATCH` | `/api/v1/users/{id}` | Actualiza los datos del perfil del usuario. |
+| 7 | Inventory & Resource Management | Chemicals | `GET` | `/api/v1/chemicals` | Lista los agroquímicos del inventario. |
+| 8 | Inventory & Resource Management | Chemicals | `GET` | `/api/v1/chemicals/{id}` | Obtiene el detalle de un agroquímico. |
+| 9 | Inventory & Resource Management | Chemicals | `POST` | `/api/v1/chemicals` | Registra un nuevo agroquímico. |
+| 10 | Inventory & Resource Management | Chemicals | `PUT` | `/api/v1/chemicals/{id}` | Actualiza un agroquímico. |
+| 11 | Inventory & Resource Management | Chemicals | `DELETE` | `/api/v1/chemicals/{id}` | Elimina un agroquímico. |
+| 12 | Inventory & Resource Management | Chemicals | `POST` | `/api/v1/chemicals/{id}/restock` | Reabastece el stock de un agroquímico. |
+| 13 | Inventory & Resource Management | Nozzles | `GET` | `/api/v1/nozzles` | Lista las boquillas del inventario. |
+| 14 | Inventory & Resource Management | Nozzles | `GET` | `/api/v1/nozzles/{id}` | Obtiene el detalle de una boquilla. |
+| 15 | Inventory & Resource Management | Nozzles | `POST` | `/api/v1/nozzles` | Registra una nueva boquilla. |
+| 16 | Inventory & Resource Management | Nozzles | `PUT` | `/api/v1/nozzles/{id}` | Actualiza una boquilla. |
+| 17 | Inventory & Resource Management | Nozzles | `DELETE` | `/api/v1/nozzles/{id}` | Elimina una boquilla. |
+| 18 | Inventory & Resource Management | Nozzles | `POST` | `/api/v1/nozzles/{id}/toggle-status` | Cambia el estado operativo de una boquilla. |
+| 19 | Weather Integration | WeatherRecords | `GET` | `/api/v1/weather-records` | Lista el historial climático de las misiones. |
+| 20 | Weather Integration | WeatherRecords | `GET` | `/api/v1/weather-records/{id}` | Obtiene un registro climático. |
+| 21 | Weather Integration | WeatherRecords | `POST` | `/api/v1/weather-records` | Registra el clima con el que inicia una misión. |
+| 22 | Analytics & Reporting | MissionReports | `GET` | `/api/v1/mission-reports` | Lista los reportes de misiones. |
+| 23 | Analytics & Reporting | MissionReports | `GET` | `/api/v1/mission-reports/{missionId}` | Obtiene el reporte técnico de una misión. |
+| 24 | Analytics & Reporting | MissionHistories | `GET` | `/api/v1/mission-histories` | Obtiene el historial de misiones. |
+| 25 | Analytics & Reporting | OperationalMetrics | `GET` | `/api/v1/operational-metrics` | Obtiene las métricas operativas. |
+| 26 | Analytics & Reporting | PerformanceIndicators | `GET` | `/api/v1/performance-indicators` | Obtiene los indicadores de desempeño y ahorro. |
+| 27 | Flight Operations | Missions | `POST` | `/api/v1/missions/{id}/reschedule` | Reprograma la fecha de una misión. |
+| 28 | Field Management | Parcels | `POST` | `/api/v1/parcels/{id}/activate` | Reactiva una parcela desactivada. |
+
+##### Ejemplos de respuestas JSON y explicación
+
+1. **Inicio de sesión (`POST /api/v1/authentication/sign-in` — HTTP `200 OK`):**
+
+```json
+{
+  "id": 1,
+  "fullName": "Lucía Ramos",
+  "email": "lucia@agridron.pe",
+  "role": "Farmer",
+  "phoneNumber": "+51 999 000 111",
+  "status": "Active",
+  "emailVerified": true,
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+}
+```
+
+*Explicación:* Si las credenciales son válidas y el correo está verificado, el servidor devuelve los datos del usuario junto con un token JWT firmado (HS256). El frontend guarda este token y lo envía en la cabecera `Authorization: Bearer` en cada petición a los controladores protegidos. Si el correo no está verificado, responde HTTP `403`, y si las credenciales son incorrectas, HTTP `401`.
+
+2. **Detalle de agroquímico (`GET /api/v1/chemicals/{id}` — HTTP `200 OK`):**
+
+```json
+{
+  "id": 1,
+  "name": "Glifosato 48%",
+  "type": "herbicide",
+  "stockLiters": 120.0,
+  "minimumStockLiters": 40.0,
+  "expirationDate": "2027-08-30",
+  "isActive": true,
+  "createdAt": "2026-11-25T20:00:00Z",
+  "updatedAt": "2026-11-25T20:00:00Z"
+}
+```
+
+*Explicación:* El agreggate `Chemical` controla el stock disponible y el stock mínimo, lo que permite al frontend mostrar alertas de stock bajo. El campo `type` solo acepta `herbicide`, `insecticide`, `fungicide` o `fertilizer`, y el restock  se realiza con `POST /chemicals/{id}/restock` enviando los litros a sumar.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se actualizaron en la nube todos los componentes de la plataforma de AgriDron Solutions con las funcionalidades de la entrega TB2:
+
+1. **Backend RESTful API en Render.com:**
+  - La API se mantiene empaquetada como contenedor Docker (Dockerfile multi-stage de .NET 10) y desplegada como Web Service en Render.com, conectada a la rama `main` del repositorio `AgriDon/Agridron-backend` con despliegue continuo.
+  - Al iniciar, el runtime aplica las nuevas migraciones de Entity Framework Core del Sprint 4 (usuarios, agroquímicos, boquillas y registros climáticos) y ejecuta el `DatabaseSeeder`.
+  - Se configuraron las variables de entorno de autenticación JWT y del servicio de correo Brevo para la verificación de cuentas.
+  - Se incorporó un workflow de integración continua en GitHub Actions (`7e0bb9f`) que compila y ejecuta las pruebas unitarias en cada Pull Request.
+2. **Base de Datos Relacional MySQL en la Nube (Filess.io):**
+  - La instancia MySQL `agridron_db_firststage` (`kggahz.h.filess.io:3307`) almacena ahora también las tablas de IAM, Inventory & Resource Management, Weather Integration y Analytics & Reporting.
+3. **Web Application Frontend en Render Static Site:**
+  - La aplicación en Vue 3, PrimeVue y Vite se publica en **Render Static Site** (`https://agridron-frontend.onrender.com`) con despliegue continuo desde la rama `main` de `AgriDon/Agridron-Fronted`.
+  - Desde este Sprint, el acceso a las vistas privadas requiere iniciar sesión (`/sign-in`).
+4. **Landing Page en GitHub Pages:**
+  - Desplegada en GitHub Pages (`https://agridon.github.io/Agridron-LandingPage/`), con los botones de acción apuntando a la Web Application en Render y los videos About-the-Product y About-the-Team integrados.
+
+> **PENDIENTE:** confirmar que en Render están configuradas las variables de JWT y Brevo, y que el workflow de GitHub Actions aparece en verde en el repositorio.
+
+![Evidencia de Despliegue de Backend en Render](assets/chapter5/sprint4/deploy-render-backend.png)
+
+*Figura: Panel de Render.com (`Agridron-backend`) mostrando el deploy `Live` del Sprint 4 (commit `XXXXXXX`).*
+
+![Evidencia de Despliegue de Frontend en Render Static Site](assets/chapter5/sprint4/deploy-render-frontend.png)
+
+*Figura: Panel de Render.com (`agridron-frontend`, Static Site) mostrando el estado `Deploy succeeded | Live` del Sprint 4 (commit `XXXXXXX`).*
+
+![Evidencia de Base de Datos MySQL en Filess.io](assets/chapter5/sprint4/deploy-filess-mysql.png)
+
+*Figura: Panel de Filess.io mostrando la instancia MySQL `agridron_db_firststage` en estado `ACTIVE`.*
+
+![Evidencia de Despliegue de Landing Page en GitHub Pages](assets/chapter5/sprint4/deploy-landing-github-pages.png)
+
+*Figura: Landing Page oficial de AgriDron Solutions desplegada en GitHub Pages.*
+
+![Workflow de integración continua en GitHub Actions](assets/chapter5/sprint4/deploy-github-actions-ci.png)
+
+*Figura: 🆕 Ejecución exitosa del workflow de integración continua del backend en GitHub Actions.*
+
+> **PENDIENTE:** reemplazar `XXXXXXX` por el commit que muestra cada captura de Render.
+
+A continuación se resume la matriz de despliegue en la nube del producto al cierre del Sprint 4:
+
+| Componente del Producto | Plataforma de Hosting | URL Pública Activa | Repositorio GitHub | Rama de Despliegue |
+|:--|:--|:--|:--|:--:|
+| **Web Application (Frontend)** | Render Static Site | [https://agridron-frontend.onrender.com](https://agridron-frontend.onrender.com) | [Agridron-Fronted](https://github.com/AgriDon/Agridron-Fronted) | `main` |
+| **RESTful API (Backend)** | Render.com (Docker) | [https://agridron-backend.onrender.com](https://agridron-backend.onrender.com) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) | `main` |
+| **API Documentation (Swagger)** | Render.com | [https://agridron-backend.onrender.com/swagger/index.html](https://agridron-backend.onrender.com/swagger/index.html) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) | `main` |
+| **Base de Datos Relacional** | Filess.io Cloud | `kggahz.h.filess.io:3307` (`agridron_db_firststage`) | [Agridron-backend](https://github.com/AgriDon/Agridron-backend) | `main` |
+| **Landing Page** | GitHub Pages | [https://agridon.github.io/Agridron-LandingPage/](https://agridon.github.io/Agridron-LandingPage/) | [Agridron-LandingPage](https://github.com/AgriDon/Agridron-LandingPage) | `main` |
+
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+///Pendiente Miguel
+
+
+
 
 
 
@@ -4260,28 +4594,36 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 ### 5.4. Video About-the-Product
 
-El video *About-the-Product* (`About the Product-Agridron`) presenta la propuesta de valor de AgriDron Solutions y demuestra el flujo completo de los productos digitales desplegados en producción para pequeños y medianos agricultores y operadores técnicos de drones.
+El video *About-the-Product* presenta un recorrido guiado por AgriDron Web Application desplegada en producción, mostrando cómo un agricultor gestiona de extremo a extremo sus fincas, parcelas, cultivos, drones, insumos y misiones de fumigación. Para la entrega TB2 se grabó una nueva versión que muestra el producto al cierre del Sprint 4, incorporando el inicio de sesión de usuarios, el mapa interactivo de parcelas, el inventario de agroquímicos y boquillas conectado al backend, la configuración de misiones con alertas climáticas y los reportes exportables en PDF.
 
-- **Enlace del Video en YouTube:** [https://youtu.be/RdJ2ERaJVjQ](https://youtu.be/RdJ2ERaJVjQ)
+- **Enlace del Video en YouTube (versión TB2 – Sprint 4):** [https://youtu.be/wZtp4J0l6Qc](https://youtu.be/wZtp4J0l6Qc)
 - **Enlace integrado en la Landing Page:** [https://agridon.github.io/Agridron-LandingPage/#video-section](https://agridon.github.io/Agridron-LandingPage/#video-section)
-- **Duración:** 04:33 (4 minutos y 33 segundos)
+- **Duración:** 16:06 (16 minutos y 6 segundos)
+- **Versión anterior (AV2 – Sprint 3):** [https://youtu.be/RdJ2ERaJVjQ](https://youtu.be/RdJ2ERaJVjQ) – duración 04:33
 
-![Video About-the-Product](assets/chapter5/sprint3/video-about-the-product.png)
+![Video About-the-Product](assets/chapter5/sprint4/video-about-the-product.png)
 
-*Figura: Captura del video oficial About-the-Product mostrando la demostración en vivo de AgriDron Web Application desplegada en Render (`https://agridron-frontend.onrender.com/inicio`).*
+*Figura: Captura del video About-the-Product (versión TB2) mostrando la demostración en vivo de AgriDron Web Application desplegada en Render (`https://agridron-frontend.onrender.com/home`).*
 
-##### Estructura del Video
-1. **Gancho y Planteamiento de la Problemática (`00:00 – 00:55`):**
-   Exposición del impacto de las plagas en la agricultura peruana, la ineficiencia de la fumigación manual y la falta de canales digitales formales para contratar servicios con drones.
-2. **Propuesta de Valor de AgriDron Solutions (`00:55 – 01:45`):**
-   Presentación de la Landing Page y de la plataforma unificada para gestión parcelaria, alertas meteorológicas y trazabilidad fitosanitaria.
-3. **Demostración en Vivo de la Solución Desplegada (`01:45 – 03:50`):**
-   - Recorrido por la Web Application desplegada en producción (`https://agridron-frontend.onrender.com`, con mirror en `https://agridronapp.web.app`).
-   - Registro de finca, delimitación poligonal GeoJSON de parcelas y consulta de catálogo de drones con mantenimiento e incidencias.
-   - Orquestación de misiones con validación climática Open-Meteo, cabina de telemetría en vivo y selector dinámico de idioma (`EN` / `ES`).
-4. **Llamada a la Acción y Cierre (`03:50 – 04:33`):**
-   Invitación a agricultores y operadores a ingresar desde los CTAs de la Landing Page hacia la plataforma web de AgriDron.
-
+##### Estructura del Video (versión TB2)
+1. **Inicio de sesión y Home (`00:00 – 01:14`):**
+   Inicio de sesión en la Web Application y permiso de ubicación para el widget del clima, que alerta sobre lluvias y riesgo de deriva. Recorrido por el Home: fincas registradas, parcelas, misiones, área total, historial de misiones, selector de idioma (`ES` / `EN`) y menú de usuario.
+2. **Gestión de Fincas (`01:14 – 02:35`):**
+   Listado de fincas registradas, edición de sus datos e imagen, y creación de una nueva finca ubicada en Ica.
+3. **Gestión de Parcelas con mapa interactivo (`02:35 – 05:59`):**
+   Filtro de parcelas activas e inactivas y registro de una nueva parcela dibujando su polígono sobre el mapa Leaflet con capas satelital, topográfica e híbrida. El área se calcula automáticamente (4.21 ha). Luego se revisa el detalle de la parcela (estado, área, etapa fenológica, finca, cultivo, notas y coordenadas) y se registra un área de fumigación sobre toda la parcela.
+4. **Gestión de Cultivos (`05:59 – 06:21`):**
+   Catálogo de cultivos y registro de un nuevo cultivo con su variedad.
+5. **Flota de Drones (`06:21 – 07:41`):**
+   Registro de un nuevo dron con número de serie, capacidad del tanque, boquilla y fechas de último y próximo mantenimiento; el dron queda en estado disponible y puede editarse.
+6. **Inventario de Insumos y Boquillas (`07:41 – 09:06`):**
+   Resumen de existencias, registro de un agroquímico con stock actual, stock mínimo y fecha de vencimiento, y registro de una boquilla con tipo, diámetro, unidades disponibles y estado.
+7. **Planificación, configuración y simulación de Misiones (`09:06 – 13:48`):**
+   Creación de una misión de fumigación paso a paso (parcela, fecha y hora, insumos y dosis, resumen) y configuración del dron, operador, altura de vuelo, velocidad y tasa de aspersión. Al iniciar la misión aparece la alerta climática (viento de 11.1 km/h con lluvia supera los límites recomendados), con la opción de continuar o esperar mejores condiciones. Se muestra también la cabina de control en vivo con la simulación del vuelo (tanque, velocidad, altitud y cobertura tratada) y las misiones completadas.
+8. **Reportes e Historial (`13:48 – 15:15`):**
+   Historial de misiones con su informe técnico del servicio (parcela, fecha, área, operador responsable, telemetría y cobertura) exportable en PDF, historial de consumo de insumos y resumen de ahorro (agua, químico utilizado, ahorro estimado, tiempo promedio y comparación de eficiencia por hectárea).
+9. **Configuración y Cierre (`15:15 – 16:06`):**
+   Perfil del usuario, preferencias de notificaciones, seguridad de la cuenta (cambio de contraseña, correo verificado y cierre de sesión) e integraciones con servicios externos (Open-Meteo y la API de AgriDron), seguido del cierre del recorrido.
 
 # Conclusiones
 
@@ -4372,8 +4714,8 @@ El video *About-the-Team* (`AgriDron - About The Team`) reúne a los integrantes
 - **Tablero de Product Backlog (Jira):** https://agridron.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 - **Tablero Sprint 3 (Trello):** https://trello.com/b/H2jyk8EF/aw-agridron-solutions
 - **Link LandingPage (GitHub Pages):** https://agridon.github.io/Agridron-LandingPage/
-- **Link WebApp (Render Static Site):** https://agridron-frontend.onrender.com
-- **Link WebApp (Firebase Hosting):** https://agridronapp.web.app/inicio
+- **Link WebApp (Render Static Site):** https://agridron-frontend.onrender.com/sign-in
+- **Link WebApp (Firebase Hosting, mirror):** https://agridronapp.web.app/sign-in
 - **Link RESTful API (Render):** https://agridron-backend.onrender.com
 - **Link Documentación Swagger UI (OpenAPI):** https://agridron-backend.onrender.com/swagger/index.html
 - **Link GitHub LandingPage:** https://github.com/AgriDon/Agridron-LandingPage
