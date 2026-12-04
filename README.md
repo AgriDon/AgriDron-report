@@ -4734,6 +4734,8 @@ El video *About-the-Team* (`AgriDron - About The Team`) reúne a los integrantes
 ## Anexo C: Otros
 
 - **Video About-the-Product (YouTube):** https://youtu.be/RdJ2ERaJVjQ
+- **Video About-the-Product – versión TB2 (YouTube):** https://youtu.be/wZtp4J0l6Qc
 - **Video About-the-Team (YouTube):** https://youtu.be/UU0plReSQPA
 - **Video consolidado de Entrevistas de Validación (Sprint 3):** https://youtu.be/-Qz7tNvGQ3w
 - **Contratos y arquitectura técnica del Backend (`Agridron-backend/docs`):** especificaciones `field-api.md`, `flight-operations-api.md`, `field-persistence.md`, `field-events.md` y registros de decisiones arquitectónicas (`adrs/`) disponibles en https://github.com/AgriDon/Agridron-backend/tree/main/docs
+
