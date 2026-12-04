@@ -896,7 +896,8 @@ Durante el Sprint 4 se consolidaron los despliegues de todos los productos de la
 - `b266287` - feat(analytics): add reporting query services and ACL adapters
 - `c39beba` - feat(field-management): add combined parcel filters to list endpoint
 
-**Video de ejecución TB2:** [COMPLETAR: URL del video (YouTube o Microsoft Stream) y duración]
+**Video de ejecución TB2:** [https://youtu.be/wZtp4J0l6Qc](https://youtu.be/wZtp4J0l6Qc)
+
 
 ---
 
