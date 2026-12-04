@@ -159,6 +159,7 @@
 | 16.1    | 03/12/2026 | Choquehuanca Vasquez, Alejandro Samir | Redacción de Sprint 4 (5.2.4.2), actualización de Conclusiones y bloque TB2 (Sprint 4) en Student Outcome |
 | 16.2    | 04/12/2026 | Damacen Galindo, Italo Gianfranco     | Evaluación según heurísticas (5.3.3) con el formato del Anexo D y bloque TB2 (Sprint 4) en Student Outcome |
 | 16.3    | 04/12/2026 | Nicho Huillcañahui, Edwin Noe         | Base de la sección Sprint 4 (5.2.4), Development Evidence (5.2.4.4), Execution Evidence (5.2.4.5) y bloque TB2 (Sprint 4) en Student Outcome |
+| 16.4    | 04/12/2026 | Damacen Galindo, Italo Gianfranco     | Weather Integration: diagrama de clases (4.7.1.3) y de base de datos (4.8.1.3) alineados con el backend, y evidencias del historial climático en Execution Evidence (5.2.4.5) y Services Documentation (5.2.4.6) |
 
 # Project Report Collaboration Insights
 
@@ -2507,10 +2508,52 @@ classDiagram
     -LocalDateTime createdAt
     +generate()
   }
+  class WeatherRecord {
+    <<Aggregate>>
+    -WeatherRecordId id
+    -Long missionId
+    -String missionCode
+    -Long parcelId
+    -String parcelName
+    -Double latitude
+    -Double longitude
+    -Double temperature
+    -Integer humidity
+    -Double windSpeed
+    -Double precipitation
+    -Integer precipitationProbability
+    -DateTimeOffset observedAt
+    -DateTimeOffset recordedAt
+    -AlertLevel alertLevel
+    +Alerts() List~WeatherAlert~
+  }
+  class SprayingWeatherPolicy {
+    <<Domain Service>>
+    +EvaluateAlerts(temperature, humidity, windSpeed, precipitation, precipitationProbability) List~WeatherAlert~
+    +DetermineLevel(alerts) AlertLevel
+  }
+  class AlertSeverity {
+    <<enumeration>>
+    Low
+    Medium
+    High
+  }
+  class AlertLevel {
+    <<enumeration>>
+    Favorable
+    Medium
+    High
+  }
   WeatherService --> WeatherApiClient : uses
   WeatherService --> WeatherCondition : evaluates
   WeatherService --> WeatherAlert : generates
+  WeatherRecord --> SprayingWeatherPolicy : evaluates with
+  SprayingWeatherPolicy --> WeatherAlert : generates
+  WeatherAlert --> AlertSeverity : has
+  WeatherRecord --> AlertLevel : has
 ```
+
+En el frontend, `WeatherService` consulta la API externa Open-Meteo y evalúa las condiciones en vivo. En el backend, el aggregate `WeatherRecord` guarda el clima con el que inicia cada misión, y el servicio de dominio `SprayingWeatherPolicy` recalcula sus alertas (cada una con su severidad `AlertSeverity`) y determina el nivel de alerta de la misión (`AlertLevel`) a partir de la alerta más grave.
 
 ### 4.7.1.4. Analytics & Reporting
 
@@ -2673,35 +2716,35 @@ erDiagram
 
 ### 4.8.1.3. Weather Integration
 
-Para el MVP, la información meteorológica puede almacenarse únicamente cuando sea necesaria para mantener trazabilidad de la evaluación asociada a una misión.
+La información meteorológica se almacena en la tabla `weather_records` para mantener la trazabilidad del clima con el que inicia cada misión. El clima en vivo se consulta desde el frontend, por lo que solo se persiste el registro asociado a la misión.
 
 ```mermaid
 erDiagram
-    MISSION ||--o{ WEATHER_OBSERVATION : evaluated_with
-    WEATHER_OBSERVATION ||--o{ WEATHER_ALERT : may_generate
+    MISSION ||--o| WEATHER_RECORDS : "recorded_when_started (referencia lógica)"
     MISSION {
         BIGINT id PK
         VARCHAR code UK
     }
-    WEATHER_OBSERVATION {
+    WEATHER_RECORDS {
         BIGINT id PK
-        BIGINT mission_id FK
-        DECIMAL temperature
-        DECIMAL humidity
-        DECIMAL wind_speed
-        DECIMAL precipitation
-        TIMESTAMP observed_at
-    }
-    WEATHER_ALERT {
-        BIGINT id PK
-        BIGINT observation_id FK
-        VARCHAR severity
-        TEXT message
-        TIMESTAMP created_at
+        BIGINT mission_id UK
+        VARCHAR mission_code
+        BIGINT parcel_id
+        VARCHAR parcel_name
+        DOUBLE latitude
+        DOUBLE longitude
+        DOUBLE temperature
+        INT humidity
+        DOUBLE wind_speed
+        DOUBLE precipitation
+        INT precipitation_probability
+        DATETIME observed_at
+        DATETIME recorded_at
+        VARCHAR alert_level
     }
 ```
 
-**Restricciones principales:** `WEATHER_OBSERVATION.mission_id` y `WEATHER_ALERT.observation_id` son FK; los valores meteorológicos deben validarse según la fuente; cada observación conserva su fecha y hora.
+**Restricciones principales:** `mission_id` tiene un índice único (`ux_weather_records_mission_id`), por lo que cada misión tiene como máximo un registro climático. `mission_id` y `parcel_id` son referencias lógicas a otros Bounded Contexts, sin llave foránea física. `parcel_id` tiene un índice (`ix_weather_records_parcel_id`) para las consultas por parcela. Solo se guarda el nivel de alerta (`alert_level`: `Favorable`, `Medium` o `High`). Las alertas individuales no se almacenan, se recalculan a partir de los valores guardados.
 
 ### 4.8.1.4. Analytics & Reporting
 
@@ -4004,6 +4047,10 @@ During Sprint 4, the team delivered the release candidate of the AgriDron Web Ap
 
 *Figure: Inventory & Resource Management view, Agrochemicals & Supplies tab.*
 
+![Weather history](assets/chapter5/sprint4/exec-weather-history.png)
+
+*Figure: Weather history view listing the weather recorded when each mission was started, with its alert level and a link to the mission detail.*
+
 ![Inventory - nozzles and spare parts](assets/chapter5/sprint4/exec-inventory-nozzles.png)
 
 *Figure: Inventory & Resource Management view, Nozzles & Spare Parts tab.*
@@ -4069,6 +4116,14 @@ Durante el Sprint 4, el backend de AgriDron Solutions incorporó cuatro nuevas f
 ![Prueba Try it out de GET /api/v1/performance-indicators](assets/chapter5/sprint4/swagger-try-it-out-performance-indicators.png)
 
 *Figura: Ejecución en vivo de `GET /api/v1/performance-indicators` retornando HTTP `200 OK` con los indicadores de desempeño del servicio.*
+
+![Endpoints de WeatherRecords en Swagger UI](assets/chapter5/sprint4/swagger-weather-records-endpoints.png)
+
+*Figura: Endpoints del controlador `WeatherRecords` del Bounded Context Weather Integration (`GET` y `POST /api/v1/weather-records`, y `GET /api/v1/weather-records/{id}`).*
+
+![Prueba Try it out de GET /api/v1/weather-records](assets/chapter5/sprint4/swagger-try-it-out-weather-records.png)
+
+*Figura: Ejecución en vivo de `GET /api/v1/weather-records` retornando HTTP `200 OK` con el historial climático de las misiones, su nivel de alerta y sus alertas calculadas.*
 
 
 A continuación se detallan los **28 endpoints** incorporados durante el Sprint 4, que se suman a los 54 documentados en el Sprint 3:
