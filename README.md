@@ -4920,6 +4920,7 @@ El video *About-the-Team* (`AgriDron - About The Team`) reúne a los integrantes
 - **Video de exposición AV1 (Microsoft Clipchamp / SharePoint — `upc-pre-202620-1asi-0730-8137-agridron-expo-av1.mp4`):** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQDHVLDRSwIiSpB5vjVNiJWkAVC5OaduutiJN-RxSUxuevk?e=LaASZh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 - **Video de exposición TB1 (Microsoft Clipchamp / SharePoint — `upc-pre-202620-1asi0730-8137-AgriDron-expo-TB1.mp4`):** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQDhYc06nd-BT4hhNY3DZAw3AXqrBMcg9DsOfGsDBoYkpsI?e=a2opXU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 - **Video de exposición AV2 (Microsoft Clipchamp / SharePoint — `upc-pre-202620-1asi0730-8137-AgriDron-expo-AV2.mp4`):** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202512856_upc_edu_pe/IQB-yhE9YwAHTo2BsbbdkEqoARTtHbpW4J49bdZ9_c_w8JY?e=A1Yx4h&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+- **Video de exposición TB2 (`upc-pre-202620-1asi0730-8137-agridron-expo-tb2.mp4`):** https://youtu.be/g0oSDcIg4io
 
 ## Anexo C: Otros
 
