@@ -4111,9 +4111,11 @@ En el Sprint 2 (TB1), el equipo consolidó el frontend de la aplicación web (SP
 
 En el Sprint 3 (AV2), AgriDron Solutions completó la integración full-stack al materializar el backend en ASP.NET Core 10 bajo DDD y CQRS con Cortex Mediator, contenerizado con Docker en Render.com sobre MySQL en Filess.io (`54` endpoints documentados en Swagger UI). La aplicación web, desplegada en Render Static Site y Firebase Hosting con idioma inglés por defecto (`i18n` ES/EN), alertas climáticas reales desde Open-Meteo y notificaciones `ToastService`, superó satisfactoriamente 6 entrevistas de validación con usuarios reales y la evaluación bajo las 10 heurísticas de Jakob Nielsen.
 
+En el Sprint 4 (TB2), la solución alcanzó madurez operativa mediante la incorporación del Bounded Context **IAM** con registro diferenciado por rol (`Farmer` y `Operator`), verificación de correo electrónico por token transaccional, autenticación JWT y control de acceso en los servicios RESTful (.NET 10 / MySQL) y en la SPA (Vue 3 / Pinia), completando además los módulos de inventario, reportes operativos e integración extremo a extremo listos para despliegue productivo.
+
 ### Contraste frente a Lean UX (Problem Statements, Assumptions, Hipótesis y Criterios de Éxito)
 
-| Dimensión Lean UX (Sección 1.2.2) | Planteamiento Inicial | Evidencia de Validación (Sprints 1–3 y Sección 5.3) | Estado |
+| Dimensión Lean UX (Sección 1.2.2) | Planteamiento Inicial | Evidencia de Validación (Sprints 1–4 y Sección 5.3) | Estado |
 |:--|:--|:--|:--:|
 | **Lean UX Problem Statements** | Falta una plataforma web accesible que integre mapeo poligonal, validación climática pre-vuelo, ciclo de misiones y trazabilidad sin hardware propietario. | Los 6 entrevistados (agricultores en Ica, Barranca y operadores en Huaral, Cañete y Chincha) confirmaron que el flujo actual de Landing Page + Web App resuelve la coordinación informal y las disputas de hectáreas. | Validado |
 | **Business & User Assumptions** | Los agricultores priorizan trazabilidad e interfaces simples adaptadas a móvil/desktop; los operadores valoran alertas climáticas y catálogo de flota. | En `5.3.2`, Camila y Diana validaron el uso en laptop y Android Chrome; Jesus, Valeria, Daniel y Eduardo confirmaron el ahorro de tiempo en campo y respaldo neutral frente al cliente. | Validado |
@@ -4121,19 +4123,35 @@ En el Sprint 3 (AV2), AgriDron Solutions completó la integración full-stack al
 | **H2 – Alerta agro-climática (`CL-002`)** | Reducir incidentes de deriva y aborts climáticos mediante validación previa de viento y lluvia. | Integración en vivo con Open-Meteo (`windSpeed > 15 km/h`) activa en tablero y cabina de vuelo, señalada como valor clave por agricultores de Ica. | Validado |
 | **H3 & H4 – Misiones y Flota (`MI-002`, `DR-005`, `DR-006`)** | Orquestación de órdenes, estados finitos y registro técnico de mantenimiento/fallas de drones. | Máquina de estados completa (`DRAFT` -> `APPROVED` -> `IN_PROGRESS` -> `PAUSED`/`COMPLETED`/`CANCELLED`) y trazabilidad `MaintenanceRecord` operativas en producción. | Validado |
 | **H5 & H6 – Telemetría y Reportes (`TR-001`, `TR-002`)** | Retención de uso mediante visibilidad telemétrica y reportes de cierre exportables. | Cabina en vivo (`/misiones/:id/monitoreo`) validada; usuarios solicitaron añadir exportación PDF directa y filtros de fecha/pago en reportes. | Validado parcialmente (PDF pendiente) |
-| **H7 & H8 – Acceso RBAC y Landing CTAs** | Reducir fricción inicial con Landing Page bilingüe, CTAs claros y vistas adaptadas por rol. | CTAs actualizados hacia `agridron-frontend.onrender.com`, Landing y App en inglés por defecto y heurísticas `H1`–`H10` corregidas; el login JWT/RBAC permanece como extensión planificada para Sprint 4. | En evolución (Sprint 4) |
+| **H7 & H8 – Acceso RBAC y Landing CTAs** | Reducir fricción inicial con Landing Page bilingüe, CTAs claros y vistas adaptadas por rol. | CTAs actualizados hacia `agridron-frontend.onrender.com`, Landing y App en inglés por defecto, heurísticas `H1`–`H10` corregidas y módulo **IAM** operativo en Sprint 4 con autenticación JWT, verificación por correo y perfiles diferenciados (`Farmer` / `Operator`). | Validado |
+
+#### Contraste de evolución Lean UX (Sprint 1 – Sprint 4)
+
+La progresión iterativa desde el descubrimiento de necesidades y prototipado temprano (Sprint 1 y Sprint 2) hasta la consolidación de la arquitectura **Modular Monolith (.NET 10)** integrada con la **SPA (Vue 3)** (Sprint 3 y Sprint 4) permitió contrastar y confirmar las hipótesis centrales del Lean UX Canvas frente a escenarios agrícolas reales:
+
+- **Separación de flujos por rol (`Farmer` / `Operator`):** Las iteraciones de diseño y validación demostraron que agricultores y operadores enfrentan prioridades distintas en campo. Diferenciar la navegación, los tableros y las acciones habilitadas para cada perfil redujo la sobrecarga cognitiva y aceleró la ejecución de tareas críticas sin asistencia técnica.
+- **Control de acceso verificado (`IAM`):** La transición desde un prototipo abierto en Sprint 2–3 hacia un esquema de identidad robusto en Sprint 4 —con selección explícita de rol, políticas de contraseña segura, verificación de correo mediante token transaccional y sesiones JWT— fortaleció la confianza operativa y garantizó trazabilidad formal sobre quién solicita, aprueba y ejecuta cada fumigación.
+- **Integración georreferenciada y climática:** Unificar la delimitación poligonal GeoJSON de fundos y parcelas con datos meteorológicos en tiempo real dentro del flujo de misiones eliminó la dependencia de coordinaciones informales por mensajería, reduciendo drásticamente la fricción operativa del agricultor y disminuyendo el riesgo de vuelos cancelados por deriva de viento.
 
 ### Recomendaciones y Roadmap de los Productos Digitales
 
 Con base en los hallazgos de las entrevistas de validación (`5.3.2`) y la auditoría técnica actual, se proponen las siguientes líneas de evolución inmediata:
 
-1. **Corto plazo (Sprint 4 — Mejoras solicitadas en campo):**
+1. **Corto plazo (Mejoras solicitadas en campo):**
    - Incorporar exportación a **PDF** y envío rápido de resúmenes por **WhatsApp** desde analítica y cierre de misiones.
    - Añadir campo de observaciones de obstáculos (postes, líneas eléctricas, árboles altos) y medición manual con anemómetro en el registro de parcelas y pausas de vuelo.
    - Habilitar modo de **alto contraste** para visibilidad óptima bajo luz solar intensa en tablet y móvil.
-2. **Mediano plazo (Consolidación Full-Stack y Seguridad):**
-   - Implementar los controladores backend restantes (`/api/v1/chemicals`, `/api/v1/nozzles`, reportes analíticos consolidados y módulo **IAM / JWT** con control de acceso por rol `AU-001`–`AU-003`).
+2. **Mediano plazo (Estandarización y Gobierno Técnico):**
+   - Consolidar la cobertura de pruebas automatizadas de extremo a extremo sobre los Bounded Contexts (`IAM`, inventario, misiones y reportes analíticos).
    - Estandarizar todos los nombres internos de rutas del frontend al inglés, limpiar archivos heredados sin uso y publicar etiquetas de versionamiento semántico (**SemVer**) en los cuatro repositorios de GitHub.
+
+#### Hoja de ruta futura (Roadmap)
+
+De cara a la escalabilidad comercial de **AgriDron Solutions** tras el cierre del Sprint 4, la evolución del producto se articula en tres ejes estratégicos:
+
+1. **Integración directa con telemetría de vuelo DJI / MAVLink en tiempo real:** Incorporar conectores nativos hacia controladores de vuelo agrícolas (DJI Cloud API / SDK y protocolo MAVLink) para reemplazar la telemetría simulada por transmisión en vivo de posición GPS, altitud, caudal de boquillas, nivel de batería y consumo real de mezcla fitosanitaria, habilitando auditoría automática post-vuelo.
+2. **Alertas meteorológicas predictivas con reprogramación automática de fumigaciones:** Evolucionar la consulta climática puntual hacia modelos de pronóstico horario hiperlocal capaces de anticipar ventanas óptimas de aplicación (velocidad de viento, ráfagas, humedad relativa y probabilidad de lluvia), generando notificaciones proactivas y propuestas de reprogramación automática de misiones con confirmación del agricultor y del operador.
+3. **Aplicación móvil nativa con modo *offline-first* para zonas rurales sin conectividad:** Desarrollar una aplicación móvil dedicada con almacenamiento local persistente y sincronización diferida (*offline-first*), permitiendo a agricultores y pilotos registrar parcelas, inspeccionar bitácoras de mantenimiento, levantar incidencias y consultar planes de vuelo en valles rurales con cobertura celular intermitente o nula, sincronizando los registros al recuperar conexión.
 
 ## Video About-the-Team
 
