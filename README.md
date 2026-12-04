@@ -35,7 +35,7 @@
 
 
 <div align="center">
-<b><i>Noviembre, 2026</i></b>
+<b><i>Diciembre, 2026</i></b>
 </div>
 </div>
 
@@ -162,7 +162,7 @@
 
 # Project Report Collaboration Insights
 
-Todas las actividades asignadas a lo largo de las entregas AV1, TB1 y AV2 se encuentran documentadas en los repositorios de GitHub pertenecientes a la organización de AgriDron, accesible en el siguiente enlace:
+Todas las actividades asignadas a lo largo de las entregas AV1, TB1 , AV2, TB2 se encuentran documentadas en los repositorios de GitHub pertenecientes a la organización de AgriDron, accesible en el siguiente enlace:
 
 Organización Agridron: https://github.com/AgriDon
 
@@ -199,8 +199,6 @@ En esta sección se presentan las métricas de colaboración obtenidas mediante 
 **Figura:** Detalle de los commits y participación de los colaboradores del repositorio Agridron durante la TB1.
 
 
-
-
 ## Insights AV2
 
 En esta sección se presentan las métricas oficiales de colaboración obtenidas directamente desde **GitHub Insights** del repositorio principal del informe (`AgriDon/AgriDron-report`) hasta la entrega AV2. En ellas se verifica la participación de los cinco integrantes del equipo (`MiguelJara2`, `Dev-AlexanderVasquez`, `Alejandro-Choquehuanca`, `Edwindeploy21` e `Ital0Dmc`) en la elaboración progresiva de capítulos, evidencias, tablas y revisiones en Markdown.
@@ -212,6 +210,24 @@ En esta sección se presentan las métricas oficiales de colaboración obtenidas
 ![Project Report Commit Activity AV2](report/images/InsightsV2/report-commits-av2.png)
 
 **Figura:** Actividad semanal de commits del equipo en el repositorio `AgriDon/AgriDron-report` hasta la entrega AV2 (GitHub Insights – Commits).
+
+
+## Insights TB2
+
+En esta sección se presentan las métricas oficiales de colaboración obtenidas directamente desde **GitHub Insights** del repositorio principal del informe (`AgriDon/AgriDron-report`) hasta la entrega TB2. En ellas se verifica la participación de los cinco integrantes del equipo (`MiguelJara2`, `Dev-AlexanderVasquez`, `Alejandro-Choquehuanca`, `Edwindeploy21` e `Ital0Dmc`) en la documentación del Sprint 4, que incluye la planificación, las evidencias de desarrollo, ejecución, servicios y despliegue, la evaluación heurística, el Student Outcome y las conclusiones del proyecto.
+
+![Project Report Contributors TB2](report/images/InsightsTB2/report-contributors-tb2.png)
+
+**Figura:** Contribución de los integrantes del equipo en el repositorio `AgriDon/AgriDron-report` hasta la entrega TB2 (GitHub Insights – Contributors).
+
+![Project Report Commit Activity TB2](report/images/InsightsTB2/report-commits-tb2.png)
+
+**Figura:** Actividad semanal de commits del equipo en el repositorio `AgriDon/AgriDron-report` hasta la entrega TB2 (GitHub Insights – Commits).
+
+
+
+
+
 
 ---
 
@@ -290,47 +306,55 @@ En esta sección se presentan las métricas oficiales de colaboración obtenidas
       - [5.1.2. Source Code Management](#512-source-code-management)
       - [5.1.3. Source Code Style Guide & Conventions](#513-source-code-style-guide--conventions)
       - [5.1.4. Software Deployment Configuration](#514-software-deployment-configuration)
-    - [5.2. Landing Page, Services & Applications Implementation](#52-landing-page-services--applications-implementation)
-      - [5.2.1. Sprint 1](#521-sprint-1)
-        - [5.2.1.1. Sprint Planning 1](#5211-sprint-planning-1)
-        - [5.2.1.2. Aspect Leaders and Collaborators](#5212-aspect-leaders-and-collaborators)
-        - [5.2.1.3. Sprint Backlog 1](#5213-sprint-backlog-1)
-        - [5.2.1.4. Development Evidence for Sprint Review](#5214-development-evidence-for-sprint-review)
-        - [5.2.1.5. Execution Evidence for Sprint Review](#5215-execution-evidence-for-sprint-review)
-        - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5216-services-documentation-evidence-for-sprint-review)
-        - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5217-software-deployment-evidence-for-sprint-review)
-        - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
-      - [5.2.2. Sprint 2](#522-sprint-2)
-        - [5.2.2.1. Sprint Planning 2](#5221-sprint-planning-2)
-        - [5.2.2.2. Aspect Leaders and Collaborators](#5222-aspect-leaders-and-collaborators)
-        - [5.2.2.3. Sprint Backlog 2](#5223-sprint-backlog-2)
-        - [5.2.2.4. Development Evidence for Sprint Review](#5224-development-evidence-for-sprint-review)
-        - [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review)
-        - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
-        - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
-        - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
-      - [5.2.3. Sprint 3](#523-sprint-3)
-        - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
-        - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
-        - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
-        - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
-        - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
-        - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
-        - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
-        - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
-    - [5.3. Validation Interviews](#53-validation-interviews)
-      - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
-      - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
-      - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
-    - [5.4. Video About-the-Product](#54-video-about-the-product)
-  - [Conclusiones](#conclusiones)
-    - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-    - [Video About-the-Team](#video-about-the-team)
-  - [Bibliografía](#bibliografía)
-  - [Anexos](#anexos)
-    - [Anexo A: Evidencias adicionales](#anexo-a-evidencias-adicionales)
-    - [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
-    - [Anexo C: Otros](#anexo-c-otros)
+- [5.2. Landing Page, Services & Applications Implementation](#52-landing-page-services--applications-implementation)
+  - [5.2.1. Sprint 1](#521-sprint-1)
+    - [5.2.1.1. Sprint Planning 1](#5211-sprint-planning-1)
+    - [5.2.1.2. Aspect Leaders and Collaborators](#5212-aspect-leaders-and-collaborators)
+    - [5.2.1.3. Sprint Backlog 1](#5213-sprint-backlog-1)
+    - [5.2.1.4. Development Evidence for Sprint Review](#5214-development-evidence-for-sprint-review)
+    - [5.2.1.5. Execution Evidence for Sprint Review](#5215-execution-evidence-for-sprint-review)
+    - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5216-services-documentation-evidence-for-sprint-review)
+    - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5217-software-deployment-evidence-for-sprint-review)
+    - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
+  - [5.2.2. Sprint 2](#522-sprint-2)
+    - [5.2.2.1. Sprint Planning 2](#5221-sprint-planning-2)
+    - [5.2.2.2. Aspect Leaders and Collaborators](#5222-aspect-leaders-and-collaborators)
+    - [5.2.2.3. Sprint Backlog 2](#5223-sprint-backlog-2)
+    - [5.2.2.4. Development Evidence for Sprint Review](#5224-development-evidence-for-sprint-review)
+    - [5.2.2.5. Execution Evidence for Sprint Review](#5225-execution-evidence-for-sprint-review)
+    - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
+    - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
+    - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
+  - [5.2.3. Sprint 3](#523-sprint-3)
+    - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+    - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+    - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+    - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+    - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
+    - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
+    - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
+    - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](#524-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+    - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+    - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
+  - [5.3. Validation Interviews](#53-validation-interviews)
+    - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
+    - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
+    - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas) 
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
+- [Bibliografía](#bibliografía)
+- [Anexos](#anexos)
+- [Anexo A: Evidencias adicionales](#anexo-a-evidencias-adicionales)
+- [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
+- [Anexo C: Otros](#anexo-c-otros)
 
 ---
 
@@ -3849,8 +3873,21 @@ En el Sprint 4, el equipo consolidó la integración completa entre la Web Appli
 
 #### 5.2.4.1. Sprint Planning 4
 
-////Completar
+Durante el Sprint 4, correspondiente a la entrega TB2, el equipo se enfocó en cerrar el producto de extremo a extremo: incorporar la autenticación de usuarios con el Bounded Context IAM (registro por rol, verificación de correo y JWT), implementar en el backend el Bounded Context Inventory & Resource Management (agroquímicos y boquillas), agregar la reprogramación de misiones, el registro climático de misiones y el módulo Analytics & Reporting con exportación PDF, proteger todos los controladores privados y automatizar la verificación del backend mediante un workflow de integración continua en GitHub Actions.
 
+| Campo | Detalle |
+|:--|:--|
+| **Sprint #** | Sprint 4 (TB2) |
+| **Fecha** | 2026-11-16 (ejecución del Sprint: 2026-11-16 a 2026-12-04) |
+| **Hora** | 19:00 hrs |
+| **Lugar** | Virtual (Discord / Microsoft Teams) |
+| **Preparado por** | Jara Espinoza, Miguel Angel; Vasquez Roncal, Alexander Felipe |
+| **Asistentes** | Damacen Galindo, Italo Gianfranco; Nicho Huillcañahui, Edwin Noe; Vasquez Roncal, Alexander Felipe; Choquehuanca Vasquez, Alejandro Samir; Jara Espinoza, Miguel Angel |
+| **Sprint 3 Review Summary** | Se entregó la plataforma en producción con la Web Application (Vue 3) conectada a la API RESTful en ASP.NET Core 10 (DDD + operaciones CRUD) desplegada en Render, con MySQL, 54 endpoints documentados en Swagger UI, flujos de mantenimiento y fallas de drones, telemetría de misiones e integración meteorológica con Open-Meteo, validada con usuarios mediante entrevistas. |
+| **Sprint 3 Retrospective Summary** | Aciertos: despliegue continuo en la nube, arquitectura DDD/CQRS consistente y validación con usuarios reales. Oportunidades de mejora: la aplicación no tenía autenticación ni control de acceso por rol, el inventario dependía de datos simulados en el frontend, no existían reportes de desempeño y la participación en el backend se concentraba en pocos integrantes. |
+| **Sprint 4 Goal** | Nuestro enfoque está en completar AgriDron con autenticación por rol, inventario real de insumos, reprogramación de misiones, historial climático y reportes exportables en PDF. Creemos que esto permitirá a agricultores y operadores gestionar todo el ciclo de fumigación de forma segura y trazable desde una sola plataforma. Se confirmará cuando los usuarios puedan registrarse, verificar su correo, iniciar sesión y operar todos los módulos protegidos con JWT en producción, con el workflow de integración continua en verde. |
+| **Sprint 4 Velocity** | 53 Story Points |
+| **Sum of Story Points** | 53 Story Points (15 Historias de usuario, 25 tareas técnicas y 150 horas estimadas) |
 
 
 
@@ -3882,7 +3919,46 @@ En esta sección se presenta la matriz de liderazgo y colaboración correspondie
 
 #### 5.2.4.3. Sprint Backlog 4
 
-///por completar
+El Sprint Backlog 4 descompone las historias de usuario priorizadas del Capítulo III en 25 tareas de ingeniería (estimadas entre 4 y 8 horas cada una), asignadas según la matriz de líderes y colaboradores del Sprint 4. Cada tarea se respalda con los commits registrados en los repositorios `Agridron-backend` y `Agridron-Fronted` y presentados en la sección 5.2.4.4.
+
+**URL público del board:** https://trello.com/b/H2jyk8EF/aw-agridron-solutions
+
+![Tablero Sprint 4 en Trello](assets/chapter5/sprint4/trello-sprint4.png)
+
+*Figura: Tablero público de Trello (`AW-AgriDron Solutions`) con la lista SprintBacklog 4 y las historias de usuario trabajadas en el Sprint 4.*
+
+| Sprint # | Sprint 4 |
+|:--|:--|
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status (To-do / InProcess / ToReview / Done) |
+|:--|:--|:--|:--|:--|:-:|:--|:--|
+| AU-001 | Registro de usuario agricultor | TS01 | Agregado `User` y modelo de dominio de IAM | Implementar el agregado `User` con sus value objects, estado de verificación de correo, eventos de dominio y métodos de fábrica (`a78f7c0`). | 8 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| AU-001 | Registro de usuario agricultor | TS02 | Verificación de correo con token y Brevo | Generar el token de verificación, enviar el correo HTML con Brevo y exponer `GET /authentication/verify-email` (`05f392b`, `79d570d`, `1db0df8`). | 6 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| AU-001 | Registro de usuario agricultor | TS03 | Vista de registro con selección de rol | Construir la vista de registro con tarjetas de rol `Farmer` / `Operator` y la lista de requisitos de contraseña en tiempo real (`042df4a`, `e4c0c08`, `6241e45`). | 6 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| AU-003 | Inicio de sesión seguro | TS04 | Endpoints de autenticación con BCrypt y JWT | Implementar el hash de contraseñas con BCrypt, la generación del token JWT y los endpoints `sign-up`, `sign-in` y `sign-out`, bloqueando cuentas sin correo verificado (`9f814ae`, `20bc979`). | 8 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| AU-003 | Inicio de sesión seguro | TS05 | Vista de inicio de sesión y store de sesión | Construir la vista de inicio de sesión, el store de sesión con persistencia en `localStorage` y el interceptor que adjunta el token `Bearer` (`56c2ef0`, `ea679f1`, `f4bddd0`). | 6 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| TU-002 | Implementación de seguridad y autenticación JWT | TS06 | Configuración JWT y esquema Bearer en Swagger | Configurar la validación JWT, el botón `Authorize` en Swagger UI y las respuestas `401` / `403` con `ProblemDetails` (`cba2cba`). | 4 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| TU-002 | Implementación de seguridad y autenticación JWT | TS07 | Protección de controladores privados | Aplicar `[Authorize]` a los controladores de Field Management, Flight Operations, Inventory y Analytics (`fc1cbd1`). | 4 | Jara Espinoza, Miguel Angel | Done |
+| AU-007 | Cierre de sesión seguro | TS08 | Guards de navegación y cierre de sesión | Configurar las rutas de autenticación, los guards que redirigen a `/sign-in` y la acción de cerrar sesión en el header (`a9bd70c`). | 4 | Choquehuanca Vasquez, Alejandro Samir | Done |
+| DR-003 | Registro de agroquímicos e insumos | TS09 | Agregado `Chemical` con reglas de stock | Implementar el agregado `Chemical` con sus value objects y las reglas de stock mínimo y reabastecimiento, con pruebas unitarias (`9ba1803`, `7b1f8b2`, `4e918e0`). | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| DR-003 | Registro de agroquímicos e insumos | TS10 | Persistencia y endpoints de agroquímicos | Implementar el repositorio, la migración de la tabla, los servicios de comandos y consultas y los endpoints `/api/v1/chemicals` (`4930922`, `4bf4c58`, `38409fb`, `260e52c`). | 8 | Nicho Huillcañahui, Edwin Noe | Done |
+| DR-004 | Registro de tipos de boquillas de asperjar | TS11 | Agregado `Nozzle` con reglas de negocio | Implementar el agregado `Nozzle` con sus value objects y reglas de estado, con pruebas unitarias (`29e3df2`, `2dd7c6b`, `b94b453`). | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| DR-004 | Registro de tipos de boquillas de asperjar | TS12 | Persistencia y endpoints de boquillas | Implementar el repositorio, la migración de la tabla y los endpoints `/api/v1/nozzles`, incluido `toggle-status` (`9c00f44`, `df4dbdb`, `9d46981`). | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| DR-004 | Registro de tipos de boquillas de asperjar | TS13 | Integración del inventario con la API real | Conectar la vista de inventario a los endpoints de reabastecimiento y cambio de estado, y reemplazar el ID manual de boquilla por un selector real (`7390882`, `77fa827`). | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| MI-006 | Reprogramación o cancelación de misión | TS14 | Reglas y endpoint de reprogramación | Validar en el agregado `Mission` las reglas de reprogramación, exponer `POST /missions/{id}/reschedule` y cubrirlo con pruebas (`d2146fb`, `c8e0dee`, `91710f6`). | 6 | Nicho Huillcañahui, Edwin Noe | Done |
+| MI-006 | Reprogramación o cancelación de misión | TS15 | Diálogo de reprogramación de misiones | Agregar en la vista de misiones el diálogo para elegir la nueva fecha y enviarla al backend (`38daa43`). | 4 | Nicho Huillcañahui, Edwin Noe | Done |
+| DR-007 | Deshabilitación de dron de la flota | TS16 | Bloqueo de drones retirados | Impedir asignar a una misión un dron retirado y reiniciar las horas de vuelo al completar un mantenimiento, con pruebas (`1a7d565`, `95d31c8`, `7303d1f`). | 4 | Nicho Huillcañahui, Edwin Noe | Done |
+| CL-004 | Registro de medición climática manual | TS17 | Registro climático al iniciar una misión | Implementar `WeatherRecords` en el backend para guardar las condiciones climáticas con las que inicia cada misión (`98c373c`). | 6 | Damacen Galindo, Italo Gianfranco | Done |
+| CL-004 | Registro de medición climática manual | TS18 | Vista de historial climático | Registrar el clima desde el frontend al iniciar la misión y construir la vista de historial climático (`fd56e4f`). | 6 | Damacen Galindo, Italo Gianfranco | Done |
+| RP-003 | Visualización de panel con métricas generales | TS19 | Read models y calculadores de métricas | Implementar los modelos de lectura y calculadores de métricas operativas e indicadores de desempeño (`1c6c345`). | 6 | Vasquez Roncal, Alexander Felipe | Done |
+| RP-004 | Historial de misiones con filtros avanzados | TS20 | Servicios de consulta y endpoints de reportes | Implementar los servicios de consulta, los adaptadores ACL hacia Flight Operations e Inventory y los endpoints de reportes, historial, métricas e indicadores (`b266287`, `e637232`, `8c9f507`, `2ca1171`). | 8 | Vasquez Roncal, Alexander Felipe | Done |
+| RP-004 | Historial de misiones con filtros avanzados | TS21 | Pruebas de Analytics & Reporting | Cubrir con pruebas los servicios de consulta y los controladores de reportes, historial, métricas e indicadores (`b4db834`, `8b26f8b`). | 6 | Vasquez Roncal, Alexander Felipe | Done |
+| RP-002 | Exportación de informes en formato PDF | TS22 | Integración de reportes y exportación PDF | Conectar el módulo de reportes del frontend con el backend de analítica y agregar la exportación del informe técnico en PDF (`b85c9ff`). | 8 | Jara Espinoza, Miguel Angel | Done |
+| FM-007 | Cambio de capas en mapa cartográfico | TS23 | Mapa interactivo Leaflet de parcelas | Construir el mapa Leaflet reutilizable con capas satelital, topográfica e híbrida, y el editor de polígonos con cálculo geodésico de área (`d6e263f`, `f768063`, `e9bdc16`). | 8 | Jara Espinoza, Miguel Angel | Done |
+| FM-006 | Deshabilitación de parcela agrícola | TS24 | Desactivación, reactivación y notas de obstáculos | Agregar notas de obstáculos, el filtro de parcelas activas e inactivas y el endpoint de reactivación, con pruebas (`edf2926`, `0382684`, `cdb4e1b`). | 6 | Jara Espinoza, Miguel Angel | Done |
+| TU-007 | Pipeline de integración continua con GitHub Actions | TS25 | Workflow `Backend CI` en GitHub Actions | Configurar el workflow que compila el backend y ejecuta las pruebas en cada push y Pull Request a `develop` y `main` (`7e0bb9f`). | 4 | Jara Espinoza, Miguel Angel | Done |
+
+
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -3962,7 +4038,7 @@ During Sprint 4, the team delivered the release candidate of the AgriDron Web Ap
 8. **Settings, Language Switcher and Responsive Design:**
    The Settings view checks the live status of the external integrations (Open-Meteo weather service and AgriDron Backend API). The interface can switch between English and Spanish and adapts to mobile devices (`390×844`).
 
-**Product navigation video (Sprint 4):** [productnavigation-sprint-4.mp4](PEGAR_AQUI_EL_ENLACE_DE_STREAM_O_CLIPCHAMP)
+**Product navigation video (Sprint 4):** [https://youtu.be/wZtp4J0l6Qc](https://youtu.be/wZtp4J0l6Qc) – full walkthrough of the deployed Web Application (sign-in, farms, parcels, crops, drones, inventory, missions, reports and settings).
 
 ![Sign-in view](assets/chapter5/sprint4/exec-iam-sign-in.png)
 
@@ -4149,7 +4225,7 @@ Durante el Sprint 4 se actualizaron en la nube todos los componentes de la plata
   - La API se mantiene empaquetada como contenedor Docker (Dockerfile multi-stage de .NET 10) y desplegada como Web Service en Render.com, conectada a la rama `main` del repositorio `AgriDon/Agridron-backend` con despliegue continuo.
   - Al iniciar, el runtime aplica las nuevas migraciones de Entity Framework Core del Sprint 4 (usuarios, agroquímicos, boquillas y registros climáticos) y ejecuta el `DatabaseSeeder`.
   - Se configuraron las variables de entorno de autenticación JWT y del servicio de correo Brevo para la verificación de cuentas.
-  - Se incorporó un workflow de integración continua en GitHub Actions (`7e0bb9f`) que compila y ejecuta las pruebas unitarias en cada Pull Request.
+  - Se incorporó el workflow de integración continua **Backend CI** en GitHub Actions (`7e0bb9f`), que compila el proyecto y ejecuta las pruebas unitarias en cada Pull Request y en cada push a `develop` y `main`, registrando 14 ejecuciones exitosas al cierre del Sprint 4.
 2. **Base de Datos Relacional MySQL en la Nube (Filess.io):**
   - La instancia MySQL `agridron_db_firststage` (`kggahz.h.filess.io:3307`) almacena ahora también las tablas de IAM, Inventory & Resource Management, Weather Integration y Analytics & Reporting.
 3. **Web Application Frontend en Render Static Site:**
@@ -4158,15 +4234,13 @@ Durante el Sprint 4 se actualizaron en la nube todos los componentes de la plata
 4. **Landing Page en GitHub Pages:**
   - Desplegada en GitHub Pages (`https://agridon.github.io/Agridron-LandingPage/`), con los botones de acción apuntando a la Web Application en Render y los videos About-the-Product y About-the-Team integrados.
 
-> **PENDIENTE:** confirmar que en Render están configuradas las variables de JWT y Brevo, y que el workflow de GitHub Actions aparece en verde en el repositorio.
-
 ![Evidencia de Despliegue de Backend en Render](assets/chapter5/sprint4/deploy-render-backend.png)
 
-*Figura: Panel de Render.com (`Agridron-backend`) mostrando el deploy `Live` del Sprint 4 (commit `XXXXXXX`).*
+*Figura: Panel de Render.com (`Agridron-backend`, Web Service Docker) mostrando el deploy `Live` del Sprint 4 desde la rama `main` (commit `2863e70`, Merge pull request #16) y la URL activa `https://agridron-backend.onrender.com`.*
 
 ![Evidencia de Despliegue de Frontend en Render Static Site](assets/chapter5/sprint4/deploy-render-frontend.png)
 
-*Figura: Panel de Render.com (`agridron-frontend`, Static Site) mostrando el estado `Deploy succeeded | Live` del Sprint 4 (commit `XXXXXXX`).*
+*Figura: Panel de Render.com (`agridron-frontend`, Static Site) mostrando el deploy `Live` del Sprint 4 desde la rama `main` (commit `da2061f`, Merge pull request #24) con despliegue automático (`Auto-Deploy`) y la URL activa `https://agridron-frontend.onrender.com`.*
 
 ![Evidencia de Base de Datos MySQL en Filess.io](assets/chapter5/sprint4/deploy-filess-mysql.png)
 
@@ -4178,9 +4252,7 @@ Durante el Sprint 4 se actualizaron en la nube todos los componentes de la plata
 
 ![Workflow de integración continua en GitHub Actions](assets/chapter5/sprint4/deploy-github-actions-ci.png)
 
-*Figura: 🆕 Ejecución exitosa del workflow de integración continua del backend en GitHub Actions.*
-
-> **PENDIENTE:** reemplazar `XXXXXXX` por el commit que muestra cada captura de Render.
+*Figura: Historial del workflow `Backend CI` en GitHub Actions (`AgriDon/Agridron-backend`) mostrando 14 ejecuciones exitosas sobre Pull Requests y pushes a `develop` y `main`.*
 
 A continuación se resume la matriz de despliegue en la nube del producto al cierre del Sprint 4:
 
@@ -4193,9 +4265,61 @@ A continuación se resume la matriz de despliegue en la nube del producto al cie
 | **Landing Page** | GitHub Pages | [https://agridon.github.io/Agridron-LandingPage/](https://agridon.github.io/Agridron-LandingPage/) | [Agridron-LandingPage](https://github.com/AgriDon/Agridron-LandingPage) | `main` |
 
 
-
 #### 5.2.4.8. Team Collaboration Insights during Sprint
-///Pendiente Miguel
+
+Durante el Sprint 4, el equipo trabajó bajo GitFlow con ramas `feature/*` por Bounded Context, Pull Requests y Conventional Commits en los cuatro repositorios de la organización `AgriDon` (`Agridron-backend`, `Agridron-Fronted`, `Agridron-LandingPage` y `AgriDron-report`):
+
+| Integrante | Repositorios Principales | Aporte Principal en el Sprint 4 | Commits Relevantes |
+|:--|:--|:--|:--:|
+| **Jara Espinoza, Miguel Angel** (`MiguelJara2`) | `Agridron-backend`<br>`Agridron-Fronted`<br>`AgriDron-report` | Mapa interactivo Leaflet de parcelas, protección JWT de controladores, pruebas de Inventory y workflow de CI, integración de reportes con exportación PDF y capturas del Sprint 4 | `f768063`<br>`7e0bb9f`<br>`b85c9ff`<br>`0bce8bc` |
+| **Nicho Huillcañahui, Edwin Noe** (`Edwindeploy21`) | `Agridron-backend`<br>`Agridron-Fronted`<br>`AgriDron-report` | Backend de Inventory & Resource Management (agroquímicos y boquillas), reprogramación de misiones y su integración en el frontend | `7b1f8b2`<br>`41efd83`<br>`d2146fb`<br>`38daa43` |
+| **Vasquez Roncal, Alexander Felipe** (`Dev-AlexanderVasquez`) | `Agridron-backend`<br>`AgriDron-report` | Bounded Context Analytics & Reporting (reportes, métricas e indicadores), filtros combinados de parcelas y evidencias del Sprint 4 | `2ca1171`<br>`8b26f8b`<br>`c39beba`<br>`35edec5` |
+| **Damacen Galindo, Italo Gianfranco** (`Ital0Dmc`) | `Agridron-backend`<br>`Agridron-Fronted`<br>`AgriDron-report` | Registro climático de misiones en backend, vista de historial climático y evaluación heurística en formato Anexo D | `98c373c`<br>`fd56e4f`<br>`35d0ab9`<br>`2864097` |
+| **Choquehuanca Vasquez, Alejandro Samir** (`Alejandro-Choquehuanca`) | `Agridron-backend`<br>`Agridron-Fronted`<br>`Agridron-LandingPage`<br>`AgriDron-report` | Bounded Context IAM de extremo a extremo (JWT, BCrypt, verificación de correo), localización de la Landing Page y LACX del Sprint 4 | `a78f7c0`<br>`cba2cba`<br>`ea679f1`<br>`6307913` |
+
+A continuación se presentan las capturas oficiales de **GitHub Insights** (`Contributors` y `Commits`) de los cuatro repositorios al cierre del Sprint 4:
+
+##### Repositorio Landing Page (`AgriDon/Agridron-LandingPage`)
+
+![Insights Contributors Landing Page Sprint 4](assets/chapter5/sprint4/insights-landing-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-LandingPage` (GitHub Insights – Contributors).*
+
+![Insights Commits Landing Page Sprint 4](assets/chapter5/sprint4/insights-landing-commits.png)
+
+*Figura: Actividad de commits en `AgriDon/Agridron-LandingPage` (GitHub Insights – Commits).*
+
+##### Repositorio Web Application (`AgriDon/Agridron-Fronted`)
+
+![Insights Contributors Frontend Sprint 4](assets/chapter5/sprint4/insights-frontend-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-Fronted` con participación de los cinco integrantes (GitHub Insights – Contributors).*
+
+![Insights Commits Frontend Sprint 4](assets/chapter5/sprint4/insights-frontend-commits.png)
+
+*Figura: Actividad de commits en `AgriDon/Agridron-Fronted` hasta el cierre del Sprint 4 (GitHub Insights – Commits).*
+
+##### Repositorio Backend RESTful API (`AgriDon/Agridron-backend`)
+
+![Insights Contributors Backend Sprint 4](assets/chapter5/sprint4/insights-backend-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/Agridron-backend` con participación de los cinco integrantes (GitHub Insights – Contributors).*
+
+![Insights Commits Backend Sprint 4](assets/chapter5/sprint4/insights-backend-commits.png)
+
+*Figura: Actividad de commits en `AgriDon/Agridron-backend` durante el Sprint 4 (GitHub Insights – Commits).*
+
+##### Repositorio Informe (`AgriDon/AgriDron-report`)
+
+![Insights Contributors Report Sprint 4](assets/chapter5/sprint4/insights-report-contributors.png)
+
+*Figura: Distribución de contribuidores en `AgriDon/AgriDron-report` con participación de los cinco integrantes (GitHub Insights – Contributors).*
+
+![Insights Commits Report Sprint 4](assets/chapter5/sprint4/insights-report-commits.png)
+
+*Figura: Actividad de commits en `AgriDon/AgriDron-report` durante el Sprint 4 (GitHub Insights – Commits).*
+
+**Análisis de colaboración y mejora continua:** Las capturas de GitHub Insights muestran que los cinco integrantes registran commits en `Agridron-backend`, `Agridron-Fronted` y `AgriDron-report`, lo que cumple la acción de mejora planteada al cierre del Sprint 3 de incorporar a todo el equipo en el backend. En el Sprint 4 cada Bounded Context nuevo tuvo un responsable claro y se integró a `develop` y `main` mediante Pull Requests validados por el workflow de integración continua `Backend CI`. Sin embargo, la distribución de aportes aún no es homogénea: en el backend la mayor parte de los commits se concentra en tres integrantes, en el informe dos integrantes registran menos de diez commits y en `Agridron-LandingPage` participan cuatro de los cinco miembros. Como acción de mejora, en futuras iteraciones se asignarán tareas de backend, Landing Page y documentación a cada integrante desde el Sprint Planning, para equilibrar la participación en todos los repositorios.
 
 
 
