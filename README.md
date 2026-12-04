@@ -3842,17 +3842,26 @@ A continuación se presentan las capturas oficiales de **GitHub Insights** (`Con
 
 **Análisis de colaboración y mejora continua:** El frontend (`Agridron-Fronted`) y el informe (`AgriDron-report`) concentran aportes verificados de los cinco integrantes del equipo mediante ramas `feature/*`, Pull Requests y Conventional Commits. Como acción de mejora continua, en el siguiente ciclo se balanceará la participación directa en `Agridron-backend` y `Agridron-LandingPage` para mantener cobertura homogénea de los cinco miembros en todos los repositorios de la organización.
 
-#### 5.2.4.2. Lean UX Analytics Canvas (LACX) – Sprint 4
+#### 5.2.4.2. Aspect Leaders and Collaborators.
 
-Como cierre iterativo del ciclo de desarrollo del producto, el siguiente **Lean UX Analytics Canvas (LACX)** sintetiza los resultados de negocio, segmentos objetivo, beneficios esperados, capacidades técnicas implementadas y métricas de validación correspondientes al **Sprint 4** de **AgriDron Solutions**, alineando la arquitectura full-stack desplegada con los criterios de verificación junto a usuarios reales.
+En esta sección se presenta la matriz de liderazgo y colaboración correspondiente al Sprint 4. Dado que el objetivo principal de esta iteración fue consolidar la integración de extremo a extremo entre el Web Service (.NET 10) y la Web Application (Vue 3) de **AgriDron Solutions**, además de estabilizar la autenticación, verificación por correo, gestión de fundos, misiones e inventario, los aspectos considerados abarcan tanto capacidades backend como flujos de consumo desde el frontend. Para cada aspecto se asigna un líder responsable (`L`) de coordinar el desarrollo y uno o más colaboradores (`C`) encargados de apoyar en la implementación, integración, validación y pruebas de los módulos asociados.
 
-| Dimensión LACX | Definición y Alcance – Sprint 4 (AgriDron Solutions) |
-|:--|:--|
-| **Business Outcome** | Consolidar la plataforma web integral de AgriDron Solutions conectando de extremo a extremo la aplicación cliente (Vue 3) con los servicios backend (.NET 10 / MySQL), asegurando control de acceso verificado, gestión de fundos/parcelas, planificación de misiones de fumigación con drones, control de inventario y reportes operativos listos para validación con usuarios reales. |
-| **User & Customer** | **Agricultor (`Farmer`):** propietarios y administradores de fundos agrícolas que registran sus predios, solicitan misiones de fumigación de precisión y auditan reportes operativos.<br>**Operador (`Operator`):** pilotos y técnicos de drones agrícolas que ejecutan misiones asignadas, monitorean condiciones climáticas en campo y gestionan recursos e insumos. |
-| **User Outcomes & Benefits** | Incorporación segura con cuentas verificadas y perfiles diferenciados por rol; reducción del tiempo de programación de misiones de fumigación con trazabilidad por fundo, parcela y cultivo; visibilidad centralizada de condiciones meteorológicas, progreso de vuelos e inventario. |
-| **Solutions / Features** | **IAM:** registro con selección visual de rol Agricultor/Operador, política de contraseña robusta, verificación de correo electrónico por token transaccional, autenticación JWT y cierre de sesión.<br>**Field & Flight Operations:** gestión de fundos, parcelas, cultivos, flota de drones y ciclo operativo de misiones.<br>**Inventory, Weather & Reporting:** administración de insumos fitosanitarios y boquillas, monitoreo meteorológico integrado y generación de reportes operativos. |
-| **Hypotheses & Metrics** | *Hipótesis:* Si los agricultores y operadores cuentan con un flujo guiado y seguro desde el registro verificado hasta la gestión de parcelas y misiones con datos climáticos integrados, al menos el **85%** completará las tareas críticas sin asistencia técnica en menos de 4 minutos.<br>*Métricas:* Tasa de activación de cuentas verificadas, tasa de éxito en pruebas de validación, tiempo promedio de ejecución de tareas y satisfacción post-entrevista. |
+##### Consider Aspects
+
+- **Identity & Access Management (IAM) Bounded Context:** Es el encargado de gestionar el registro de usuarios por rol (`Farmer` / `Operator`), la verificación transaccional de correo electrónico, la autenticación mediante JWT y el control de sesiones.
+- **Field Management Bounded Context:** Es el encargado de gestionar los fundos agrícolas, parcelas georreferenciadas y cultivos asociados a cada productor.
+- **Flight Operations Bounded Context:** Es el encargado de gestionar la flota de drones agrícolas, la planificación de rutas y la ejecución/seguimiento de misiones de fumigación.
+- **Inventory & Resource Management Bounded Context:** Es el encargado de gestionar los insumos agrícolas, fertilizantes, fitosanitarios y recursos operativos disponibles.
+- **Dashboard & Weather Monitoring Bounded Context:** Es el encargado de consolidar las métricas operativas del productor y el monitoreo climático en tiempo real para la toma de decisiones de vuelo.
+- **Shared Bounded Context:** Es el encargado de gestionar las utilidades transversales, infraestructura común, localización i18n y contratos reutilizados entre los diferentes bounded contexts del sistema.
+
+| Team Member | GitHub Username | Identity & Access Management (IAM) | Field Management | Flight Operations | Inventory & Resource Management | Dashboard & Weather Monitoring | Shared |
+|:--|:--|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Jara Espinoza, Miguel Angel** | MiguelJara2 | C | C | C | L | C | L |
+| **Vasquez Roncal, Alexander Felipe** | Dev-AlexanderVasquez | C | L | C | C | - | C |
+| **Nicho Huillcañahui, Edwin Noe** | Edwindeploy21 | - | C | L | C | C | C |
+| **Damacen Galindo, Italo Gianfranco** | Ital0Dmc | C | - | C | - | L | C |
+| **Choquehuanca Vasquez, Alejandro Samir** | Alejandro-Choquehuanca | L | C | - | C | C | C |
 
 ---
 
