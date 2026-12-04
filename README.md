@@ -3841,6 +3841,18 @@ A continuación se presentan las capturas oficiales de **GitHub Insights** (`Con
 
 **Análisis de colaboración y mejora continua:** El frontend (`Agridron-Fronted`) y el informe (`AgriDron-report`) concentran aportes verificados de los cinco integrantes del equipo mediante ramas `feature/*`, Pull Requests y Conventional Commits. Como acción de mejora continua, en el siguiente ciclo se balanceará la participación directa en `Agridron-backend` y `Agridron-LandingPage` para mantener cobertura homogénea de los cinco miembros en todos los repositorios de la organización.
 
+#### 5.2.4.2. Lean UX Analytics Canvas (LACX) – Sprint 4
+
+Como cierre iterativo del ciclo de desarrollo del producto, el siguiente **Lean UX Analytics Canvas (LACX)** sintetiza los resultados de negocio, segmentos objetivo, beneficios esperados, capacidades técnicas implementadas y métricas de validación correspondientes al **Sprint 4** de **AgriDron Solutions**, alineando la arquitectura full-stack desplegada con los criterios de verificación junto a usuarios reales.
+
+| Dimensión LACX | Definición y Alcance – Sprint 4 (AgriDron Solutions) |
+|:--|:--|
+| **Business Outcome** | Consolidar la plataforma web integral de AgriDron Solutions conectando de extremo a extremo la aplicación cliente (Vue 3) con los servicios backend (.NET 10 / MySQL), asegurando control de acceso verificado, gestión de fundos/parcelas, planificación de misiones de fumigación con drones, control de inventario y reportes operativos listos para validación con usuarios reales. |
+| **User & Customer** | **Agricultor (`Farmer`):** propietarios y administradores de fundos agrícolas que registran sus predios, solicitan misiones de fumigación de precisión y auditan reportes operativos.<br>**Operador (`Operator`):** pilotos y técnicos de drones agrícolas que ejecutan misiones asignadas, monitorean condiciones climáticas en campo y gestionan recursos e insumos. |
+| **User Outcomes & Benefits** | Incorporación segura con cuentas verificadas y perfiles diferenciados por rol; reducción del tiempo de programación de misiones de fumigación con trazabilidad por fundo, parcela y cultivo; visibilidad centralizada de condiciones meteorológicas, progreso de vuelos e inventario. |
+| **Solutions / Features** | **IAM:** registro con selección visual de rol Agricultor/Operador, política de contraseña robusta, verificación de correo electrónico por token transaccional, autenticación JWT y cierre de sesión.<br>**Field & Flight Operations:** gestión de fundos, parcelas, cultivos, flota de drones y ciclo operativo de misiones.<br>**Inventory, Weather & Reporting:** administración de insumos fitosanitarios y boquillas, monitoreo meteorológico integrado y generación de reportes operativos. |
+| **Hypotheses & Metrics** | *Hipótesis:* Si los agricultores y operadores cuentan con un flujo guiado y seguro desde el registro verificado hasta la gestión de parcelas y misiones con datos climáticos integrados, al menos el **85%** completará las tareas críticas sin asistencia técnica en menos de 4 minutos.<br>*Métricas:* Tasa de activación de cuentas verificadas, tasa de éxito en pruebas de validación, tiempo promedio de ejecución de tareas y satisfacción post-entrevista. |
+
 ---
 
 
