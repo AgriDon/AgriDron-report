@@ -4836,7 +4836,7 @@ El video *About-the-Team* (`AgriDron - About The Team`) reúne a los integrantes
 
 - **Tablero de diseño UX/Lean UX (Miro):** https://miro.com/app/board/uXjVHnbT8O4=/?share_link_id=439115746776
 - **Tablero de Product Backlog (Jira):** https://agridron.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
-- **Tablero Sprint 3 (Trello):** https://trello.com/b/H2jyk8EF/aw-agridron-solutions
+- **Tablero Sprint 3 y 4 (Trello):** https://trello.com/b/H2jyk8EF/aw-agridron-solutions
 - **Link LandingPage (GitHub Pages):** https://agridon.github.io/Agridron-LandingPage/
 - **Link WebApp (Render Static Site):** https://agridron-frontend.onrender.com/sign-in
 - **Link WebApp (Firebase Hosting, mirror):** https://agridronapp.web.app/sign-in
